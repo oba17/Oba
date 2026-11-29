@@ -1,13 +1,37 @@
 {
-  "updated_at": "2026-11-29T10:38:37Z",
+  "updated_at": "2026-11-29T19:23:26Z",
   "articles": [
+    {
+      "category": "Tech",
+      "source": "Ars Technica",
+      "title": "Review: VisionQuest is a satisfying end to WandaVision trilogy - Ars Technica",
+      "url": "https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/",
+      "summary": "Review: VisionQuest is a satisfying end to WandaVision trilogy Ars Technica",
+      "published_at": "2026-11-29T18:23:27Z",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/visionTOP-1152x648.jpg",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/09837814e49b70bc.jpg"
+    },
+    {
+      "category": "Zoom",
+      "source": "Google News · zoom.com",
+      "title": "Official Zoom Support | Help Center - Zoom",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRV9BeVpnTzFiY2NLazAwTTJDRUFHdXpvT2xOOGM5U3E2emV1MTZnOVRWdjJkaVlVM2xBRldhV2xRMWJ6cGhJa1M5NUl4OHNJalJYWE9KRXI2RTJKNDRWQVYyMVI3SVpnbkZzOTAzYmVMVjNoeWpfeU9GVjloUU9kTGRzZFBUcGprczh1NlJoUGdXN1VTQjNYOTZJRW1xZjlPVkZCY19QTmhXQTNNNWFyM01pbm9hSFA2Rk9YTUlOMFY0TkhIRGFB?oc=5",
+      "summary": "Official Zoom Support | Help Center Zoom",
+      "published_at": "2026-11-29T17:27:42Z",
+      "image_url": "https://zoom.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
+    },
     {
       "category": "AI",
       "source": "Google News · openai.com",
-      "title": "Using the built-in browser in the ChatGPT desktop app | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSi1uRW9kMTdsUWlHZlZzRS15b3VMYXVtSDRSVi0wSFFSLWp6aUlXRUNqNkU2NldTOHkxRlFmTWlZRVlRcUIzNEZOU1I3WXhrQmVVV1dxbDIxWFJhZERXSGNTSjFXdDhXcm1jbTBzY0JsNEw3Zkd4MzhLOVhFVUZXMjA2VGRrNGFnXzlPQjlEYmNZZHYwOGpFQThUVXpQQkE?oc=5",
-      "summary": "Using the built-in browser in the ChatGPT desktop app | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-11-29T08:18:50Z",
+      "title": "Credit grants - OpenAI Platform - OpenAI Platform",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1uUmxqaWRhOW91WmIxVWZEcXluWlhGLU5TZ2U4aUdNRndWVEtNUU40MDRPY04zVzZKcm4tS09QS0VtQU9ldTJpZV9XOU1TY1N1NGgxWkZNV3BhcW9tYWFoZUVERWRlY1BrOU14ZGZMTHFOZ3FyZXYtS1FoUQ?oc=5",
+      "summary": "Credit grants - OpenAI Platform OpenAI Platform",
+      "published_at": "2026-11-29T17:20:33Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -16,10 +40,10 @@
     {
       "category": "AI",
       "source": "Google News · openai.com",
-      "title": "Setting up your business on ChatGPT | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORGs2WGtjd2laRGxleFNUREVpOXZkR0V5NDd0QkFSeDZhRmlSX2c1SkxfVlRpbC1CdC1CbDJTV0dyV1Q3cXFoZXREblJjOXgwZS1iY0dzN0pxUnRCNHQwbTdpODZUYk5INnV2Sy1xRGVXb1ZKOXFjMEE5LXJFMXZfWGh3V2s4Ymc?oc=5",
-      "summary": "Setting up your business on ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-11-28T14:35:50Z",
+      "title": "Projects - OpenAI Platform - OpenAI Platform",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0wMUNYUzdnanc1VzlBc0kzR2l6ZDdsbDA2QV9NcEJBUjNZUnMxWHRzd1Jvc2dyWTJIRllQR2lzV29uLVhOVVhiVE54ZUVLV0ZtdU9FM19fdWZfVi00R2E5Q0pVNmYzRktmLVE?oc=5",
+      "summary": "Projects - OpenAI Platform OpenAI Platform",
+      "published_at": "2026-11-29T16:10:02Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -64,10 +88,10 @@
     {
       "category": "AI",
       "source": "Google News · openai.com",
-      "title": "ChatGPT, ChatGPT Work, and Codex Cloud are experiencing elevated conversation errors - OpenAI Status",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9jWWtJdlhoM3hwT3lCbDd2cXZERjlDOFcxVnpzQ2xCOU1ZMmxUa1ZWak8xX3VFVTJYdHlPOHhGMEk0QWlKMGFuMENPRHZUWVduSVhnQ3JRTDdhYzVTQWxzZ3F6U0lHRHNvZ2NUSXpNYw?oc=5",
-      "summary": "ChatGPT, ChatGPT Work, and Codex Cloud are experiencing elevated conversation errors OpenAI Status",
-      "published_at": "2026-11-28T00:00:05Z",
+      "title": "Using the built-in browser in the ChatGPT desktop app | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSi1uRW9kMTdsUWlHZlZzRS15b3VMYXVtSDRSVi0wSFFSLWp6aUlXRUNqNkU2NldTOHkxRlFmTWlZRVlRcUIzNEZOU1I3WXhrQmVVV1dxbDIxWFJhZERXSGNTSjFXdDhXcm1jbTBzY0JsNEw3Zkd4MzhLOVhFVUZXMjA2VGRrNGFnXzlPQjlEYmNZZHYwOGpFQThUVXpQQkE?oc=5",
+      "summary": "Using the built-in browser in the ChatGPT desktop app | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-11-27T17:56:47Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -134,18 +158,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/a2467f20a4bcf251.jpg"
     },
     {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Understanding ChatGPT and Codex usage limits | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVXlabXh1MWFtTlJjbmJNZmZ1MlRfczh2RFIyT3ZOdDQxNDNtQUtfOF9keFdXMmtTZDFIN0xvenVELXNNYVdsQzZnT3Jud3phMTcxTVEtanVsRmJZeXJZYlI4RVRySkpwQmUxT3JjVGJUTlNQNDF0LXJiSkF2aDdBRzczbVhyVXlHNzNpZlp6UWpyQTg?oc=5",
-      "summary": "Understanding ChatGPT and Codex usage limits | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-11-27T08:46:06Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
-    },
-    {
       "category": "Tech",
       "source": "Ars Technica",
       "title": "Volvo's big batteries: We drive its updated 2028 plug-in hybrids",
@@ -156,18 +168,6 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/4d1307061afabb6b.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "How to apply to OpenWorks and follow up on your application | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWm96THVxRG9rTGtUbFBtN2lpUDJ0RWd3WmI5dHZfeUQ5MWFZdXd0NHQ4YTlMb2otYUxwTUpTMXp4NnRlMmljYmZZSHZydTl3dEl0ZmJMUURVSEl0UXhndFZSWUwwZ0JXRWNiQ3M1OHByWm1yX0FwOTJkNFhRdlFIUVotZDlqT3otXy0xQ0FTeE4yNFdkZW9KazlKbmwyYUpuWmZSeHlLaw?oc=5",
-      "summary": "How to apply to OpenWorks and follow up on your application | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-11-27T07:30:44Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
       "category": "Business Analysis",
@@ -194,6 +194,30 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/0287e898c3be0376.jpg"
     },
     {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "ChatGPT for Academic Researchers | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVUpRbVFTYzdEaUx0dDdXZGF0Ry1lMnF0U0dXQlRObGlOV3k2emx2THM1MVJ2anZjN1pxZF9sai1vOTRqS3FHeXd3TW55NldOaHlVZ21UUWpSNzN2RlRHNEI3SXJvNTBWeF9jX2hXQmlxV0UzcjlGUFZTZW9ybTUyazFwbw?oc=5",
+      "summary": "ChatGPT for Academic Researchers | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-11-26T16:44:48Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Getting started with your dot | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE13di0yRW0tMF9iS1NfZlFCUmVSNEZ6WEVka2U2TkVrMUI5Q0ROdUlrS0tER3NVa0d2eFBUTGdPVERXMXRlMmJET3FVaUxHWFhYOVZJamtBV1JqMGx0MzFKSUdrZmdZNmZPTF8weUdmNmFHdFNVTGNCdTY4QTVjOVE?oc=5",
+      "summary": "Getting started with your dot | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-11-26T14:24:36Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
+    {
       "category": "Tech",
       "source": "Ars Technica",
       "title": "Draining peatlands is responsible for a few percent of our global warming - Ars Technica",
@@ -216,18 +240,6 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/0068b8ea5dfb61eb.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Getting started with your dot | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE13di0yRW0tMF9iS1NfZlFCUmVSNEZ6WEVka2U2TkVrMUI5Q0ROdUlrS0tER3NVa0d2eFBUTGdPVERXMXRlMmJET3FVaUxHWFhYOVZJamtBV1JqMGx0MzFKSUdrZmdZNmZPTF8weUdmNmFHdFNVTGNCdTY4QTVjOVE?oc=5",
-      "summary": "Getting started with your dot | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-11-26T08:10:46Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
       "category": "Tech",
@@ -278,16 +290,16 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/f3e5cfa965ca4080.jpg"
     },
     {
-      "category": "Tech",
-      "source": "Ars Technica",
-      "title": "The FCC has authorized SpaceX to deploy 1 million satellites - Ars Technica",
-      "url": "https://arstechnica.com/space/2026/11/the-fcc-has-authorized-spacex-to-deploy-1-million-satellites/",
-      "summary": "The FCC has authorized SpaceX to deploy 1 million satellites Ars Technica",
-      "published_at": "2026-11-25T18:22:38Z",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/starmind-1152x648.jpeg",
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Elevated errors with Codex GitHub reviews and pull request merges - OpenAI Status",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBmX0U4UjkycEFuVUFUakgtanRJaXk4XzRtckU5ZjRPczZfelpsUmxQNTFFOTNJbUpHc2Y0akJIYllPNDF2QTAwdWVkcUZtYkFUS3hGeXJtTk1BYUdpYThzYUxGYlV6amFnQ2hxZEVDSQ?oc=5",
+      "summary": "Elevated errors with Codex GitHub reviews and pull request merges OpenAI Status",
+      "published_at": "2026-11-25T16:27:02Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c49217ce0571b09e.jpg"
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
       "category": "Zoom",
@@ -312,18 +324,6 @@
       "video_url": "",
       "image_kind": "article",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/a669e0635407ff50.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Codex used less of your allowance than intended - OpenAI Developer Community",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSjZ3S1dDeW5MdWNaZzZQMWtRNGJSTTFXZXZnb1lQVl9wN0dDQ0pZWTFzOFBSZ2gzMGFKeTgxUUlfUXJjdEFyQTVpeE0yeWxUeDBOY1M3NllNN3dkc0k4VVJLVzVyQmZDbUU4QWlkNUt5RE1iV1RUcnpMM2tBbUpDNGZNZUh1T21ScDZfWXFKQQ?oc=5",
-      "summary": "Codex used less of your allowance than intended OpenAI Developer Community",
-      "published_at": "2026-11-25T03:41:50Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
       "category": "Microsoft",
@@ -362,18 +362,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/8d04592f2b994fdb.jpg"
     },
     {
-      "category": "AI",
-      "source": "OpenAI News",
-      "title": "Searching for distant planets with Astra - OpenAI",
-      "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
-      "summary": "Searching for distant planets with Astra OpenAI",
-      "published_at": "2026-11-24T19:08:50Z",
-      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/318YLaAKlMKQFzOdMutjeX/8b6e4e516fd1a7894c97318838f43a0f/searching-for-distant-planets-with-astra-social.png?w=1600&h=900&fit=fill",
-      "video_url": "",
-      "image_kind": "article",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/7a2e7fcf8082432b.jpg"
-    },
-    {
       "category": "Salesforce",
       "source": "Salesforce Developers",
       "title": "Bring Salesforce Developer Docs into Your AI Tools",
@@ -384,6 +372,18 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/e3b68edb7f9c182c.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "OpenAI News",
+      "title": "Searching for distant planets with Astra",
+      "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
+      "summary": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
+      "published_at": "2026-11-24T11:00:00Z",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/318YLaAKlMKQFzOdMutjeX/8b6e4e516fd1a7894c97318838f43a0f/searching-for-distant-planets-with-astra-social.png?w=1600&h=900&fit=fill",
+      "video_url": "",
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/7a2e7fcf8082432b.jpg"
     },
     {
       "category": "Business Analysis",
@@ -432,6 +432,18 @@
       "video_url": "",
       "image_kind": "article",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/e627570cf1288ab6.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "OpenAI News",
+      "title": "Clay helps sales teams win with Codex and ChatGPT",
+      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+      "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
+      "published_at": "2026-11-24T00:00:00Z",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/24rUSNlLR8iXQysKA6dq12/38954f25812d30bf772691824f747b84/clay-seo-1920.png?w=1600&h=900&fit=fill",
+      "video_url": "",
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b5aee8f4defd676c.jpg"
     },
     {
       "category": "Microsoft",
@@ -494,35 +506,11 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/05c0a6ed5fba1126.jpg"
     },
     {
-      "category": "Salesforce",
-      "source": "Google News · developer.salesforce.com",
-      "title": "Salesforce Connect Developer Guide - Salesforce Developers",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQc0llcTRPenhkSk5RbE9HVF92bVdFU3FlUUhlbF82SzZwWmlHVE1IVWRORjJBLTMtRXlhaDBWYVZGUHEySEV4T3M3Nzl3eVNuX3dUYndDZHV6aE85cU9IaWVhQlpyc2lMakZIWUtRUEgycnJMdEtUYkdQWEsxclRlSi1GLVFqUW51WXhqUFEwN3MwM2dIdVFKUDhrbw?oc=5",
-      "summary": "Salesforce Connect Developer Guide Salesforce Developers",
-      "published_at": "2026-11-20T15:50:45Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
-    },
-    {
       "category": "Microsoft",
       "source": "Google News · techcommunity.microsoft.com",
       "title": "Available today: OpenAI's GPT-6.2 Sol and GPT-6.2 Astra in Microsoft Copilot - Microsoft Community Hub",
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNSWpkY1ZTSHpCYlFySXVueGc1ZTJ2UGR4eHB5TmFYRGhmeWhnNC12TEJjSWZZeHNhRHdoa000QWFoYUlDbzUxQl94WnBaV1dwaDAwdlFuSVdhWXdub1kydzcxbVdQcGtsWEFsMkV1dUJfRDNlN0paaW0yUEYwWk94LWt1NFp6YmE3aXRBdHZsdk5NQklGXzBQOTJfdGI3YlBUbnZIM1pXVERzVUVyRTQ4U05CN0xndElUbTh2Wnk2NlVQUDdEV3N3M2Qwd0VuS3JkUGMxMklwblEtSnY0RllZ?oc=5",
       "summary": "Available today: OpenAI's GPT-6.2 Sol and GPT-6.2 Astra in Microsoft Copilot Microsoft Community Hub",
-      "published_at": "2026-11-20T08:00:00Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
-    },
-    {
-      "category": "Microsoft",
-      "source": "Google News · techcommunity.microsoft.com",
-      "title": "Introducing Autopilot, your personal and proactive agent - Microsoft Community Hub",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSWdWV0lmNUVQN1FfRDhLSzBQTFRYckc3ZDBQMjhQcGVZRzNMems4ME83Q3hFeUs5TjY0QzlZMEdxMVpMU0o5THZKREdCUVF1X0JYWkVkN1FJRGQ4LTJBM1pGSlJreXE2dDNpd0E1SUE5RXFUdkRzcXpxQW1MeE1KZjcwbWVoOEhpYm5EVGdvQzJ5Z2tva2I0OWpZTjRCNzZVR21EMFVEVmFFMEZHdkd3N3FROGxROWZrdnpDNGhoMTJxRVAwcWc?oc=5",
-      "summary": "Introducing Autopilot, your personal and proactive agent Microsoft Community Hub",
       "published_at": "2026-11-20T08:00:00Z",
       "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
       "video_url": "",
@@ -590,18 +578,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/a2671f94fe094367.jpg"
     },
     {
-      "category": "Zoom",
-      "source": "Zoom Blog",
-      "title": "What is agentic orchestration?",
-      "url": "https://www.zoom.com/en/blog/agentic-orchestration/",
-      "summary": "Agentic orchestration coordinates work across AI agents, systems, and contact center teams. Learn how it works and what to evaluate.",
-      "published_at": "2026-11-19T14:01:56Z",
-      "image_url": "https://media.zoom.com/images/assets/agentic-orchestration.webp/Zz1mYzg0MTE1NmU0MjExMWYxOWU4MzZlNzk0MWIzOTQ1OA==",
-      "video_url": "",
-      "image_kind": "article",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/0cca644d60a49e7c.jpg"
-    },
-    {
       "category": "Business Analysis",
       "source": "Google News · iiba.org",
       "title": "How AI Helps Me Ask Better Questions as a Business Analyst - IIBA",
@@ -612,18 +588,6 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
-    },
-    {
-      "category": "Microsoft",
-      "source": "Google News · techcommunity.microsoft.com",
-      "title": "Demystifying macOS Platform SSO: How Apple and Microsoft Entra ID work together - Microsoft Community Hub",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPU2V3eVBGaHFBUVhuMF9pXzlBY3RlVjNQRTBZbHFmQlRoRk5WOURIWFRWWmU2dkpqcURQU0JZZ3lDWGR1bEZLXzkxNlBrZWNaa1ZuSE9sbGpNS2dzVFUzOFhOYkJ0bEdEUS1KMXFvOTJqWHV4eGhFNzRJRGVJdlk4NzBPX2pIajhjMjhzUks4WUphVUpXTHhzY1RJOV94VGRoYkthRmdVYXI2X3RIVFBjNzE4ODNiNFFpM2xEajRqS0VjeXRvT3JiZk5YZDhoZXpPY09Xd0RWc0hWMTlBZGhmeGxB?oc=5",
-      "summary": "Demystifying macOS Platform SSO: How Apple and Microsoft Entra ID work together Microsoft Community Hub",
-      "published_at": "2026-11-19T08:00:00Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
     },
     {
       "category": "Microsoft",
@@ -676,9 +640,9 @@
     {
       "category": "Microsoft",
       "source": "Google News · techcommunity.microsoft.com",
-      "title": "Introducing Microsoft-Decision-1.1: Build faster, more efficient AI applications with decision model - Microsoft Community Hub",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQTzI1eklRa0x5N0dyLTAzZ2dlQTBEY0Zza0JyRjBtLURRSVpiWnJOdkJWdTgyanpLLWZuOVE5QVJkcEVWX3h1aXMxSnZfdzQ2TTFDaWc2LS1mYjFUcXY0MjEtRWVkYUlQbHNsSExSQXZQTDdyM1lMV0REaW5MMUs3b2FnWUtxLUEzd1duQzRDOWVYQWw5MndBTXJwV1hBSlhPTDZFVjcxT3NhOUdrRzd5UmRqQVd6TnJCcVBpazBiLXlXZThPa1M5WkxFMHZxYUdPb3FBM0hsZlQxVGZ1QnlqQW5pOGVaQQ?oc=5",
-      "summary": "Introducing Microsoft-Decision-1.1: Build faster, more efficient AI applications with decision model Microsoft Community Hub",
+      "title": "Office at Ignite 2026: From apps to agentic system of work - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbHpFcEt0R2N3eER2aHk0UTE2T2k3ajNzOGRYTjNPSVFZNWxWVkJBWXNtMnIwaFRYNDZjLXRGT2F1Mzc1eWpKa3lJTHFRZTJVM193OWdtTV85RzlLX3ZwQ0JmWXc2cjdVRVRQZ2JfRnZhMU1pdWtTOHhSclFoR3cyWEFIMFBzTUotXzFuWEx0c3djdzhJZlByaEhUWjZDeHNaTm1kdklkWE11bGVHc2QtMF85YjJuNDlfbVhzS2NUc1Y3YzZqVVJIYg?oc=5",
+      "summary": "Office at Ignite 2026: From apps to agentic system of work Microsoft Community Hub",
       "published_at": "2026-11-18T08:00:00Z",
       "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
       "video_url": "",
@@ -696,6 +660,30 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
+    },
+    {
+      "category": "Microsoft",
+      "source": "Microsoft Tech Community",
+      "title": "Multi-tenant management: Tenants, agents, and AI spend in one place",
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-365-blog/multi-tenant-management-tenants-agents-and-ai-spend-in-one-place/ba-p/4573372",
+      "summary": "As AI adoption accelerates, enterprises and managed service providers are managing more Microsoft 365 tenants across subsidiaries, regions, business units, and customers, each with its own configurations, polic…",
+      "published_at": "2026-11-17T18:40:48Z",
+      "image_url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS00NTczMzcyLXBvWkJpQg?revision=17",
+      "video_url": "",
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/91dd9bd3f61e168e.jpg"
+    },
+    {
+      "category": "Microsoft",
+      "source": "Microsoft Tech Community",
+      "title": "Ignite’26 Spotlight: Announcing Microsoft Baseline security mode 2026 General Availability",
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-365-blog/ignite-26-spotlight-announcing-microsoft-baseline-security-mode/ba-p/4572694",
+      "summary": "Security is Microsoft’s top priority At Microsoft, security is our top priority. Through the Secure Future Initiative (SFI) , we're turning lessons learned into stronger security across everything we build and…",
+      "published_at": "2026-11-17T17:00:00Z",
+      "image_url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS00NTcyNjk0LUpYN1dCOA?revision=11",
+      "video_url": "",
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/7b7cee64e21e090c.jpg"
     },
     {
       "category": "Salesforce",
@@ -746,16 +734,16 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/74dbc13da4143893.jpg"
     },
     {
-      "category": "Business Analysis",
-      "source": "Google News · iiba.org",
-      "title": "Events - IIBA Ottawa-Outaouais",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLXVZNTk0OGdCRnEwWVdmZlFTd09VYWJzYW1ETWVsYldlRy1pWmRFRzZtaXgwSXZVVVhLTFNJVU1yc3ppU1hzeEltaVRiM3p0amlZdFJVTFMtdjllczFiU0syN2FjclBFT2Jkc2xBUm9DOVQ0emV0VlYxaFRvQkpfZjBRMWlNQnVURDU5Rzc5ZFdMNnB0dXhmSg?oc=5",
-      "summary": "Events IIBA Ottawa-Outaouais",
-      "published_at": "2026-11-15T19:48:34Z",
-      "image_url": "https://iiba.org/favicon.ico",
+      "category": "Salesforce",
+      "source": "Google News · developer.salesforce.com",
+      "title": "ChatterSettings - Salesforce Developers",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTkZnenh5YUNBeC1hSGwzd1Q0T0FCMy05QzNCOWZzQlFxcmhNRlJUb09VUXU3SnBZOGFmM1JnRDUxOUZnejU5QmhVY3M0UkdNLXFjVjBjQzFURXg2emhGY1JMU05WMkJub3RzMHAwN2lUaHpIX0lTMlYwQ05fSFNEVFE5UUtlZ2hpRWxjNUtoNjZqYWE0LUh6MnRDR0xtUU80Nlo4RnA5UVNUZFlXM1FZaw?oc=5",
+      "summary": "ChatterSettings Salesforce Developers",
+      "published_at": "2026-11-16T02:42:12Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
       "video_url": "",
       "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
     },
     {
       "category": "Business Analysis",
@@ -792,6 +780,18 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/ca92341efbd43de2.jpg"
+    },
+    {
+      "category": "Business Analysis",
+      "source": "Google News · iiba.org",
+      "title": "Orchestrating Value: Ten Skills for the Future of Business Analysis - IIBA",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbmwzeEJBZjFzbjdnREpfRmszSm9GTW9EbUVWaUYycy1ZamFKSnFORkFIa1U4OVNxQ2EtU0tuMWp5Q2ctOHJuTjlSd1JLVzB2dU9DdXZKeDVPVEJIRXJTZTVfVXNKdEZmRVlsSy1WaWtlR0tJSW40WlREYzVTOVZ0ams4eW5XbEVKMTdqSXhzSmRHSjN5ZVVSQV9ERG95czkyN2ozR2xMNA?oc=5",
+      "summary": "Orchestrating Value: Ten Skills for the Future of Business Analysis IIBA",
+      "published_at": "2026-11-11T08:00:00Z",
+      "image_url": "https://iiba.org/favicon.ico",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
     },
     {
       "category": "Salesforce",
@@ -844,10 +844,10 @@
     {
       "category": "Salesforce",
       "source": "Google News · developer.salesforce.com",
-      "title": "ProductRequest - Salesforce Developers",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSDVROExSTVNkMDkzOFpFb1pORThoYmk5bzBGZVV6R1ZLLXdFZjlYTF8wMnk4d0QyR1pyUlpmLVU5Qmx0R0hQNVgweDBWUDVvUmdKV2loMXNsQWwwWTRSYmpjQ21aWUt6REtySnVlb1l2LUlLZ0ZHUDBIb1l6SmNSZUxCRjM3ckh3dmNhMXh4ZGlsUlNnY3JnN05UYUQzU2llYmQ3SWlNRldVWDRBZE4w?oc=5",
-      "summary": "ProductRequest Salesforce Developers",
-      "published_at": "2026-11-07T22:20:13Z",
+      "title": "EducInstitutionOffering - Salesforce Developers",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUnhHejNSYVFBSGVJaXQ1ZGM0cFJPU3M5MFhtVmdELUFyTS1zX3UtOGdVTTl3TEVfYlhPVDJwbVJtWUljS2YxdTJheFdNbW9walg2R0s5SDVLRVhmUWRkZjBGRWE4MDRyRERkTUJmSXJLVWk4Tnd6VzlHVFpTRG9wTlFadnJqRU5NSi00R3dmQWJ5RzBMeFNpVXhOczdUQUdWLVRRRFVOdmsxZzBtWDQ2SFk3cnN6YjRMbDJJOE1GRQ?oc=5",
+      "summary": "EducInstitutionOffering Salesforce Developers",
+      "published_at": "2026-11-07T23:09:38Z",
       "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -856,10 +856,10 @@
     {
       "category": "Salesforce",
       "source": "Google News · developer.salesforce.com",
-      "title": "ApplicationStageDefinition - Salesforce Developers",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMzhXc1VEcWotODd0T2t6STVELXFNUTZBSEIyWGNuZWQxUUVOZW9ZendxdXVWRVVUNlVGdkh2X2k5NXNGTkcwRk50d3hVSkNlMnBmUy03YmlPX0ZpY1JIMzhMZEdHQm1ibF9wdlhRdkg1VVZPc05hX0hBVW5KZFFNRWVER2g1a2lnNmtCZFBwYldaNVNCLWZ0eFcya1haMVRwN01HMTFlaFJzTXJRWU94Z3hzSGxwSGkwQVpKSU1SOTdDT0E?oc=5",
-      "summary": "ApplicationStageDefinition Salesforce Developers",
-      "published_at": "2026-11-07T04:17:09Z",
+      "title": "ProductRequest - Salesforce Developers",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSDVROExSTVNkMDkzOFpFb1pORThoYmk5bzBGZVV6R1ZLLXdFZjlYTF8wMnk4d0QyR1pyUlpmLVU5Qmx0R0hQNVgweDBWUDVvUmdKV2loMXNsQWwwWTRSYmpjQ21aWUt6REtySnVlb1l2LUlLZ0ZHUDBIb1l6SmNSZUxCRjM3ckh3dmNhMXh4ZGlsUlNnY3JnN05UYUQzU2llYmQ3SWlNRldVWDRBZE4w?oc=5",
+      "summary": "ProductRequest Salesforce Developers",
+      "published_at": "2026-11-07T22:20:13Z",
       "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
       "video_url": "",
       "image_kind": "publisher_logo",
