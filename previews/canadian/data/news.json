@@ -1,12 +1,36 @@
 {
-  "updated_at": "2026-11-29T19:23:26Z",
+  "updated_at": "2026-11-30T01:59:17Z",
   "articles": [
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Credit grants - OpenAI Platform - OpenAI Platform",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1uUmxqaWRhOW91WmIxVWZEcXluWlhGLU5TZ2U4aUdNRndWVEtNUU40MDRPY04zVzZKcm4tS09QS0VtQU9ldTJpZV9XOU1TY1N1NGgxWkZNV3BhcW9tYWFoZUVERWRlY1BrOU14ZGZMTHFOZ3FyZXYtS1FoUQ?oc=5",
+      "summary": "Credit grants - OpenAI Platform OpenAI Platform",
+      "published_at": "2026-11-29T23:27:04Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Projects - OpenAI Platform - OpenAI Platform",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0wMUNYUzdnanc1VzlBc0kzR2l6ZDdsbDA2QV9NcEJBUjNZUnMxWHRzd1Jvc2dyWTJIRllQR2lzV29uLVhOVVhiVE54ZUVLV0ZtdU9FM19fdWZfVi00R2E5Q0pVNmYzRktmLVE?oc=5",
+      "summary": "Projects - OpenAI Platform OpenAI Platform",
+      "published_at": "2026-11-29T22:13:57Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
     {
       "category": "Tech",
       "source": "Ars Technica",
-      "title": "Review: VisionQuest is a satisfying end to WandaVision trilogy - Ars Technica",
+      "title": "Review: VisionQuest is a satisfying end to WandaVision trilogy",
       "url": "https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/",
-      "summary": "Review: VisionQuest is a satisfying end to WandaVision trilogy Ars Technica",
+      "summary": "Clever production design, wry humor, and stellar performances make this a worthy MCU addition.",
       "published_at": "2026-11-29T18:23:27Z",
       "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/visionTOP-1152x648.jpg",
       "video_url": "",
@@ -26,30 +50,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
     },
     {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Credit grants - OpenAI Platform - OpenAI Platform",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1uUmxqaWRhOW91WmIxVWZEcXluWlhGLU5TZ2U4aUdNRndWVEtNUU40MDRPY04zVzZKcm4tS09QS0VtQU9ldTJpZV9XOU1TY1N1NGgxWkZNV3BhcW9tYWFoZUVERWRlY1BrOU14ZGZMTHFOZ3FyZXYtS1FoUQ?oc=5",
-      "summary": "Credit grants - OpenAI Platform OpenAI Platform",
-      "published_at": "2026-11-29T17:20:33Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Projects - OpenAI Platform - OpenAI Platform",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0wMUNYUzdnanc1VzlBc0kzR2l6ZDdsbDA2QV9NcEJBUjNZUnMxWHRzd1Jvc2dyWTJIRllQR2lzV29uLVhOVVhiVE54ZUVLV0ZtdU9FM19fdWZfVi00R2E5Q0pVNmYzRktmLVE?oc=5",
-      "summary": "Projects - OpenAI Platform OpenAI Platform",
-      "published_at": "2026-11-29T16:10:02Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
-    },
-    {
       "category": "Tech",
       "source": "Ars Technica",
       "title": "2026 Kindle Paperwhite review: Page-turn buttons are back, for a price",
@@ -62,40 +62,28 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/f7c3aaa43dd30aa9.jpg"
     },
     {
-      "category": "Zoom",
-      "source": "Google News · zoom.com",
-      "title": "Customer Story: monday.com - Zoom",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE41SHFZM3RBVG1Xb1lHcjZLdE1yRzNxekllUHppLUw4T0ltOEVWbWZGZWFjTUZIUktHTGo0SkRBNm1ld3I0TFNkd1lzWVR5dFlYRkN6cWk5WWE0SUZu?oc=5",
-      "summary": "Customer Story: monday.com Zoom",
-      "published_at": "2026-11-28T07:14:38Z",
-      "image_url": "https://zoom.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
-    },
-    {
-      "category": "Zoom",
-      "source": "Google News · zoom.com",
-      "title": "test - Zoom",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQZU9CQjgwZjdmdnhKV1E2ZktFel8wSFZoWDdSNG9iVDFkenpGUEdfX2FmdmJMdTl0NGVkQmoyYlBfZWI5dkotNWhCc2RQUmVzMHFvQUtaSXFGNU04Y2k4OW5hVkJiZndnXzdIMGszWWNJWEtkbzdKS2lxSW00VldJZmpFdzltUjZaeVhNei00MXhfWWN3RE9KbldwX01BZ2UzbzZyOFdER2F6TThHNFhQbV9jSmVvZlhUeWN4NGE2OV9HdDlnVGw3dUhOQVlpTVRhOU43MDdnTXdCb01zOXJOR0ZyYWZEX21sQW41OGdhcW5ISUdaTDhyVWZJQkhzZnRR?oc=5",
-      "summary": "test Zoom",
-      "published_at": "2026-11-28T01:02:34Z",
-      "image_url": "https://zoom.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
-    },
-    {
       "category": "AI",
       "source": "Google News · openai.com",
       "title": "Using the built-in browser in the ChatGPT desktop app | OpenAI Help Center - OpenAI Help Center",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSi1uRW9kMTdsUWlHZlZzRS15b3VMYXVtSDRSVi0wSFFSLWp6aUlXRUNqNkU2NldTOHkxRlFmTWlZRVlRcUIzNEZOU1I3WXhrQmVVV1dxbDIxWFJhZERXSGNTSjFXdDhXcm1jbTBzY0JsNEw3Zkd4MzhLOVhFVUZXMjA2VGRrNGFnXzlPQjlEYmNZZHYwOGpFQThUVXpQQkE?oc=5",
       "summary": "Using the built-in browser in the ChatGPT desktop app | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-11-27T17:56:47Z",
+      "published_at": "2026-11-27T23:51:02Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
+    {
+      "category": "Zoom",
+      "source": "Google News · zoom.com",
+      "title": "Official Zoom Support | Help Center - Zoom",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxON185S0F2TFBVV1U0aWtsLUFNQ3N1bGMtVk1hMGNsRU1VV3lRYnluM1JlcFlncndKQkswRk12R1o0M2pTWlBXUDZKLURWS0w1emdaQksxcGsxc2l0WlZlLVRiVUFyUl9FVVN0dTFTSllhVFlJdjlqallUbW5zX1RFWWxBQjhXX3FIQlVVVDNCMUpwQXFhUnMyeHNCREVTVXdMUmwtQVpQVHJndmIyenl5TUpJNnV6S2VqaFRfOXlPUE4teDlEV1pz?oc=5",
+      "summary": "Official Zoom Support | Help Center Zoom",
+      "published_at": "2026-11-27T21:13:43Z",
+      "image_url": "https://zoom.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
     },
     {
       "category": "Tech",
@@ -170,6 +158,30 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/4d1307061afabb6b.jpg"
     },
     {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Understanding ChatGPT and Codex usage limits | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVXlabXh1MWFtTlJjbmJNZmZ1MlRfczh2RFIyT3ZOdDQxNDNtQUtfOF9keFdXMmtTZDFIN0xvenVELXNNYVdsQzZnT3Jud3phMTcxTVEtanVsRmJZeXJZYlI4RVRySkpwQmUxT3JjVGJUTlNQNDF0LXJiSkF2aDdBRzczbVhyVXlHNzNpZlp6UWpyQTg?oc=5",
+      "summary": "Understanding ChatGPT and Codex usage limits | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-11-27T00:01:11Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Getting started with your dot | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE13di0yRW0tMF9iS1NfZlFCUmVSNEZ6WEVka2U2TkVrMUI5Q0ROdUlrS0tER3NVa0d2eFBUTGdPVERXMXRlMmJET3FVaUxHWFhYOVZJamtBV1JqMGx0MzFKSUdrZmdZNmZPTF8weUdmNmFHdFNVTGNCdTY4QTVjOVE?oc=5",
+      "summary": "Getting started with your dot | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-11-26T23:49:06Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
+    {
       "category": "Business Analysis",
       "source": "Google News · iiba.org",
       "title": "What Hiring Leaders See in Certifications and Upskilling - IIBA",
@@ -192,30 +204,6 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/0287e898c3be0376.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "ChatGPT for Academic Researchers | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVUpRbVFTYzdEaUx0dDdXZGF0Ry1lMnF0U0dXQlRObGlOV3k2emx2THM1MVJ2anZjN1pxZF9sai1vOTRqS3FHeXd3TW55NldOaHlVZ21UUWpSNzN2RlRHNEI3SXJvNTBWeF9jX2hXQmlxV0UzcjlGUFZTZW9ybTUyazFwbw?oc=5",
-      "summary": "ChatGPT for Academic Researchers | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-11-26T16:44:48Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Getting started with your dot | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE13di0yRW0tMF9iS1NfZlFCUmVSNEZ6WEVka2U2TkVrMUI5Q0ROdUlrS0tER3NVa0d2eFBUTGdPVERXMXRlMmJET3FVaUxHWFhYOVZJamtBV1JqMGx0MzFKSUdrZmdZNmZPTF8weUdmNmFHdFNVTGNCdTY4QTVjOVE?oc=5",
-      "summary": "Getting started with your dot | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-11-26T14:24:36Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
       "category": "Tech",
@@ -290,24 +278,12 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/f3e5cfa965ca4080.jpg"
     },
     {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Elevated errors with Codex GitHub reviews and pull request merges - OpenAI Status",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBmX0U4UjkycEFuVUFUakgtanRJaXk4XzRtckU5ZjRPczZfelpsUmxQNTFFOTNJbUpHc2Y0akJIYllPNDF2QTAwdWVkcUZtYkFUS3hGeXJtTk1BYUdpYThzYUxGYlV6amFnQ2hxZEVDSQ?oc=5",
-      "summary": "Elevated errors with Codex GitHub reviews and pull request merges OpenAI Status",
-      "published_at": "2026-11-25T16:27:02Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
-    },
-    {
       "category": "Zoom",
       "source": "Zoom Blog",
-      "title": "Why context is the missing piece in revenue automation - Zoom",
+      "title": "Why context is the missing piece in revenue automation",
       "url": "https://www.zoom.com/en/blog/zra-webinar-replay-nov18/",
-      "summary": "Why context is the missing piece in revenue automation Zoom",
-      "published_at": "2026-11-25T14:42:58Z",
+      "summary": "Most revenue teams have plenty of automation. What they’re missing is context. Erin Kriese and Jared Wexler share a 4-question test for every automation you run and illustrate how one buyer signal can be carrie…",
+      "published_at": "2026-11-25T15:00:00Z",
       "image_url": "https://media.zoom.com/images/assets/ZRA+Teaser+blog+post+recording+webinar+.webp/Zz0wNWFiZDk5ZWU4ZGMxMWYxYTEzZDMyNGU5NGM5MDg1ZA==",
       "video_url": "",
       "image_kind": "article",
@@ -316,10 +292,10 @@
     {
       "category": "Zoom",
       "source": "Zoom Blog",
-      "title": "Plan for the outage before it happens: keep meetings and calls running when cloud goes down - Zoom",
+      "title": "Plan for the outage before it happens: keep meetings and calls running when cloud goes down",
       "url": "https://www.zoom.com/en/blog/meeting-phone-survivability-cloud-outages/",
-      "summary": "Plan for the outage before it happens: keep meetings and calls running when cloud goes down Zoom",
-      "published_at": "2026-11-25T14:42:57Z",
+      "summary": "Zoom Meeting Survivability and Zoom Phone Local Survivability can help you keep your meetings and calls going on your own network when the connection to the cloud drops.",
+      "published_at": "2026-11-25T14:13:00Z",
       "image_url": "https://media.zoom.com/images/assets/cloud+outages/Zz1lYmUzNGQxYWU4MzgxMWYxODFhYzEyZjdhMWZiODMwMQ==",
       "video_url": "",
       "image_kind": "article",
@@ -458,6 +434,18 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
     },
     {
+      "category": "AI",
+      "source": "OpenAI News",
+      "title": "OpenAI and Cisco introduce Shirudo - OpenAI",
+      "url": "https://openai.com/index/introducing-shirudo",
+      "summary": "OpenAI and Cisco introduce Shirudo OpenAI",
+      "published_at": "2026-11-23T21:24:12Z",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/5K7gFDr3r8vgjdIcsW6RVY/aba5325ce7902e5d1499b907f8e78f0b/shirudo-partner-logos-landscape-2x.png?w=1600&h=900&fit=fill",
+      "video_url": "",
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/18dedffbeee10c60.jpg"
+    },
+    {
       "category": "Zoom",
       "source": "Google News · zoom.com",
       "title": "30% off Black Friday & Cyber Monday 2026 - Zoom",
@@ -495,6 +483,18 @@
     },
     {
       "category": "Zoom",
+      "source": "Google News · zoom.com",
+      "title": "Getting Help from Zoom Support | Contact Us - Zoom",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPLU5wU04wZDVQUVJRSUNKbHBucTBHRksxTEdHS25KZUhtR2RId0F4VkZvaXZtdlhDS2ZPa0QzQ3VKMm0zelBneVUzenNTaVRadE52cGRkV2E3cl9JOEdrZDBvVzBfb3hyWmc5ZkpSdUtZTDRFXzVHRXlMUXZYd180RDB4Q3BZY1NMSlVrdkxSSmUzeUk3bGo3TnhCUnpLdTJUWjZsQ3ZfY2RkOGVBY1VaNlJrMGcxc3RBczNWenpkdDFTZw?oc=5",
+      "summary": "Getting Help from Zoom Support | Contact Us Zoom",
+      "published_at": "2026-11-20T18:08:42Z",
+      "image_url": "https://zoom.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
+    },
+    {
+      "category": "Zoom",
       "source": "Zoom Blog",
       "title": "How multi-location businesses scale AI virtual agents with one central team",
       "url": "https://www.zoom.com/en/blog/multi-location-ai-virtual-agent/",
@@ -516,18 +516,6 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
-    },
-    {
-      "category": "Zoom",
-      "source": "Zoom Blog",
-      "title": "Content Studio: Get more from your videos",
-      "url": "https://www.zoom.com/en/blog/content-studio-repurposing/",
-      "summary": "Turn webinars, interviews, product demos, training sessions, and other videos into clips, text, and images for continued use across channels.",
-      "published_at": "2026-11-19T16:50:00Z",
-      "image_url": "https://www.zoom.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/6287b24719b8d614.jpg"
     },
     {
       "category": "Zoom",
@@ -576,6 +564,18 @@
       "video_url": "",
       "image_kind": "article",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/a2671f94fe094367.jpg"
+    },
+    {
+      "category": "Zoom",
+      "source": "Zoom Blog",
+      "title": "What is agentic orchestration?",
+      "url": "https://www.zoom.com/en/blog/agentic-orchestration/",
+      "summary": "Agentic orchestration coordinates work across AI agents, systems, and contact center teams. Learn how it works and what to evaluate.",
+      "published_at": "2026-11-19T14:01:56Z",
+      "image_url": "https://media.zoom.com/images/assets/agentic-orchestration.webp/Zz1mYzg0MTE1NmU0MjExMWYxOWU4MzZlNzk0MWIzOTQ1OA==",
+      "video_url": "",
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/0cca644d60a49e7c.jpg"
     },
     {
       "category": "Business Analysis",
