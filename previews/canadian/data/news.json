@@ -1,17 +1,125 @@
 {
-  "updated_at": "2026-12-04T10:19:26Z",
+  "updated_at": "2026-12-04T19:46:55Z",
   "articles": [
     {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Using the new experience in the ChatGPT mobile app | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPX3B3NDU4RTRjc0ZYNFFqNTAtVnA5VlExQ1BGWWhKUFk2eWt5QmVpMXYxNTktNXBabGc1UTd4WnlKMFMtSWpramp3enV4N3ltby1LclZtZnZuTm1RZUJmcnc0RS1BeUtZOEk4TXZ0dlRPNElWQzd6bUQtaDItal9HU0FiSVVmYXNKcDBCRzVGQnVLREtCelkxQnUwaw?oc=5",
-      "summary": "Using the new experience in the ChatGPT mobile app | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-04T07:14:19Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
+      "category": "Tech",
+      "source": "Ars Technica",
+      "title": "Report: FDA actually discussing Trump's bonkers idea to split MMR vaccine",
+      "url": "https://arstechnica.com/health/2026/12/report-fda-actually-discussing-trumps-bonkers-idea-to-split-mmr-vaccine/",
+      "summary": "The idea of splitting the MMR into separate shots is based on anti-vaccine misinformation.",
+      "published_at": "2026-12-04T19:39:23Z",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/08/GettyImages-2289379931-1152x648.jpg",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c3c5c43a4ca9faad.jpg"
+    },
+    {
+      "category": "Tech",
+      "source": "Ars Technica",
+      "title": "The European Space Agency is seeking its own human spaceflight program",
+      "url": "https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/",
+      "summary": "\"There's a huge uncertainty for Europe if we want to continue exploring space with humans.\"",
+      "published_at": "2026-12-04T18:27:06Z",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2304012313-1152x648.jpg",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/3a1d8eaa71d5f29d.jpg"
+    },
+    {
+      "category": "Zoom",
+      "source": "Google News · zoom.com",
+      "title": "Community - Zoom Community",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdGZEdlQ4cVJCX0c4a2JXQ3NzZ3lzeTJRUW9KUXVPWDMxRU1vcUkzQU5hWEcwNkwtdk9lb1VBZG93bm1MSnJsNkhyeWdGS3VrUmY5RE9GQW9vOXVxV3R6ZHJrblBvcDFlQVZtZGJpckJUeTFVeFJWNE9rSHBVYmZ5dU81TVF5eG9rRzBzNnVhenowVklzc1F5TDQ3NTN6TUpTdEMzU2F3?oc=5",
+      "summary": "Community Zoom Community",
+      "published_at": "2026-12-04T17:51:26Z",
+      "image_url": "https://zoom.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
+    },
+    {
+      "category": "Tech",
+      "source": "Ars Technica",
+      "title": "Robot dogs and drones win DARPA's disaster triage challenge - Ars Technica",
+      "url": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/",
+      "summary": "Robot dogs and drones win DARPA's disaster triage challenge Ars Technica",
+      "published_at": "2026-12-04T17:37:42Z",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-roboscout-cairo-ugv-smoke-high-res-Large-1152x648.jpeg",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/1f4c8db2316ac43c.jpg"
+    },
+    {
+      "category": "Tech",
+      "source": "Ars Technica",
+      "title": "Research roundup: 6 cool science stories we almost missed - Ars Technica",
+      "url": "https://arstechnica.com/science/2026/12/research-roundup-6-cool-science-stories-we-almost-missed-8/",
+      "summary": "Research roundup: 6 cool science stories we almost missed Ars Technica",
+      "published_at": "2026-12-04T17:10:18Z",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/xylophone-1152x648.jpg",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b09c4f9d3367d78d.jpg"
+    },
+    {
+      "category": "Zoom",
+      "source": "Google News · zoom.com",
+      "title": "Virtual Agent How-To Guide ZVA-ZCX - Zoom",
+      "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPMGlJMGpuVkpmeHZlb1dDNDNyelppaEhwUXYyQnR2d011VXFXbUhXYkJjamJObWRrQVRYaDNwQl9IRDEyd0hGUjFqclEzdDVZOXNvb25FTGI2WXo3QzB4WTVxU2N5LVJGOFZRdGJIZk8tc1pzNlVtT1BIR1FueGhwWEZyTmpkWnV2MXpUdGZLVk9HWVA1Z256WDE4Y2ZrX0NadGcwcDhHTWg0cDFEWkFOZ2MwcjBHNnVLcE5KekZhSWpLY3lOc2NFLTBpYXQ5WjhyTkM3cVQ2Z1hjcmVwZVJuaUR4TS14S1M3VTNRRFA2cFB2akhVUUN0dk5Kc3BOaWo1MEhuRzNBVGJKNEt5VW1iMVBDdG5wS3VvV1VERWNmVE8yekg5ZG4zUQ?oc=5",
+      "summary": "Virtual Agent How-To Guide ZVA-ZCX Zoom",
+      "published_at": "2026-12-04T16:29:18Z",
+      "image_url": "https://zoom.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
+    },
+    {
+      "category": "Tech",
+      "source": "Ars Technica",
+      "title": "Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity - Ars Technica",
+      "url": "https://arstechnica.com/space/2026/12/rocket-report-iran-phones-a-friend-for-icbms-amazon-shores-up-launch-capacity/",
+      "summary": "Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity Ars Technica",
+      "published_at": "2026-12-04T16:16:49Z",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/aniil_f9-1152x648-1796399244.jpg",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/faf45ae0738cc143.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "OpenAI News",
+      "title": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "published_at": "2026-12-04T16:00:00Z",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/6wcHLEkeEtCghCAbtZsWQS/f4328839de693e50df949dce0aeb57d9/expanding-ai-access-california-public-servants-social.png?w=1600&h=900&fit=fill",
+      "video_url": "",
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/234dd960152498de.jpg"
+    },
+    {
+      "category": "Tech",
+      "source": "Ars Technica",
+      "title": "An unprecedented El Niño is making a bad climate situation worse",
+      "url": "https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027/",
+      "summary": "The weather pattern could push nearly 50 million more people into food insecurity.",
+      "published_at": "2026-12-04T14:59:01Z",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2017/10/12308593123_9123082aa1_k-1152x648.jpg",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/3e1a90b3914d6f53.jpg"
+    },
+    {
+      "category": "Tech",
+      "source": "Ars Technica",
+      "title": "Win hardware, collectibles, and more in the 2026 Ars Technica Charity Drive",
+      "url": "https://arstechnica.com/gaming/2026/12/win-hardware-collectibles-and-more-in-the-2026-ars-technica-charity-drive/",
+      "summary": "Help yourself to prizes by helping us raise money for good causes.",
+      "published_at": "2026-12-04T12:00:10Z",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/charity-1152x648.jpg",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/fabd0e27554c1863.jpg"
     },
     {
       "category": "Zoom",
@@ -38,18 +146,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
     },
     {
-      "category": "Business Analysis",
-      "source": "Google News · iiba.org",
-      "title": "Cybersecurity Analysis - IIBA",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPU3BhdGxkOVd4c001SXZPRHByWDJjcVAtNDNITTJJVEhrYm5uNU5Oc09nTlQwdG5EMldJY0NvbDRZQnU4elZPYXFUNExpcEhLdUR4UF9RN2IyWGd3MVdlVEVvdzBZaXBObVlJWFBseExiSDVtY0t5NE1HclZoSDhRcm43amJZWnZWaDVGY081V2ZsN3ljY2NQcjc4YnQtR1BoSy1ELUlEcWxsYmFISnFFZDVGbjZHSW55TVVaYllpQ3d5X3lG?oc=5",
-      "summary": "Cybersecurity Analysis IIBA",
-      "published_at": "2026-12-04T01:48:03Z",
-      "image_url": "https://iiba.org/favicon.ico",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
-    },
-    {
       "category": "Zoom",
       "source": "Google News · zoom.com",
       "title": "Using Zoho CRM with Send Meeting Data in ZoomMate and My Notes workflows - Zoom",
@@ -62,11 +158,35 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
     },
     {
+      "category": "Salesforce",
+      "source": "Google News · developer.salesforce.com",
+      "title": "VoiceWorkflowVersion - Salesforce Developers",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOGZnOWZhSWhZOFNMUXdjMk1mUEFJNmxMVWhMY3NMTjlVcWk4Wm8tdThuTEdEcmJVajZCVkxOSnRtTnJWWUVQWkpmVUhlVkpkZm13WmwzUFlVdlpsZjFRblNscEZSWUVrNG5qZHRqUExyeUhBaXB0SXplb1pTRXBDR1J1Ml9fV2FVdHpvRmgzcjlPZ0pxSWk0WTZXQm1lZWZHQ1FvcQ?oc=5",
+      "summary": "VoiceWorkflowVersion Salesforce Developers",
+      "published_at": "2026-12-04T00:18:17Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
+    },
+    {
+      "category": "Business Analysis",
+      "source": "Google News · iiba.org",
+      "title": "How to Show Your Business Analysis Skills Before You Have the Experience - IIBA",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOY0k4bEduSW5nbWdxTF9MUGl3ejFlRWV3VXVVa3hvVEp6anZ2azVib3FKRWhqZTlKWHg3SUhhWjBlbTlTa1F0SDNRS0NRWV9ZZHlLVTkxb29lWDNLYkNNcFdla0t6V08yS2lFZ0VxcUZ1ZUlYYU4tNE5uV20xY2UtQUw1OWRIOGdUMVBoUTZzUTA2ZkpZMndSN3d5Yk1jd09OSEMxQ2U5eWUtME5mdWdXbERSNV9nUDNOMFE?oc=5",
+      "summary": "How to Show Your Business Analysis Skills Before You Have the Experience IIBA",
+      "published_at": "2026-12-03T23:34:32Z",
+      "image_url": "https://iiba.org/favicon.ico",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
+    },
+    {
       "category": "Tech",
       "source": "Ars Technica",
-      "title": "The NSA's six steps to prepare for post-quantum cryptography",
+      "title": "The NSA’s six steps to prepare for post-quantum cryptography - Ars Technica",
       "url": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/",
-      "summary": "Preparing for quantum-safe encryption means securing today's systems.",
+      "summary": "The NSA’s six steps to prepare for post-quantum cryptography Ars Technica",
       "published_at": "2026-12-03T22:46:16Z",
       "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/NSA_Ops_1_Building-1152x648.jpg",
       "video_url": "",
@@ -76,9 +196,9 @@
     {
       "category": "Tech",
       "source": "Ars Technica",
-      "title": "Man dies after eating cheesesteak, deepening mystery of tick-linked allergy - Ars Technica",
+      "title": "Man dies after eating cheesesteak, deepening mystery of tick-linked allergy",
       "url": "https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/",
-      "summary": "Man dies after eating cheesesteak, deepening mystery of tick-linked allergy Ars Technica",
+      "summary": "Researchers still don't know why tick bites sometimes spark deadly allergic reactions.",
       "published_at": "2026-12-03T22:27:30Z",
       "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1230557923-1024x648.jpg",
       "video_url": "",
@@ -110,6 +230,18 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/2b16d248de72d6d4.jpg"
     },
     {
+      "category": "Microsoft",
+      "source": "Google News · techcommunity.microsoft.com",
+      "title": "Congrats to the Winners of the 2026 MECC & MEWC! - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSXpWZjY3WU5vb3JZanl6cU1aTnY3UjlJMXRZbEY5aWEyMlZkWDVMRVM3YUJTZkd4dFpES29ybDJGelJVYkp0Sy1WbVJtSzhFb3VONXlrZ0lBaHlhRGcxYUh0RG0zcXRjOGhhQkd4SWdGVUgyV1ZuX18wVXFmcW5fbnhaNzlFNENLeFFPXzVyWGtCalpSR2NCaENpWjJMUkdMNXJlRWg4S2I?oc=5",
+      "summary": "Congrats to the Winners of the 2026 MECC & MEWC! Microsoft Community Hub",
+      "published_at": "2026-12-03T21:43:00Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
+    },
+    {
       "category": "Tech",
       "source": "Ars Technica",
       "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex - Ars Technica",
@@ -124,9 +256,9 @@
     {
       "category": "Tech",
       "source": "Ars Technica",
-      "title": "Two intact royal tombs discovered in Guatemalan jungle - Ars Technica",
+      "title": "Two intact royal tombs discovered in Guatemalan jungle",
       "url": "https://arstechnica.com/science/2026/12/two-intact-royal-tombs-discovered-in-guatemalan-jungle/",
-      "summary": "Two intact royal tombs discovered in Guatemalan jungle Ars Technica",
+      "summary": "The find could help resolve a longstanding debate about a crucial period in Maya history.",
       "published_at": "2026-12-03T20:35:00Z",
       "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/tombs1-1152x648-1796248048.jpg",
       "video_url": "",
@@ -146,78 +278,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/a0bf8404d6f7a802.jpg"
     },
     {
-      "category": "Zoom",
-      "source": "Google News · zoom.com",
-      "title": "Community - Zoom Community",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORTB1SmlsMGpuRnlLdUZta0hna2ZGZFk3Ql9nY0Y5ei15VF9laW1JODd6U012OXdtelpuUGhNLThJd2x4SHotU09VaWNjSHhxODlhbXFXZkR1aWV1Mmd2QXF1VXJFT0JMNHBxaGltREVCdFNSWkx1WWZtOGplRTBCZGI0RUZNbjRnX2tXTGNBcHFPN2xRWmY2Z1VLd19NeURzWXNuVUFR?oc=5",
-      "summary": "Community Zoom Community",
-      "published_at": "2026-12-03T20:14:51Z",
-      "image_url": "https://zoom.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
-    },
-    {
-      "category": "Tech",
-      "source": "Ars Technica",
-      "title": "Google gives Googlebook OS some much-needed attention in big December update",
-      "url": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/",
-      "summary": "Google is addressing several notable pain points in its new laptop OS.",
-      "published_at": "2026-12-03T20:01:42Z",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/Googlebooks-8-1152x648.jpg",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/cf74a2b24d18c923.jpg"
-    },
-    {
-      "category": "Tech",
-      "source": "Ars Technica",
-      "title": "Ukraine’s robot missions and Russian war casualties both reach record highs",
-      "url": "https://arstechnica.com/gadgets/2026/12/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs/",
-      "summary": "Ukraine quadruples-down on robots as Russia commits more human soldiers.",
-      "published_at": "2026-12-03T19:50:34Z",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Ukraine-robot-with-baby-1152x648.jpg",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/4f1da7fc1eee5e2e.jpg"
-    },
-    {
-      "category": "Tech",
-      "source": "Ars Technica",
-      "title": "NSA advises immediate transition to quantum-safe crypto. What you should know. - Ars Technica",
-      "url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
-      "summary": "NSA advises immediate transition to quantum-safe crypto. What you should know. Ars Technica",
-      "published_at": "2026-12-03T19:28:02Z",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2025/07/GettyImages-1952157610-1152x648-1753386930.jpg",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/1a0d3c59eff4575b.jpg"
-    },
-    {
-      "category": "Tech",
-      "source": "Ars Technica",
-      "title": "Republican senator disrupts Ted Cruz attempt to stack FCC with Republicans",
-      "url": "https://arstechnica.com/tech-policy/2026/12/republican-senator-disrupts-ted-cruz-attempt-to-stack-fcc-with-republicans/",
-      "summary": "Sen. Tillis thwarts plan to confirm FCC candidate in package of 100 nominations.",
-      "published_at": "2026-12-03T19:17:46Z",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/thom-tillis-1152x648-1796323710.jpg",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/56a766ddbf6ef459.jpg"
-    },
-    {
-      "category": "Tech",
-      "source": "Ars Technica",
-      "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing - Ars Technica",
-      "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
-      "summary": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing Ars Technica",
-      "published_at": "2026-12-03T18:39:06Z",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/09/DataOne-drone-image-via-Sustain-SJ-1152x648.jpg",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/5144367dd8a2fa0b.jpg"
-    },
-    {
       "category": "AI",
       "source": "OpenAI News",
       "title": "How we measure alignment - OpenAI",
@@ -228,6 +288,18 @@
       "video_url": "",
       "image_kind": "article",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/bc36426a2ceef539.jpg"
+    },
+    {
+      "category": "Microsoft",
+      "source": "Google News · techcommunity.microsoft.com",
+      "title": "MAI-Transcribe-2.5: #1 on multilingual accuracy and speed, at $0.10 per hour of audio - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQNEdFU0FUWlRnRkV4VzdObFV2Ukw2OUp2VjJKMTB1QlhkUFIxS1d5aDVkeHl6Zk55ZjBQTUl2dUNsVkFyR3otanBqbUdha0F0eHZKVGJIQUNYb1B3Zm1ZNHJrVG1HWDAxak5iaWZzVkNhVW9ZZ242Z2dCWVpFaHFsTW5XZ1R2cTZkOWNCa0ZnSE4wT3E0SGlOTzV5Z3lTTHZhS3ptRjQ1ZW4zRFV0dTV0VVd1enpNMmxfdFMzaUFjaE1DSVdqSHZJSnRKVXlwRTVVanNwSTdYZy15c0dDUWdWQXJCWVBkQQ?oc=5",
+      "summary": "MAI-Transcribe-2.5: #1 on multilingual accuracy and speed, at $0.10 per hour of audio Microsoft Community Hub",
+      "published_at": "2026-12-03T17:11:27Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
     },
     {
       "category": "Salesforce",
@@ -266,28 +338,16 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
     },
     {
-      "category": "Tech",
-      "source": "Ars Technica",
-      "title": "Ford issues massive recall after exhaust leaks kill two - Ars Technica",
-      "url": "https://arstechnica.com/cars/2026/12/ford-recalls-704000-light-trucks-after-two-deaths-from-carbon-monoxide/",
-      "summary": "Ford issues massive recall after exhaust leaks kill two Ars Technica",
-      "published_at": "2026-12-03T15:00:02Z",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2203101891-1024x648.jpg",
+      "category": "AI",
+      "source": "OpenAI News",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows - OpenAI",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "summary": "Intuit and OpenAI build NightFalcon to secure complex workflows OpenAI",
+      "published_at": "2026-12-03T14:16:02Z",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/2L72uPoBSjK97itM3XrvHr/8c94fd50ce5f79ed125d5791815b46a7/Intuit-NightFalcon-SEO.png?w=1600&h=900&fit=fill",
       "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/4e355443b708bc29.jpg"
-    },
-    {
-      "category": "Tech",
-      "source": "Ars Technica",
-      "title": "Flock's cameras are everywhere. Its customers are starting to disappear.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/flock-cuts-28-of-its-workforce-as-surveillance-backlash-grows/",
-      "summary": "Flock is realizing that mass surveillance has a PR problem.",
-      "published_at": "2026-12-03T14:50:20Z",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/flockprotest-1024x648.jpg",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/4475605e1b6adcfd.jpg"
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/1d1ad61da0b482b7.jpg"
     },
     {
       "category": "Zoom",
@@ -338,6 +398,18 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b45e5cbe9546eedf.jpg"
     },
     {
+      "category": "Microsoft",
+      "source": "Google News · techcommunity.microsoft.com",
+      "title": "Ask Microsoft Anything: Microsoft Perception Roadmap, New Capabilities & What's Next - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOU3U5WVRIR1luUHJvbFh5NzVtVHpHeUNXcHJwSEh4MXpMUlJiOTB6Z0FJS0V4R0Q1VXk4MFhLa0djOVpoR1ZQRnZXdG0tdWMzcTlWTldCY1JuQVg3WGtHdGxFX2Q5OEdQYWx4Q3JrZktrWGRzN1N0VWc1SndPTEpRc2lVb25tNjAtN0Z4aV9PLVZXZzdyU1VhVXpadjRTaGtSbTFIbXdSc3NxOFhFYmM4U1BlV1VMTUJUUk1NdUJ4V2l0WEExaU9nUlZRNzZ1T19tdnl3ZlZySDlpMFVQY2xCbmI3dVRTR2puazZPNQ?oc=5",
+      "summary": "Ask Microsoft Anything: Microsoft Perception Roadmap, New Capabilities & What's Next Microsoft Community Hub",
+      "published_at": "2026-12-03T08:00:00Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
+    },
+    {
       "category": "AI",
       "source": "OpenAI News",
       "title": "Joint statement on transition to post-quantum cryptography - OpenAI",
@@ -364,18 +436,6 @@
     {
       "category": "AI",
       "source": "OpenAI News",
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows - OpenAI",
-      "url": "https://openai.com/business/customer-stories/intuit",
-      "summary": "Intuit and OpenAI build NightFalcon to secure complex workflows OpenAI",
-      "published_at": "2026-12-03T00:35:55Z",
-      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/2L72uPoBSjK97itM3XrvHr/8c94fd50ce5f79ed125d5791815b46a7/Intuit-NightFalcon-SEO.png?w=1600&h=900&fit=fill",
-      "video_url": "",
-      "image_kind": "article",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/1d1ad61da0b482b7.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "OpenAI News",
       "title": "The demand for frontier intelligence",
       "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
       "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
@@ -398,16 +458,16 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/39b5bd1c5f203a76.jpg"
     },
     {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "dots Privacy Center - OpenAI",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1TU252QW9SQlE5RDloVFI1RE5RT0hjTkpMdTZ2SDF6ZGJOcTJSQ1VMemFoZHpxWmk5MnlSTW8xNGZFYjVlSHJ3Rkdqa2xRRW14U0RLQ3dlTEUwVDR2c1ZfcTNiWQ?oc=5",
-      "summary": "dots Privacy Center OpenAI",
-      "published_at": "2026-12-02T19:40:39Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
+      "category": "Microsoft",
+      "source": "Microsoft Tech Community",
+      "title": "Create and edit diagrams with Microsoft Visio Desktop MCP (Preview)",
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-365-blog/create-and-edit-diagrams-with-microsoft-visio-desktop-mcp/ba-p/4571756",
+      "summary": "Today we're announcing the preview of Microsoft Visio Desktop MCP . It lets compatible AI clients, such as GitHub Copilot in Visual Studio Code, help create, read, and update diagrams directly in the Visio desk…",
+      "published_at": "2026-12-02T17:21:54Z",
+      "image_url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS00NTcxNzU2LTY2NjBVYQ?revision=10",
       "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b33cf53986f3051b.jpg"
     },
     {
       "category": "AI",
@@ -424,18 +484,6 @@
     {
       "category": "AI",
       "source": "Google News · openai.com",
-      "title": "Deal Strategy, Japan - OpenAI",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA3QTlnUXFwaVRWOGV0NHlnV3VaTVAyWDI4VUlvSlVmck1SaHFoOGJWZUlKWGVKaDBYZjZ4T3M4MGtUZk5kQVFrYVRZTzYzcWZDcnNEblJvZGJkZHRNQm4xeG1YVnB4c01RcTdJ?oc=5",
-      "summary": "Deal Strategy, Japan OpenAI",
-      "published_at": "2026-12-02T16:03:20Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "Google News · openai.com",
       "title": "Dots are going global: Available in Plus, Pro, Business and Enterprise worldwide - OpenAI Developer Community",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQWxnWklHTkRDcndFdmFLaTY1MnQwT3dGNldnc0RsbGY5OEQzMGF5SUNHeTdSVVpxd1hqQThJdGk2TmRvdy0tanhfbWRWZlMwaTRvV2lLRFcwcUNyTVBPanF5MlZnQlFOR2xnWk8zTnpmaGVXejdNeDQzS01fUnJjeUljNDZNbUdpY1BLenhZRnVOVzV2clJsSFFXS1Z5eHViWnBzWm4tVDJUS3J2TUhKeTZmMzQzOE0?oc=5",
       "summary": "Dots are going global: Available in Plus, Pro, Business and Enterprise worldwide OpenAI Developer Community",
@@ -444,6 +492,18 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "OpenAI News",
+      "title": "Bringing dots to more people in ChatGPT - OpenAI",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "summary": "Bringing dots to more people in ChatGPT OpenAI",
+      "published_at": "2026-12-02T14:35:41Z",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/5Nf5FAzYqmj5rzIShrUEd0/2f12133e0414e412e9894da98bc095bb/SEO_card.png?w=1600&h=900&fit=fill",
+      "video_url": "",
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/3529f7106a261504.jpg"
     },
     {
       "category": "AI",
@@ -470,6 +530,18 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/31b07726c4c74d72.jpg"
     },
     {
+      "category": "Zoom",
+      "source": "Google News · zoom.com",
+      "title": "Three Benchmarks, Three #1s: Zoom Scribe 2.1 Pro Leads Voice AI Accuracy - Zoom",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQN2dtZzRPbkUzb1BHdF9wcmM5S0hJWDBGS0xFTGNlYVpCYW9HWkYyanduaXFmRGJsTUFtM25Oc21iejVkNXpYNmluclBld2ZNYmt0cmkyTGsyeXRiMnZrcUc4NWtLd2xFejZpYmNXRGljQV9lMGNZYVkwcnFrQkFxR0Y4SkJDX0hDTWplVGdmWnZnZw?oc=5",
+      "summary": "Three Benchmarks, Three #1s: Zoom Scribe 2.1 Pro Leads Voice AI Accuracy Zoom",
+      "published_at": "2026-12-02T08:00:00Z",
+      "image_url": "https://zoom.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
+    },
+    {
       "category": "Microsoft",
       "source": "Google News · techcommunity.microsoft.com",
       "title": "What's New in Copilot in SharePoint: December 2026 - Microsoft Community Hub",
@@ -482,28 +554,16 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
     },
     {
-      "category": "Microsoft",
-      "source": "Google News · techcommunity.microsoft.com",
-      "title": "Which Microsoft Dynamics 365 Partners Are Recommended in the UK? - Microsoft Community Hub",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNc2dnbmxtYlNGZjZoM05mOWlWc1ZNc2JfeXFQSHBESjZWR2Y3WjhTSS1QUUJyZVNqdjJUVXM4NHNoVzNTVGJqdzlVNWQ4QkVsb25TODRGYzRrRUZKVFRrVGV3bFJGcHdISnpLUHoyV1lWNm0zSl9sWUszNV9LWmo2ZzA4N1lISU1fVW9BUTAwZ1RVYjRlenh3MVpDS3ZaRzlSZ3FQV1F1U215bzZvNU94SjhCOGE1MGRVNUVXWmNrRmJ6S2g3VHlYaEtZMzJhM18ycl9COGxWaFBpYk1EaklLcTVSbFd0UQ?oc=5",
-      "summary": "Which Microsoft Dynamics 365 Partners Are Recommended in the UK? Microsoft Community Hub",
-      "published_at": "2026-12-02T08:00:00Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
+      "category": "AI",
+      "source": "OpenAI News",
+      "title": "OpenAI and AWS expand partnership at re:Invent - OpenAI",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "summary": "OpenAI and AWS expand partnership at re:Invent OpenAI",
+      "published_at": "2026-12-02T02:52:05Z",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/3LqS85T7rW62goNRkfPevN/f46756085ee4c5f743e775af131f55de/openai-and-aws-expand-partnership-at-re-invent-social.png?w=1600&h=900&fit=fill",
       "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
-    },
-    {
-      "category": "Microsoft",
-      "source": "Google News · techcommunity.microsoft.com",
-      "title": "Make the most out of your Microsoft go-to-market resources with new GTM Titan Skilling - Microsoft Community Hub",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQR2t2MU9BaXhpMjZ3WDdkRDRYcnZRektVa1c2Y1g0Z0RwSzA5czA3a1MzNkpXdmFCMVFJR1EwUXJVNHRGcjd2WjBvUGd0VWdhaHZKQjhTQTl0eGR4dXFRY2JDVXUxazJjSHBuUUNlZzlNTEJLTTU2MFp5SkJtRXdyc3M2ME9ESkxFZVFOQlVOMWtReTVTZmo1azZKQ3hsTzRIalM4bC1BbTlIbklJaGkySlN1Uk9QMVBLNkZVQ21ZWkN5a1VTWWNVNW03aXQyd0plOW1qaGJQQXo?oc=5",
-      "summary": "Make the most out of your Microsoft go-to-market resources with new GTM Titan Skilling Microsoft Community Hub",
-      "published_at": "2026-12-02T08:00:00Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b29b51bc2fb2a142.jpg"
     },
     {
       "category": "Microsoft",
@@ -530,40 +590,28 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
     },
     {
-      "category": "Zoom",
-      "source": "Zoom Blog",
-      "title": "Corporate event ideas: 21 ways to engage employees, customers and partners",
-      "url": "https://www.zoom.com/en/blog/corporate-event-ideas/",
-      "summary": "Explore 21 corporate event ideas for in-person, virtual and hybrid formats to engage employees, customers and partners, with budget tips and a planning checklist.",
-      "published_at": "2026-12-01T19:35:25Z",
-      "image_url": "https://media.zoom.com/images/assets/Getty+image+for+SEO+plan/Zz01NDE2MWFhOGVkYmYxMWYxYTQzMGM2NGVhOWU2M2ZlNA==",
-      "video_url": "",
-      "image_kind": "article",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/26a15f3dbba48c0a.jpg"
-    },
-    {
-      "category": "Zoom",
-      "source": "Google News · zoom.com",
-      "title": "Zoom joins UK Government's SME Technology Adoption Accelerator to help small businesses take advantage of AI - Zoom",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOb2pGR19kem00eDQtRzlzczdjVXptY1YtY2hoUHRRckNNVlE5a2NNcm9PNkp0Z2ZYMGotZlhXcXJCdGZBY09udVZjZDNDRm05VFM5ckF1MFQ5cGVoVUtDNXdjMzE3YUVrZ3dZLWVhdUFvYVpPZ0J0T2p4RG1sZldpckI4c1pMdFk4VWVzaUNNMHlZSVJjLTlsdEQ1VG9ybzlocHNBdlZkMV9XOVF6eW1MUnJaQnJXNjgta3BvWmVaWFBsVUxVdFBMT1hR?oc=5",
-      "summary": "Zoom joins UK Government's SME Technology Adoption Accelerator to help small businesses take advantage of AI Zoom",
-      "published_at": "2026-12-01T17:56:48Z",
-      "image_url": "https://zoom.com/apple-touch-icon.png",
+      "category": "Microsoft",
+      "source": "Google News · techcommunity.microsoft.com",
+      "title": "A more powerful Excel: New functions and Copilot capabilities - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQa1N0NjBQOEtjZXBvYnR3YmVuTUdJRDBkTU5ncUo2WDFidU1PY21CeXkwd2twZTQ2U0VHNVI5N3hQUkgwYW53VklNNlJ0RkQxWWtQTElKMlk0enp5LW9VeWFGU2w2SzJMZzFIdzRkWVM4NmNja0F5ZDhzR2hzMTVFNzE4Zm1IcjVDS1Z5QzZoQ0xxd0oxLW1WYVY4WXlUcm05b3pwdjJTMUdUeE9TbEVOektZMEVXbGJuTmVN?oc=5",
+      "summary": "A more powerful Excel: New functions and Copilot capabilities Microsoft Community Hub",
+      "published_at": "2026-12-01T17:34:46Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
       "video_url": "",
       "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
     },
     {
       "category": "Microsoft",
       "source": "Microsoft Tech Community",
-      "title": "Create and edit diagrams with Microsoft Visio Desktop MCP (Preview) - Microsoft Community Hub",
-      "url": "https://techcommunity.microsoft.com/t5/microsoft-365-blog/create-and-edit-diagrams-with-microsoft-visio-desktop-mcp/ba-p/4571756",
-      "summary": "Create and edit diagrams with Microsoft Visio Desktop MCP (Preview) Microsoft Community Hub",
-      "published_at": "2026-12-01T08:00:00Z",
-      "image_url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS00NTcxNzU2LTY2NjBVYQ?revision=10",
+      "title": "What's new in Work IQ at Ignite 2026: agents that get work done",
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-365-blog/what-s-new-in-work-iq-at-ignite-2026-agents-that-get-work-done/ba-p/4572219",
+      "summary": "Every team has someone who remembers the backstory. They know why a decision was made, and they know who you should talk to. That knowledge is invaluable. It can also bury them in everyone else’s work. Agents h…",
+      "published_at": "2026-11-30T21:21:30Z",
+      "image_url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS00NTcyMjE5LVhDRWpQTQ?revision=9",
       "video_url": "",
       "image_kind": "article",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b33cf53986f3051b.jpg"
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/18770784cbcb365b.jpg"
     },
     {
       "category": "Microsoft",
@@ -572,6 +620,18 @@
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMUhZWVFoeGd5SmU5V1E3WjFyaWtpV3ktNS1na3E0QmNWdlV1S0lSNzJtZkJGRURvMXpHcjJGeEFMNU4xVHFYb0dEdTNjT0o2WnpnUGxiUHpvbVFyc1liZlluSktKeC1LWHc5YVNYMk1HWmR1WmhZVTBqbG4zMkJxNEFtQkhrSUoyOFFFWjBrU1A5a2JzZ2FWckl0VDkxQ2ZkQXZZS1J3LWNlbVgwMXNZWWRvX1p1eXdJT194NmZ1emNPSlk?oc=5",
       "summary": "Defend the Tenant: Putting cybersecurity skills into practice Microsoft Community Hub",
       "published_at": "2026-11-30T21:14:17Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
+    },
+    {
+      "category": "Microsoft",
+      "source": "Google News · techcommunity.microsoft.com",
+      "title": "Build your own data types right in the Excel grid - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbEg3eGpDaGxwLU9Ma3UxRjViX1RNWS1vR3hqZjh2VXVXZnZON2xIR3BSTmdqVnd4UjJoOVFfMEUtcXFUX2VLVWNWVXJtdEtyVUd5OU5qWWU4QU1MUlFkOFp4UUd1ZGJ5Q3Q0UWFZUzRfUzNOUXFHeklsYjhGNUJ2cGJRX09Kc0NDMmtmM2lUX0FsUFZIcU9KZl9VN2ZPRW9ydDk5UzlxQTZlSzBLWDNfTlFyVElSV1hWNVBuSzY0QQ?oc=5",
+      "summary": "Build your own data types right in the Excel grid Microsoft Community Hub",
+      "published_at": "2026-11-30T08:00:00Z",
       "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -638,18 +698,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/9aaa29f3fbea88e9.jpg"
     },
     {
-      "category": "Microsoft",
-      "source": "Google News · techcommunity.microsoft.com",
-      "title": "Save new files automatically to the cloud in Office apps for Windows - Microsoft Community Hub",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbU5JSFJXTHNEempmRzRaZFZKX2RpelVsZE1XU3o5eUNQbWZZQWVhM2NNOXR0Mm1vN09ZX2tHY0lyQUpfRzhfYmJqR3RZeDFHNUs5MEF0MTFBUldDanVlZDNFTm9ka2Y0am9UNl9BcTNvR01NTHRMUE00WTRfQUpsVldCWURxWlpDYW9LMDQyMHBKaFNBZ3RzMkhtNHB4Q2tCZXQydVBUZE5OeXNYVmcwZXBsdXhWeWhWYnl1SkpzdXNWWmxiWTFwUTVBWEtlNW5TX0xSUVBTMGI?oc=5",
-      "summary": "Save new files automatically to the cloud in Office apps for Windows Microsoft Community Hub",
-      "published_at": "2026-11-25T08:00:00Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
-    },
-    {
       "category": "Salesforce",
       "source": "Salesforce Developers",
       "title": "Bring Salesforce Developer Docs into Your AI Tools - Salesforce Developers",
@@ -674,30 +722,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/e738b38290616cbc.jpg"
     },
     {
-      "category": "Microsoft",
-      "source": "Google News · techcommunity.microsoft.com",
-      "title": "What’s New in Microsoft Copilot | November 2026 - Microsoft Community Hub",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYVFIbEUwdnFOakYya1U4Rkk3Y1Y0dXdKSG8zQnVRZ1ktTHpHU3RzY0xQUGtvYk1MOEJveVRWcXloQ2J5TkI5cUVEVmVycE03QmZhcFZ0NDUyUDFxNldUcEVRMk1vRlNQckxaWHBxaVlDcnk1Uk5IcHFsdnFUMEpZdG1tR19VaGtRcFJSQ3VxODQ1dVBZUmZ1aURyRGNUR2VvYXFGZjNfRUpoN2wzczFxOEh2WDNUamd5c256YUZ4VTFkSlEw?oc=5",
-      "summary": "What’s New in Microsoft Copilot | November 2026 Microsoft Community Hub",
-      "published_at": "2026-11-24T08:00:00Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
-    },
-    {
-      "category": "Microsoft",
-      "source": "Google News · techcommunity.microsoft.com",
-      "title": "What's New in Excel (November 2026) - Microsoft Community Hub",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVnFWSm82VXllNTZYUmt0Rl9sbV9wMURhS1YyS1AwZzFITGpkREYzdWdreHBOb3ZScnVFSlhsZUd5T0l6aVp4UFJrRmF4cl9NeWlwS2E1SEJnTkQzeHdGUlAyejhRSXdyY0JoMnpMTExxaEpXVW4xUEVxdkdaWV9lREJ5TTVheXUzc2xHbW9rM01HSTdwekE?oc=5",
-      "summary": "What's New in Excel (November 2026) Microsoft Community Hub",
-      "published_at": "2026-11-24T08:00:00Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
-    },
-    {
       "category": "Business Analysis",
       "source": "Google News · iiba.org",
       "title": "BA Connect Georgia 2026 - IIBA",
@@ -710,16 +734,16 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
     },
     {
-      "category": "Microsoft",
-      "source": "Google News · techcommunity.microsoft.com",
-      "title": "Rotating credentials in Azure API Management - Microsoft Community Hub",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRUpYZEsyVUZucmRMZ3kxRjkxa3F3bU9ldW1iNHZiS2h2Z2ZkclNBSnY5VGhsLXl1MWpwdFZBR1pPMjN3X1hZLWNvYVFRSGMxVmZLazlkUUY3LTNMYi1sQmtCeWdrNHlreldNV2hyT2NpQmZLdVpIa1NYcnAxcndzLUl1SDhlUmFEUk9xN29zZjZEZGdXdGI2TWdQUFNBVHRjdHBoWm5BX2RvT1NGaGx0c2c2YkxNM3Ji?oc=5",
-      "summary": "Rotating credentials in Azure API Management Microsoft Community Hub",
-      "published_at": "2026-11-21T08:00:00Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
+      "category": "Salesforce",
+      "source": "Google News · developer.salesforce.com",
+      "title": "Get Started with the Salesforce Connect Cross-Org Adapter - Salesforce Developers",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdFd6czNrXzB5enpseXVkMEVCMHU0WElNVEtjenNRQWM3eHdsMG5XU3VyYTlCTzJXTTBkdUdYbDgtTk1mODZUaUhaV3RkYTlKM2h5b1FLNWRFTDdjQngzNlVXODR1aUd2bWh2RGZQSFloYVJlanhaODEyeDIxdXU3RTJiTkZQbFpJeVQ1YjI2NF9oS250VHl1VDRoanJwMko5NkhESHRwWDlydw?oc=5",
+      "summary": "Get Started with the Salesforce Connect Cross-Org Adapter Salesforce Developers",
+      "published_at": "2026-11-20T15:15:37Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
       "video_url": "",
       "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
     },
     {
       "category": "Salesforce",
@@ -784,10 +808,10 @@
     {
       "category": "Salesforce",
       "source": "Salesforce Developers",
-      "title": "Agentforce Metadata Types in Winter ’27: Dive into AiAgentDefinition",
+      "title": "Agentforce Metadata Types in Winter ’27: Dive into AiAgentDefinition - Salesforce Developers",
       "url": "https://developer.salesforce.com/blogs/2026/11/agentforce-metadata-types-in-winter-27-dive-into-aiagentdefinition",
-      "summary": "Explore two new Agentforce metadata types in Winter ’27 that simplify managing, retrieving, and deploying agents across Salesforce orgs. Learn how these enhancements streamline agent versioning and development…",
-      "published_at": "2026-11-11T16:00:42Z",
+      "summary": "Agentforce Metadata Types in Winter ’27: Dive into AiAgentDefinition Salesforce Developers",
+      "published_at": "2026-11-11T08:00:00Z",
       "image_url": "https://d259t2jj6zp7qm.cloudfront.net/images/20261110110101/Generic-B-8-e1794337302733.png?w=1000",
       "video_url": "",
       "image_kind": "",
@@ -807,6 +831,18 @@
     },
     {
       "category": "Salesforce",
+      "source": "Google News · developer.salesforce.com",
+      "title": "Surveys - Salesforce Developers",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNN2NIXzkyVURFZk9qeGFoaTd5Q2RmSWVuc1VnOENnN2RHenFJeG9TRDR5TlFaa2dLNEU1X1YxaldDbU1FV0pFeG1aN0JJbWIwWFZfRGh3TEp4aU53aFp5dUhMWlhKNU5BQkJ0bnZMWGdxRWlJN1h4amx2TXpkNDZQbzhJMFY0RGJybHdiUmlQR0tmQVJkeW5lSkhaeU9JSV91MDBEVkJBWUg?oc=5",
+      "summary": "Surveys Salesforce Developers",
+      "published_at": "2026-11-10T01:53:32Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
+    },
+    {
+      "category": "Salesforce",
       "source": "Salesforce Developers",
       "title": "Quick Pages (Beta) を Developer Edition で試す : 有効化からページの作成まで",
       "url": "https://developer.salesforce.com/blogs/2026/11/quick-pages-beta-developer-edition-jp",
@@ -819,47 +855,11 @@
     },
     {
       "category": "Salesforce",
-      "source": "Salesforce Developers",
-      "title": "Amazon Bedrock から MCP サーバー経由で Salesforce を触る",
-      "url": "https://developer.salesforce.com/blogs/2026/11/jp-access-salesforce-from-amazon-bedrock-via-mcp-server",
-      "summary": "自分で作った AI エージェントからも、Salesforce Hosted MCP Server 経由で Salesforce のデータを読み書きできます。Amazon Bedrock と Strands Agents のエージェントから、ケースの優先度を判断して書き戻すまでを、コード付きで解説します。 The post Amazon Bedrock から MCP サーバー経由で Salesforce を触る app…",
-      "published_at": "2026-11-06T23:26:57Z",
-      "image_url": "https://d259t2jj6zp7qm.cloudfront.net/images/20261106171448/2026-11-07_10-11-59.jpg?w=1118",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/a7b729ec1c537f40.jpg"
-    },
-    {
-      "category": "Salesforce",
-      "source": "Salesforce Developers",
-      "title": "Metadata Grounding: Let Your Coding Agent Search Your Org by Intent",
-      "url": "https://developer.salesforce.com/blogs/2026/11/metadata-grounding-let-your-coding-agent-search-your-org-by-intent",
-      "summary": "Introducing Metadata Grounding MCP (Beta). Learn how coding agents can search Salesforce org metadata using natural language, discover existing components, and reuse what's already built. The post Metadata Grou…",
-      "published_at": "2026-11-05T16:00:55Z",
-      "image_url": "https://d259t2jj6zp7qm.cloudfront.net/images/20261104084827/Generic-A-11-e1793810926525.png?w=1000",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e6e1f8340cc0ca0e.jpg"
-    },
-    {
-      "category": "Salesforce",
       "source": "Google News · developer.salesforce.com",
-      "title": "Find Your Server URL | Connect MCP Clients | Hosted MCP Servers - Salesforce Developers",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZG5jZlpwQU9MdDNKbWhyekh4R0E2Z29sOVdVVGtfcWFOd3hITmxTeHo3RmtBWWpXREh6c0VsZjFhRVY0bkdwcmtPSm1MdUM5Ry1Xd3A5N0M1V0ppR2FCN0Zib1lkN1NpNHRBb3AxcUVMV3B2cTNHd0c2YzFkYjlKQVpCYUdTa3VOZ2dtcFM1ZHF1Zw?oc=5",
-      "summary": "Find Your Server URL | Connect MCP Clients | Hosted MCP Servers Salesforce Developers",
-      "published_at": "2026-11-05T06:42:01Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
-    },
-    {
-      "category": "Salesforce",
-      "source": "Google News · developer.salesforce.com",
-      "title": "BusinessLicense - Salesforce Developers",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcksxYjdFYm1QNnpmeWs1NHZnOFpjQUhBdDJzMktyUDJYbWNDVHE2YS1VUkxlXzlNT1dTTU9zc01BMXdJN3FOYzFpeG9Jc0xfUmdOc0dseFlmaHRkX0NwaUZudklCVG1kcTd1S2RtZVFobWNQOGh2NTh2MDFXOWdJSzFpa2MzX3lpTkxSbTl5ckMxa0VQeERZSFVLd05KaGlOcFhzQVE2dDhsaElt?oc=5",
-      "summary": "BusinessLicense Salesforce Developers",
-      "published_at": "2026-10-30T13:19:29Z",
+      "title": "cgcloud__Visit_Template__c - Salesforce Developers",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaDlNdkdyRTNOZ2lzdmlocUZJcEJWMW8ya1lQOWdfM2pjOWZMX1RnTHFNeXlnckZGc1A0U1k2bVFhczl6Q0FHVXBlWFdWYWZlVVFOOVpSMGNSM1I2MG9zWjNEVFlpZ1AzY19PT3duQ3pDMjEwb1dhQ20zVjhjNnRsUGVjSnBqc3FmdUpQZkR4ZTMxS1dpa0RDdV9xZld1RDA1MWVNOHdOZ3lXYmV0QW5id0NjTVo5TUU?oc=5",
+      "summary": "cgcloud__Visit_Template__c Salesforce Developers",
+      "published_at": "2026-11-08T11:55:10Z",
       "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -872,6 +872,7 @@
     "AI",
     "Zoom",
     "Tech",
+    "Business Analysis",
     "Business Analysis",
     "Business Analysis",
     "Salesforce",
