@@ -1,10 +1,34 @@
 {
-  "updated_at": "2026-12-05T12:10:50Z",
+  "updated_at": "2026-12-05T20:39:42Z",
   "articles": [
     {
       "category": "Tech",
       "source": "Ars Technica",
-      "title": "TikTok pushed looksmaxxing, self-harm videos to fake teen accounts",
+      "title": "China's military conducted the 'first ever' test of a new kind of space weapon",
+      "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+      "summary": "\"China appears to have done something the United States has not done.\"",
+      "published_at": "2026-12-05T20:24:32Z",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/sy-33_vantor-1152x648.jpg",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/f41b83f576784725.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "OpenAI News",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography - OpenAI",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "summary": "Joint statement from OpenAI and Anthropic on recent advances in cryptography OpenAI",
+      "published_at": "2026-12-05T17:35:04Z",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/2MJtI9kaVZZBILsFWfrO3Y/820e9939bd9ffdd70ee79e74cca8b6de/joint-statement-openai-anthropic-cryptography-social.png?w=1600&h=900&fit=fill",
+      "video_url": "",
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/eed43df230ef53bd.jpg"
+    },
+    {
+      "category": "Tech",
+      "source": "Ars Technica",
+      "title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole",
       "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
       "summary": "Researchers say one in four recommended videos violated TikTok's own safety policies.",
       "published_at": "2026-12-05T12:00:40Z",
@@ -36,18 +60,6 @@
       "video_url": "",
       "image_kind": "article",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/05c0a6ed5fba1126.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "OpenAI News",
-      "title": "Sierra completes 3 months of work in 2 days with Codex - OpenAI",
-      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "summary": "Sierra completes 3 months of work in 2 days with Codex OpenAI",
-      "published_at": "2026-12-04T23:17:08Z",
-      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/5mpKOX08Mu3GehDy7Tc9Ts/67d3138e9e55851fb909c1ff4a566710/Sierra-SEO-1920.png?w=1600&h=900&fit=fill",
-      "video_url": "",
-      "image_kind": "article",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/ba382e8a13f5e804.jpg"
     },
     {
       "category": "Tech",
@@ -88,92 +100,8 @@
     {
       "category": "Salesforce",
       "source": "Google News · developer.salesforce.com",
-      "title": "Build and Extend with AIforce Workshop - Salesforce Developers",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYVlMUmhKd2piM2psWm5QT3ZGdXpoWVFQMThIdnRqREhQZm1Wd0VkcUdibFYwcHEwNkJFM0tNM2NDeE1sVmZ2MmFHWF85aHhhSEFqQzBVYU54dk5ILUxrem56bUNMRlNBUXFtYng4S0VHVzg5a1FCOHhFa20ybldrTlRxdkUxOGlxdDBuZURyN2pxdFJRcmQ0ZUN3YkY0UDBYaWo4RndZTEVHaXp6Njk4Q1NzV2E?oc=5",
-      "summary": "Build and Extend with AIforce Workshop Salesforce Developers",
-      "published_at": "2026-12-04T22:37:49Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
-    },
-    {
-      "category": "Salesforce",
-      "source": "Google News · developer.salesforce.com",
-      "title": "Introduction to AIforce Workshop - Salesforce Developers",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZDlMeE5mWEtLazFJazFFVXhtTXBvZVNtcXhtOUF2NnVva0pNYmV3MkFtN2VlemNnYVg0X3I5QWtFVkY2ZkpUZm9wd3ZYaTFhVGZ4bHRhRzNSWlNVQS1LcXkyb0ZUOVNicGVVZHhRZ3hxTno3TnNOc1k0UzQtZTNrUkQ4OUpia21TNGFLcmRGMFh2NEdQNUc3T1hFOA?oc=5",
-      "summary": "Introduction to AIforce Workshop Salesforce Developers",
-      "published_at": "2026-12-04T22:37:49Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
-    },
-    {
-      "category": "Salesforce",
-      "source": "Google News · developer.salesforce.com",
-      "title": "Introduction to AIforce Workshop - Salesforce Developers",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSG5oa0NhRnNHQ0xIandxdFFjQXZDVDdCUWNrbjQ4Z1pFSmdoOEtvTG56cXJ4aEF4dS1FaS1xYjVNYXd1Nnl5QWFOQk5lcGplMG1MLU45TWVDWUkzbzFNMXhvNVFNdWZMbkdYUEdKTTNlelVaWlhFVUFmMVNpa3k4M0ZQUnpsU3VPLXpOclMzWllTNGhncUFvZVUzN1lyZFVCM0Y0WHR5ZU9yV2pQQmdIOEdvdw?oc=5",
-      "summary": "Introduction to AIforce Workshop Salesforce Developers",
-      "published_at": "2026-12-04T22:37:49Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
-    },
-    {
-      "category": "Salesforce",
-      "source": "Google News · developer.salesforce.com",
-      "title": "Introduction to AIforce Workshop - Salesforce Developers",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbS1JSzM1TUhnOWY5WFg0eEt1YnZiaENGTkVFRUV1WlQ0V0hZYzJTWHRxODlFRUFIUGpPc1BScFpoTnJoWFg2R2QxaUR1di1tR1AwVVpnZXYzMjk4OElvOElDZGVjbG55ZGk3NE5wblk4aldrWmkzNU1NeFRsYUM5bzVmOEVQWGRLV2hBUy1nWQ?oc=5",
-      "summary": "Introduction to AIforce Workshop Salesforce Developers",
-      "published_at": "2026-12-04T22:37:49Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
-    },
-    {
-      "category": "Salesforce",
-      "source": "Google News · developer.salesforce.com",
-      "title": "Introduction to AIforce Workshop - Salesforce Developers",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOWFjLXFOSDJmVnlxYm5tLWJBay1IRFpJbnVJUUgyU19oUmRpQ2szR1Q4cDJQcEJHS3pSNzdWR09ScG1YM0c3Wmt3TEE0NzA0VW1wZWdpMVd2aTJYRzNUb3hJbEE3ZkFPVDRUQXo2NU5jOTd4NXN0VGc5LXJickUyV0xVMjh1eXlvOUhVZ3FhQlJUeXd5UzJwaHQ1dmYwU1FrWjc2ZXlPRVlZVTBSbG41VG9iejlzc04t?oc=5",
-      "summary": "Introduction to AIforce Workshop Salesforce Developers",
-      "published_at": "2026-12-04T22:37:49Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
-    },
-    {
-      "category": "Salesforce",
-      "source": "Google News · developer.salesforce.com",
       "title": "Introduction to AIforce Workshop - Salesforce Developers",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBEeXBTVTV3RlhCSTlSMTlkWXFwMTBhcTNqTlN6TktyVHhMcXkwalV5OC1VWDF4SmJVTW5FQWFScWZ0N1NMU2FfZTZRaVNEZHVKcFdDbWE0MU5KUFFaMWVseHh4QzdON1FjM2JfUWo3Yjd0SzQ?oc=5",
-      "summary": "Introduction to AIforce Workshop Salesforce Developers",
-      "published_at": "2026-12-04T22:37:49Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
-    },
-    {
-      "category": "Salesforce",
-      "source": "Google News · developer.salesforce.com",
-      "title": "Introduction to AIforce Workshop - Salesforce Developers",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWTdiVDVzaDdrS1FzYmxES0V6eUg4VElHWlhjYWVPYjh6NWhtcF9hYy1zVTFLNGd3elpkT0tkQ3dDYmNTTWpENEZ1Yk00ZjJ3eW9PN0xWdDJlRDRlQ1ZvNXN5bWpEVU9FV1hoa252MXcyMl9od1F5OFJVZmkxUVNka1BDdkdVVE5GbWh0UFlCRGE5bWUwQ3RBWmZIQW5yaVpqc1Rkb1diLW94Q3Z1?oc=5",
-      "summary": "Introduction to AIforce Workshop Salesforce Developers",
-      "published_at": "2026-12-04T22:37:49Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
-    },
-    {
-      "category": "Salesforce",
-      "source": "Google News · developer.salesforce.com",
-      "title": "Introduction to AIforce Workshop - Salesforce Developers",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNXVpaGU2SnU4Z3NBbGJrV2RGUWtraEtYNXFOa04wSkJUckd3ZUlPQkVmeVlCcG1SeW5vclNOdUJfTTh1X3NZWFV1SmJEeUZYdnhtRzlHbkIydVNJQVh1YS1ya0w1aVZIajJQLV9OeDM3clZ5WWQtNUkyTUxJaDlzWFQ4TlZnZm1DVGpXNzNCZlZaMmFTc2k2aHBKaU9zb1F6NzB6X2FPcUhLdGk5MEQzTk55SFFZeVpU?oc=5",
       "summary": "Introduction to AIforce Workshop Salesforce Developers",
       "published_at": "2026-12-04T22:37:49Z",
       "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
@@ -200,30 +128,6 @@
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRlR0ODlvYXU3eGNzTzlsQ0dqQlVkdVlQM29FUlJQbTF1M0xGQ3F1eDV3VEdBU194MlRpQnVJYUJZcHBYa3RHa2J5QnJXcVBOb1F4QnNBMnljSVhQelN2M1JoQTM4akpteEhJNzNtd2Q4YmlfRlVJZ2dpNXU1VUNsMlNONFN1WC05ZUFFYWExaFBUeWRQVjBEY05JYU9GZEE?oc=5",
       "summary": "Build and Extend with AIforce Workshop Salesforce Developers",
       "published_at": "2026-12-04T22:37:49Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
-    },
-    {
-      "category": "Salesforce",
-      "source": "Google News · developer.salesforce.com",
-      "title": "Introduction to AIforce Workshop - Salesforce Developers",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQX0gtYVJnMzg2UHFEemRCcjdRRXFTYm9aQlYxQnlLcDE0RWphbG02MUxFc3c3N0RLR2ZMUk5Ya2VoLTNQQ3Zvc2RRUDNDb0JPSFpEd2tkV0dHUFUzS1lOd2lDY0hkZWNJRE1XR2dLZGpQWERvQWZhZnpnSmFWY0xnNG9BQ1pTMUlfSFIyMTFjOGRLV1FnYjJFeVhOMHk?oc=5",
-      "summary": "Introduction to AIforce Workshop Salesforce Developers",
-      "published_at": "2026-12-04T22:37:49Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
-    },
-    {
-      "category": "Salesforce",
-      "source": "Google News · developer.salesforce.com",
-      "title": "Introduction to AIforce Workshop - Salesforce Developers",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcGlzQjdwZVV6akJuaWlLa25lc0pYSElNYkNGRFVRcnpDRmNDbDU0Z0NkQnB5aUtYWHNpYWxPZnRXTHpTd1VyZ0NVLWp3WG40aGhHTEo2eUdPcmtseGVuNl93N0tKdnBiUV9HMnRYQXVPUHZfbE43cEh2RE43Y2QzU2NrbmlBZXRvWjBKRW5HLWRpakczQ1N0X0tDQVFpTllaR3paR3dPODZUdGw2?oc=5",
-      "summary": "Introduction to AIforce Workshop Salesforce Developers",
-      "published_at": "2026-12-04T22:36:35Z",
       "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -314,6 +218,18 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
+      "category": "Microsoft",
+      "source": "Google News · techcommunity.microsoft.com",
+      "title": "Browsers and Post-Quantum Cryptography - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSW5GT01KY25RMFM2MEZkY0EyZXVTSm1yRTZuSG0xTWl6bGxOWXA3d0RJdml2aGJULUFKRHlsXzZNY3A0X21kS3kyYUh0a2t0UThuc3BvWjRWX2tYb0gzR25MdzI0b3BFN0l3bkUyVHVTNFlFMjdndjlScVVFajAyRGNPWWgwOFd1ZEo3RlZzWWpEb1pKZ3pQV0Y0N0c5dE1RXzJmZWpTMEdRODhOQmNGZ21aSmx6ZVds?oc=5",
+      "summary": "Browsers and Post-Quantum Cryptography Microsoft Community Hub",
+      "published_at": "2026-12-04T19:36:35Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
+    },
+    {
       "category": "Tech",
       "source": "Ars Technica",
       "title": "The European Space Agency is seeking its own human spaceflight program - Ars Technica",
@@ -324,18 +240,6 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/3a1d8eaa71d5f29d.jpg"
-    },
-    {
-      "category": "Zoom",
-      "source": "Google News · zoom.com",
-      "title": "Community - Zoom Community",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdGZEdlQ4cVJCX0c4a2JXQ3NzZ3lzeTJRUW9KUXVPWDMxRU1vcUkzQU5hWEcwNkwtdk9lb1VBZG93bm1MSnJsNkhyeWdGS3VrUmY5RE9GQW9vOXVxV3R6ZHJrblBvcDFlQVZtZGJpckJUeTFVeFJWNE9rSHBVYmZ5dU81TVF5eG9rRzBzNnVhenowVklzc1F5TDQ3NTN6TUpTdEMzU2F3?oc=5",
-      "summary": "Community Zoom Community",
-      "published_at": "2026-12-04T17:51:26Z",
-      "image_url": "https://zoom.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
     },
     {
       "category": "Tech",
@@ -386,18 +290,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
     },
     {
-      "category": "Tech",
-      "source": "Ars Technica",
-      "title": "Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity",
-      "url": "https://arstechnica.com/space/2026/12/rocket-report-iran-phones-a-friend-for-icbms-amazon-shores-up-launch-capacity/",
-      "summary": "Northrop Grumman continues relying on SpaceX to launch its Cygnus cargo ship to the ISS.",
-      "published_at": "2026-12-04T16:16:49Z",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/aniil_f9-1152x648-1796399244.jpg",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/faf45ae0738cc143.jpg"
-    },
-    {
       "category": "AI",
       "source": "OpenAI News",
       "title": "Expanding AI access for California’s public servants",
@@ -434,6 +326,18 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
     },
     {
+      "category": "Zoom",
+      "source": "Google News · zoom.com",
+      "title": "Adding and using the Pipedrive for Zoom app - Zoom",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5lRFZCcEFOdE1qcXptMmJxTXM4UElSMU51VnB6bGdsdmhJbEJKM2JLTWVZNUg2N1RSbjhBNVphcHl2LWpEOTRZQ1RBQnVqSkpJNG9Lb2RaOS1jZ2tUcmRIUTVid3VHQVJubXFpV09KcnJTQkNhSWh0Smh6Uzdjdw?oc=5",
+      "summary": "Adding and using the Pipedrive for Zoom app Zoom",
+      "published_at": "2026-12-04T09:19:48Z",
+      "image_url": "https://zoom.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
+    },
+    {
       "category": "Business Analysis",
       "source": "Google News · iiba.org",
       "title": "Cybersecurity Analysis - IIBA",
@@ -456,6 +360,30 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "OpenAI News",
+      "title": "Sierra completes 3 months of work in 2 days with Codex - OpenAI",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "summary": "Sierra completes 3 months of work in 2 days with Codex OpenAI",
+      "published_at": "2026-12-04T00:43:48Z",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/5mpKOX08Mu3GehDy7Tc9Ts/67d3138e9e55851fb909c1ff4a566710/Sierra-SEO-1920.png?w=1600&h=900&fit=fill",
+      "video_url": "",
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/ba382e8a13f5e804.jpg"
+    },
+    {
+      "category": "Salesforce",
+      "source": "Google News · developer.salesforce.com",
+      "title": "VoiceWorkflowVersion - Salesforce Developers",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOGZnOWZhSWhZOFNMUXdjMk1mUEFJNmxMVWhMY3NMTjlVcWk4Wm8tdThuTEdEcmJVajZCVkxOSnRtTnJWWUVQWkpmVUhlVkpkZm13WmwzUFlVdlpsZjFRblNscEZSWUVrNG5qZHRqUExyeUhBaXB0SXplb1pTRXBDR1J1Ml9fV2FVdHpvRmgzcjlPZ0pxSWk0WTZXQm1lZWZHQ1FvcQ?oc=5",
+      "summary": "VoiceWorkflowVersion Salesforce Developers",
+      "published_at": "2026-12-04T00:18:17Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
     },
     {
       "category": "Business Analysis",
@@ -540,6 +468,18 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
+    },
+    {
+      "category": "Salesforce",
+      "source": "Salesforce Developers",
+      "title": "Code Extensions: Call Generative Models from Scripts and Functions",
+      "url": "https://developer.salesforce.com/blogs/2026/12/code-extensions-call-generative-models-from-scripts-and-functions",
+      "summary": "Learn how to use generative model callouts in Data 360 code extension scripts and functions to enrich data, summarize support cases, and customize search index chunking. The post Code Extensions: Call Generativ…",
+      "published_at": "2026-12-03T16:00:41Z",
+      "image_url": "https://d259t2jj6zp7qm.cloudfront.net/images/20261203070559/Generic-C-10-e1796310371501.png?w=1000",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/20e40b3b1ce53347.jpg"
     },
     {
       "category": "Zoom",
@@ -639,18 +579,6 @@
     },
     {
       "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Learning Specialist, Forward-Deployed Engineering - OpenAI",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORkJkemJFSkwxemVOaVNianh4Q1FMS2gzekhmY2FTR0dnRkZWWVFfcWlpUEpMRjJuTmZRZE9iWElUUlRuR0RYSjB2NVZTZGpSN1Zva2VMLXo2N2NjMWFlOGJGR2ZvUnd1ZThuZWtfeVBRZFhMRjVVT2tYR0tRU1h1RXFyb3hfbGJUX2ZEMHBmX3Q1aFlp?oc=5",
-      "summary": "Learning Specialist, Forward-Deployed Engineering OpenAI",
-      "published_at": "2026-12-03T01:54:38Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
-    },
-    {
-      "category": "AI",
       "source": "OpenAI News",
       "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots - OpenAI",
       "url": "https://openai.com/index/expanding-our-salesforce-partnership",
@@ -684,18 +612,6 @@
       "video_url": "",
       "image_kind": "article",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/39b5bd1c5f203a76.jpg"
-    },
-    {
-      "category": "Microsoft",
-      "source": "Microsoft Tech Community",
-      "title": "Create and edit diagrams with Microsoft Visio Desktop MCP (Preview)",
-      "url": "https://techcommunity.microsoft.com/t5/microsoft-365-blog/create-and-edit-diagrams-with-microsoft-visio-desktop-mcp/ba-p/4571756",
-      "summary": "Today we're announcing the preview of Microsoft Visio Desktop MCP . It lets compatible AI clients, such as GitHub Copilot in Visual Studio Code, help create, read, and update diagrams directly in the Visio desk…",
-      "published_at": "2026-12-02T17:21:54Z",
-      "image_url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS00NTcxNzU2LTY2NjBVYQ?revision=10",
-      "video_url": "",
-      "image_kind": "article",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b33cf53986f3051b.jpg"
     },
     {
       "category": "Business Analysis",
@@ -772,6 +688,18 @@
     {
       "category": "Microsoft",
       "source": "Microsoft Tech Community",
+      "title": "Create and edit diagrams with Microsoft Visio Desktop MCP (Preview) - Microsoft Community Hub",
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-365-blog/create-and-edit-diagrams-with-microsoft-visio-desktop-mcp/ba-p/4571756",
+      "summary": "Create and edit diagrams with Microsoft Visio Desktop MCP (Preview) Microsoft Community Hub",
+      "published_at": "2026-12-01T08:00:00Z",
+      "image_url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS00NTcxNzU2LTY2NjBVYQ?revision=10",
+      "video_url": "",
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b33cf53986f3051b.jpg"
+    },
+    {
+      "category": "Microsoft",
+      "source": "Microsoft Tech Community",
       "title": "What's new in Work IQ at Ignite 2026: agents that get work done",
       "url": "https://techcommunity.microsoft.com/t5/microsoft-365-blog/what-s-new-in-work-iq-at-ignite-2026-agents-that-get-work-done/ba-p/4572219",
       "summary": "Every team has someone who remembers the backstory. They know why a decision was made, and they know who you should talk to. That knowledge is invaluable. It can also bury them in everyone else’s work. Agents h…",
@@ -830,18 +758,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
     },
     {
-      "category": "Microsoft",
-      "source": "Microsoft Tech Community",
-      "title": "Microsoft Ignite 2026 Recap: Celebrating Community, Connection, and the Power of Learning Together",
-      "url": "https://techcommunity.microsoft.com/t5/microsoft-365-blog/microsoft-ignite-2026-recap-celebrating-community-connection-and/ba-p/4576748",
-      "summary": "From inspiring conversations to practical AI learning, Microsoft Ignite 2026 reminded us that innovation is even more powerful when we build and learn together. Microsoft Ignite brought the global Microsoft com…",
-      "published_at": "2026-11-25T18:57:11Z",
-      "image_url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS00NTc2NzQ4LWVNYmtLYQ?revision=1",
-      "video_url": "",
-      "image_kind": "article",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/9aaa29f3fbea88e9.jpg"
-    },
-    {
       "category": "Business Analysis",
       "source": "Adaptive US",
       "title": "From BRD to Quote: Turning ERP Requirements Into a Cost Estimate",
@@ -854,6 +770,18 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/e738b38290616cbc.jpg"
     },
     {
+      "category": "Salesforce",
+      "source": "Salesforce Developers",
+      "title": "Bring Salesforce Developer Docs into Your AI Tools - Salesforce Developers",
+      "url": "https://developer.salesforce.com/blogs/2026/11/bring-salesforce-developer-docs-into-your-ai-tools",
+      "summary": "Bring Salesforce Developer Docs into Your AI Tools Salesforce Developers",
+      "published_at": "2026-11-24T08:00:00Z",
+      "image_url": "https://d259t2jj6zp7qm.cloudfront.net/images/20261119121043/Generic-B-9-e1795119054922.png?w=1000",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e3b68edb7f9c182c.jpg"
+    },
+    {
       "category": "Business Analysis",
       "source": "Google News · iiba.org",
       "title": "BA Connect Georgia 2026 - IIBA",
@@ -864,6 +792,78 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
+    },
+    {
+      "category": "Salesforce",
+      "source": "Google News · developer.salesforce.com",
+      "title": "Get Started with the Salesforce Connect Cross-Org Adapter - Salesforce Developers",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdFd6czNrXzB5enpseXVkMEVCMHU0WElNVEtjenNRQWM3eHdsMG5XU3VyYTlCTzJXTTBkdUdYbDgtTk1mODZUaUhaV3RkYTlKM2h5b1FLNWRFTDdjQngzNlVXODR1aUd2bWh2RGZQSFloYVJlanhaODEyeDIxdXU3RTJiTkZQbFpJeVQ1YjI2NF9oS250VHl1VDRoanJwMko5NkhESHRwWDlydw?oc=5",
+      "summary": "Get Started with the Salesforce Connect Cross-Org Adapter Salesforce Developers",
+      "published_at": "2026-11-20T15:15:37Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
+    },
+    {
+      "category": "Salesforce",
+      "source": "Salesforce Developers",
+      "title": "Headless Development with Metadata Visualizer and Live Preview",
+      "url": "https://developer.salesforce.com/blogs/2026/11/headless-development-with-metadata-visualizer-and-live-preview",
+      "summary": "Learn how to combine the Headless Toolkit with Metadata Visualizer and Live Preview in VS Code. Explore how to visualize Salesforce metadata, preview UI changes, and streamline agent-driven development. The pos…",
+      "published_at": "2026-11-19T16:30:22Z",
+      "image_url": "https://d259t2jj6zp7qm.cloudfront.net/images/20261118075858/SingleHeadshot-16-e1795017556230.png?w=1000",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/541e6255fb68b4d7.jpg"
+    },
+    {
+      "category": "Salesforce",
+      "source": "Salesforce Developers",
+      "title": "Expose HXL Widgets to Slackbot with a Custom MCP Server",
+      "url": "https://developer.salesforce.com/blogs/2026/11/expose-hxl-widgets-slackbot-custom-mcp-server",
+      "summary": "Configure Slackbot to render Headless Experience Layer (HXL) widgets from a custom Salesforce MCP server. Org connection setup, tool permissions, and fixes. The post Expose HXL Widgets to Slackbot with a Custom…",
+      "published_at": "2026-11-17T16:00:14Z",
+      "image_url": "https://d259t2jj6zp7qm.cloudfront.net/images/20261111122654/SingleHeadshot-15-e1794428825146.png?w=1000",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/ea6f6eb684a47961.jpg"
+    },
+    {
+      "category": "Salesforce",
+      "source": "Salesforce Developers",
+      "title": "How HXL Widgets Render in Agentforce and MCP Clients",
+      "url": "https://developer.salesforce.com/blogs/2026/11/how-hxl-widgets-render-in-agentforce-and-mcp-clients",
+      "summary": "Learn how Headless Experience Layer (HXL) widgets render in Agentforce and MCP clients like Claude and ChatGPT. Explore both rendering workflows and discover how to troubleshoot when widgets don't appear. The p…",
+      "published_at": "2026-11-12T16:00:43Z",
+      "image_url": "https://d259t2jj6zp7qm.cloudfront.net/images/20261111111801/SingleHeadshot-14-e1794424697863.png?w=1000",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/71444f54a83fd1c7.jpg"
+    },
+    {
+      "category": "Salesforce",
+      "source": "Salesforce Developers",
+      "title": "Agentforce Metadata Types in Winter ’27: Dive into AiAgentDefinition - Salesforce Developers",
+      "url": "https://developer.salesforce.com/blogs/2026/11/agentforce-metadata-types-in-winter-27-dive-into-aiagentdefinition",
+      "summary": "Agentforce Metadata Types in Winter ’27: Dive into AiAgentDefinition Salesforce Developers",
+      "published_at": "2026-11-11T08:00:00Z",
+      "image_url": "https://d259t2jj6zp7qm.cloudfront.net/images/20261110110101/Generic-B-8-e1794337302733.png?w=1000",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/ca92341efbd43de2.jpg"
+    },
+    {
+      "category": "Salesforce",
+      "source": "Salesforce Developers",
+      "title": "Accelerate Agent-Driven Development with the Headless Toolkit",
+      "url": "https://developer.salesforce.com/blogs/2026/11/accelerate-agent-driven-development-with-the-headless-toolkit",
+      "summary": "Learn how to accelerate agent-driven Salesforce development with the Headless Toolkit. Explore a seven-stage lifecycle using Salesforce skills, MCP servers, and developer tools to build, test, review, and deplo…",
+      "published_at": "2026-11-10T16:00:07Z",
+      "image_url": "https://d259t2jj6zp7qm.cloudfront.net/images/20261105105231/SingleHeadshot-13-e1793904767965.png?w=1000",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/571c75c4704f3cac.jpg"
     }
   ],
   "sources_ok": [
