@@ -1,17 +1,53 @@
 {
-  "updated_at": "2026-12-05T02:30:38Z",
+  "updated_at": "2026-12-05T12:10:50Z",
   "articles": [
     {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Elevated error rates in the Agents API - OpenAI",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5uUDlTUHdaMnI3YVJKbzJYa2hZcjgwdTRkX3ByekliSHJwZnkyeEpoUWNBeUgxYmVyRXlEODl4SzNtVHJGSjBOWTlvOGR0OGQ5YTloWjIyQkxNMFBZTWVmSS04ZFZyQTI1Zk1TT3V6NA?oc=5",
-      "summary": "Elevated error rates in the Agents API OpenAI",
-      "published_at": "2026-12-04T23:25:52Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
+      "category": "Tech",
+      "source": "Ars Technica",
+      "title": "TikTok pushed looksmaxxing, self-harm videos to fake teen accounts",
+      "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
+      "summary": "Researchers say one in four recommended videos violated TikTok's own safety policies.",
+      "published_at": "2026-12-05T12:00:40Z",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/vanity-1152x648.jpg",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/83b050cca5786633.jpg"
+    },
+    {
+      "category": "Zoom",
+      "source": "Google News · zoom.com",
+      "title": "Adding Zoom Scheduler to your WordPress.com site - Zoom",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1OZnJPeFBGZTlCMVk3ZVhFemVOaXk0TVg0SlA2Q2x3YVowa2xLSDVLMDN0Z01OU2dqdTF1cWNRTTBwaUpILVNOanlCd2hQT1F0cnoweVNtX3hmSXpvek1LY291ZkNNaVhOQ0RSVzMwUExEWGsxLVlYUEsyVTcyQQ?oc=5",
+      "summary": "Adding Zoom Scheduler to your WordPress.com site Zoom",
+      "published_at": "2026-12-05T07:08:19Z",
+      "image_url": "https://zoom.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
+    },
+    {
+      "category": "Zoom",
+      "source": "Zoom Blog",
+      "title": "What personal AI agents mean for your contact center - Zoom",
+      "url": "https://www.zoom.com/en/blog/personal-ai-agents-contact-center/",
+      "summary": "What personal AI agents mean for your contact center Zoom",
+      "published_at": "2026-12-05T01:46:39Z",
+      "image_url": "https://media.zoom.com/images/assets/social-card.jpg/Zz0xNjhhMGZhZWZhNGUxMWVkYTk3Mjk2NmU4NWE0ZDk2ZA==",
+      "video_url": "",
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/05c0a6ed5fba1126.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "OpenAI News",
+      "title": "Sierra completes 3 months of work in 2 days with Codex - OpenAI",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "summary": "Sierra completes 3 months of work in 2 days with Codex OpenAI",
+      "published_at": "2026-12-04T23:17:08Z",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/5mpKOX08Mu3GehDy7Tc9Ts/67d3138e9e55851fb909c1ff4a566710/Sierra-SEO-1920.png?w=1600&h=900&fit=fill",
+      "video_url": "",
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/ba382e8a13f5e804.jpg"
     },
     {
       "category": "Tech",
@@ -24,6 +60,18 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/e9e3847c7921aea7.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Elevated error rates in the Agents API - OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5Ra1pUNjJJX2NSWlRnU3M5bXJIVXRWRllKUld5QXV5OG5SNkhnWWZUZ2hpelRJWHBjcll0SmFRTHFYUnlRSUJ4VUNxd0paZFZuUmZWdU5vSQ?oc=5",
+      "summary": "Elevated error rates in the Agents API OpenAI",
+      "published_at": "2026-12-04T22:46:18Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
       "category": "Zoom",
@@ -194,18 +242,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/76bd86e7aed7cc19.jpg"
     },
     {
-      "category": "Zoom",
-      "source": "Zoom Blog",
-      "title": "What personal AI agents mean for your contact center",
-      "url": "https://www.zoom.com/en/blog/personal-ai-agents-contact-center/",
-      "summary": "Personal AI agents are reaching contact centers. Learn how to detect, govern, and serve them, with research from Metrigy and insights from our CX webinar.",
-      "published_at": "2026-12-04T21:25:10Z",
-      "image_url": "https://media.zoom.com/images/assets/social-card.jpg/Zz0xNjhhMGZhZWZhNGUxMWVkYTk3Mjk2NmU4NWE0ZDk2ZA==",
-      "video_url": "",
-      "image_kind": "article",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/05c0a6ed5fba1126.jpg"
-    },
-    {
       "category": "Tech",
       "source": "Ars Technica",
       "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing - Ars Technica",
@@ -220,9 +256,9 @@
     {
       "category": "Tech",
       "source": "Ars Technica",
-      "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+      "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls - Ars Technica",
       "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
-      "summary": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
+      "summary": "Robo-soldier startup imploding after co-founder firing, missed payrolls Ars Technica",
       "published_at": "2026-12-04T20:37:49Z",
       "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Foundation-Future-Industries-founder-and-robot-with-flags-1152x648.jpg",
       "video_url": "",
@@ -244,9 +280,9 @@
     {
       "category": "Tech",
       "source": "Ars Technica",
-      "title": "Ars Live: How to make sure AI benefits society",
+      "title": "Ars Live: How to make sure AI benefits society - Ars Technica",
       "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
-      "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+      "summary": "Ars Live: How to make sure AI benefits society Ars Technica",
       "published_at": "2026-12-04T19:48:39Z",
       "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg",
       "video_url": "",
@@ -280,9 +316,9 @@
     {
       "category": "Tech",
       "source": "Ars Technica",
-      "title": "The European Space Agency is seeking its own human spaceflight program",
+      "title": "The European Space Agency is seeking its own human spaceflight program - Ars Technica",
       "url": "https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/",
-      "summary": "\"There's a huge uncertainty for Europe if we want to continue exploring space with humans.\"",
+      "summary": "The European Space Agency is seeking its own human spaceflight program Ars Technica",
       "published_at": "2026-12-04T18:27:06Z",
       "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2304012313-1152x648.jpg",
       "video_url": "",
@@ -374,16 +410,16 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/234dd960152498de.jpg"
     },
     {
-      "category": "Tech",
-      "source": "Ars Technica",
-      "title": "An unprecedented El Niño is making a bad climate situation worse",
-      "url": "https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027/",
-      "summary": "The weather pattern could push nearly 50 million more people into food insecurity.",
-      "published_at": "2026-12-04T14:59:01Z",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2017/10/12308593123_9123082aa1_k-1152x648.jpg",
+      "category": "Business Analysis",
+      "source": "Google News · iiba.org",
+      "title": "Celebrating Certifications - Tampa IIBA",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Fd1d5TVBMOUVweU14TDdJUmU4TlFrZS1tazdBX1RBRjZWNXA5R25EWXdDb2lYbXBYMGxGd2sxaU9sMkVFSU16YWJ5WHpXek96MnEwRW5sWXpYbk53aXc2V3RWYjF2NGNr?oc=5",
+      "summary": "Celebrating Certifications Tampa IIBA",
+      "published_at": "2026-12-04T15:15:11Z",
+      "image_url": "https://iiba.org/favicon.ico",
       "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/3e1a90b3914d6f53.jpg"
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
     },
     {
       "category": "Microsoft",
@@ -396,18 +432,6 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
-    },
-    {
-      "category": "Zoom",
-      "source": "Google News · zoom.com",
-      "title": "Adding and using the Pipedrive for Zoom app - Zoom",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5lRFZCcEFOdE1qcXptMmJxTXM4UElSMU51VnB6bGdsdmhJbEJKM2JLTWVZNUg2N1RSbjhBNVphcHl2LWpEOTRZQ1RBQnVqSkpJNG9Lb2RaOS1jZ2tUcmRIUTVid3VHQVJubXFpV09KcnJTQkNhSWh0Smh6Uzdjdw?oc=5",
-      "summary": "Adding and using the Pipedrive for Zoom app Zoom",
-      "published_at": "2026-12-04T09:19:48Z",
-      "image_url": "https://zoom.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
     },
     {
       "category": "Business Analysis",
@@ -432,18 +456,6 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "OpenAI News",
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-      "published_at": "2026-12-04T00:00:00Z",
-      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/5mpKOX08Mu3GehDy7Tc9Ts/67d3138e9e55851fb909c1ff4a566710/Sierra-SEO-1920.png?w=1600&h=900&fit=fill",
-      "video_url": "",
-      "image_kind": "article",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/ba382e8a13f5e804.jpg"
     },
     {
       "category": "Business Analysis",
@@ -640,6 +652,18 @@
     {
       "category": "AI",
       "source": "OpenAI News",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots - OpenAI",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "summary": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots OpenAI",
+      "published_at": "2026-12-02T21:18:30Z",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/17cVvR9c9ngp0cAHLQkWQW/51d77b4b54aca84dcbc0e8b4f41c111d/openai-salesforce-partnership-social.png?w=1600&h=900&fit=fill",
+      "video_url": "",
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/7de053d69c61a029.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "OpenAI News",
       "title": "The demand for frontier intelligence",
       "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
       "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
@@ -672,18 +696,6 @@
       "video_url": "",
       "image_kind": "article",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b33cf53986f3051b.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "OpenAI News",
-      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots - OpenAI",
-      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-      "summary": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots OpenAI",
-      "published_at": "2026-12-02T16:39:34Z",
-      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/17cVvR9c9ngp0cAHLQkWQW/51d77b4b54aca84dcbc0e8b4f41c111d/openai-salesforce-partnership-social.png?w=1600&h=900&fit=fill",
-      "video_url": "",
-      "image_kind": "article",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/7de053d69c61a029.jpg"
     },
     {
       "category": "Business Analysis",
@@ -770,18 +782,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/18770784cbcb365b.jpg"
     },
     {
-      "category": "Microsoft",
-      "source": "Google News · techcommunity.microsoft.com",
-      "title": "Defend the Tenant: Putting cybersecurity skills into practice - Microsoft Community Hub",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMUhZWVFoeGd5SmU5V1E3WjFyaWtpV3ktNS1na3E0QmNWdlV1S0lSNzJtZkJGRURvMXpHcjJGeEFMNU4xVHFYb0dEdTNjT0o2WnpnUGxiUHpvbVFyc1liZlluSktKeC1LWHc5YVNYMk1HWmR1WmhZVTBqbG4zMkJxNEFtQkhrSUoyOFFFWjBrU1A5a2JzZ2FWckl0VDkxQ2ZkQXZZS1J3LWNlbVgwMXNZWWRvX1p1eXdJT194NmZ1emNPSlk?oc=5",
-      "summary": "Defend the Tenant: Putting cybersecurity skills into practice Microsoft Community Hub",
-      "published_at": "2026-11-30T21:14:17Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
-    },
-    {
       "category": "Business Analysis",
       "source": "Google News · iiba.org",
       "title": "IIBA Bay Area Book Club - December 2026 - IIBA Bay Area Chapter",
@@ -830,6 +830,18 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
     },
     {
+      "category": "Microsoft",
+      "source": "Microsoft Tech Community",
+      "title": "Microsoft Ignite 2026 Recap: Celebrating Community, Connection, and the Power of Learning Together",
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-365-blog/microsoft-ignite-2026-recap-celebrating-community-connection-and/ba-p/4576748",
+      "summary": "From inspiring conversations to practical AI learning, Microsoft Ignite 2026 reminded us that innovation is even more powerful when we build and learn together. Microsoft Ignite brought the global Microsoft com…",
+      "published_at": "2026-11-25T18:57:11Z",
+      "image_url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS00NTc2NzQ4LWVNYmtLYQ?revision=1",
+      "video_url": "",
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/9aaa29f3fbea88e9.jpg"
+    },
+    {
       "category": "Business Analysis",
       "source": "Adaptive US",
       "title": "From BRD to Quote: Turning ERP Requirements Into a Cost Estimate",
@@ -848,18 +860,6 @@
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9wb0tXTXduMWxCdEltTTNKZWs1bFgyLU8xVy1NNkM3Ukg1WWhxdFAtODhMOTZxYnJfSGUyelhYRHJCVWJPTzJJTm9mekVWUjd0LWFUZW81aHluTm03RFRfakVsQjBEZw?oc=5",
       "summary": "BA Connect Georgia 2026 IIBA",
       "published_at": "2026-11-21T08:00:00Z",
-      "image_url": "https://iiba.org/favicon.ico",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
-    },
-    {
-      "category": "Business Analysis",
-      "source": "Google News · iiba.org",
-      "title": "How AI Helps Me Ask Better Questions as a Business Analyst - IIBA",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYkNuTVM0WW1iTmhZZHhqUFNLMldqWDhscHpkR2wxbjcxSzFtMzUtazRrdmdCWFRLbFphSVhsZmJ2M1AzT19EVGNYclRPQ0ZJc2o5dS1yTFZJSVk5VS1rWmtZcDRvZkdmYzJxMDFtTzcweEd2YnFZMkRIVFFVNXctVHlqMlBoWk5Ic3llTXpibTVKb3c3b2d1ejRxLUNfOFpNRE9hdDJFVQ?oc=5",
-      "summary": "How AI Helps Me Ask Better Questions as a Business Analyst IIBA",
-      "published_at": "2026-11-19T08:00:00Z",
       "image_url": "https://iiba.org/favicon.ico",
       "video_url": "",
       "image_kind": "publisher_logo",
