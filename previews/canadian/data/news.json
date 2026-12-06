@@ -1,6 +1,30 @@
 {
-  "updated_at": "2026-12-06T12:08:00Z",
+  "updated_at": "2026-12-06T20:40:15Z",
   "articles": [
+    {
+      "category": "Tech",
+      "source": "Ars Technica",
+      "title": "Prime Video drops Vought Rising trailer at CCXP Brazil",
+      "url": "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/",
+      "summary": "\"We will transform you from tools of the military into symbols of prosperity.\"",
+      "published_at": "2026-12-06T17:29:12Z",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/vought4-1152x648-1796576342.jpg",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/660870024817ef79.jpg"
+    },
+    {
+      "category": "Tech",
+      "source": "Ars Technica",
+      "title": "Steam’s canceled Next Fest leaves indie developers scrambling to survive - Ars Technica",
+      "url": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
+      "summary": "Steam’s canceled Next Fest leaves indie developers scrambling to survive Ars Technica",
+      "published_at": "2026-12-06T12:15:42Z",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/steam.jpeg",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/821d1712046dd9b6.jpg"
+    },
     {
       "category": "Zoom",
       "source": "Google News · zoom.com",
@@ -24,6 +48,18 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Double quota reset + Google Play billing switch followed by -26% weekly drop with minimal usage (Dec 5) - OpenAI Developer Community",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOQUZXUl9meU91TUU1T3EtcEFxZXNaUW9mYlZRSWpteGpEUVk4UmdLeWlZcGtrbUU1VEtvU1NtNWxVcWlwYUhtamxmTlE3T3lNMjFJR2hmblBPcUpydC1zcFpNR2pNSHRMQ1NaRFVxUnczblBkRS1QLU9BS1hQXzNPbFdab0RiTjFMYVhzd0cwVFJyVUVWUWZhSmZQV1NJRUlMeEd3V0ZlcG1MVmFNNzJEY1ZxZ0FhQy1DQ25RbzNRQXdVZnEtVjBHeGNqdGpISTNlVWc?oc=5",
+      "summary": "Double quota reset + Google Play billing switch followed by -26% weekly drop with minimal usage (Dec 5) OpenAI Developer Community",
+      "published_at": "2026-12-06T03:56:29Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
       "category": "AI",
@@ -74,6 +110,18 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/eed43df230ef53bd.jpg"
     },
     {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "MCP Filesystem / mcpfs (OpenAI demo) - OpenAI Developer Community",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9HY1QtTjBUVF9pUmFiZVdCMWlCRms0eVA3SDREZlF4SDh4cjRuVmZTWWstTGd2aExOYTVFNFlvNEM2WllBNGJxUEI1b2lYY3kwcjZrRGxTOHpEYXpsN21VMWNQMGtUWFY1T1huLXlQdE82UU1qZHJzcFg1Yw?oc=5",
+      "summary": "MCP Filesystem / mcpfs (OpenAI demo) OpenAI Developer Community",
+      "published_at": "2026-12-05T17:33:10Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
+    {
       "category": "Zoom",
       "source": "Google News · zoom.com",
       "title": "Official Zoom Support | Help Center - Zoom",
@@ -96,18 +144,6 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/83b050cca5786633.jpg"
-    },
-    {
-      "category": "Zoom",
-      "source": "Google News · zoom.com",
-      "title": "Adding and using the Tableau for Zoom app - Zoom",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5OYTIwSXVSaEEyOVIxOFdaM0lvcG9haGFQSlp2Zk56czh0TDRQbWpSMG01b0ExX1VuZEpoc3hNb0had1Axc0NRVkhoMGF1TGpWZ2ViMmdyS3Q1ZnlFd0s1S3p2WUh1WmFrdHlaSWtqM25rSHhsek9HUzR0TVN6dw?oc=5",
-      "summary": "Adding and using the Tableau for Zoom app Zoom",
-      "published_at": "2026-12-05T09:35:21Z",
-      "image_url": "https://zoom.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
     },
     {
       "category": "Zoom",
@@ -158,18 +194,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Elevated error rates in the Agents API - OpenAI",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5uUDlTUHdaMnI3YVJKbzJYa2hZcjgwdTRkX3ByekliSHJwZnkyeEpoUWNBeUgxYmVyRXlEODl4SzNtVHJGSjBOWTlvOGR0OGQ5YTloWjIyQkxNMFBZTWVmSS04ZFZyQTI1Zk1TT3V6NA?oc=5",
-      "summary": "Elevated error rates in the Agents API OpenAI",
-      "published_at": "2026-12-04T23:25:52Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
-    },
-    {
       "category": "Tech",
       "source": "Ars Technica",
       "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent - Ars Technica",
@@ -180,6 +204,18 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/e9e3847c7921aea7.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Elevated error rates in the Agents API - OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5uUDlTUHdaMnI3YVJKbzJYa2hZcjgwdTRkX3ByekliSHJwZnkyeEpoUWNBeUgxYmVyRXlEODl4SzNtVHJGSjBOWTlvOGR0OGQ5YTloWjIyQkxNMFBZTWVmSS04ZFZyQTI1Zk1TT3V6NA?oc=5",
+      "summary": "Elevated error rates in the Agents API OpenAI",
+      "published_at": "2026-12-04T22:46:18Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
       "category": "Zoom",
@@ -242,6 +278,18 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/5e6a0c8d14ade9a1.jpg"
     },
     {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Setting up your business on ChatGPT | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORGs2WGtjd2laRGxleFNUREVpOXZkR0V5NDd0QkFSeDZhRmlSX2c1SkxfVlRpbC1CdC1CbDJTV0dyV1Q3cXFoZXREblJjOXgwZS1iY0dzN0pxUnRCNHQwbTdpODZUYk5INnV2Sy1xRGVXb1ZKOXFjMEE5LXJFMXZfWGh3V2s4Ymc?oc=5",
+      "summary": "Setting up your business on ChatGPT | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-12-04T20:13:35Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
+    {
       "category": "Tech",
       "source": "Ars Technica",
       "title": "Chrome will stop trusting popular HTTPS certificates in March - Ars Technica",
@@ -256,9 +304,9 @@
     {
       "category": "Tech",
       "source": "Ars Technica",
-      "title": "Ars Live: How to make sure AI benefits society - Ars Technica",
+      "title": "Ars Live: How to make sure AI benefits society",
       "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
-      "summary": "Ars Live: How to make sure AI benefits society Ars Technica",
+      "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
       "published_at": "2026-12-04T19:48:39Z",
       "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg",
       "video_url": "",
@@ -312,30 +360,6 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/3a1d8eaa71d5f29d.jpg"
-    },
-    {
-      "category": "Tech",
-      "source": "Ars Technica",
-      "title": "Robot dogs and drones win DARPA’s disaster triage challenge - Ars Technica",
-      "url": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/",
-      "summary": "Robot dogs and drones win DARPA’s disaster triage challenge Ars Technica",
-      "published_at": "2026-12-04T17:37:42Z",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-roboscout-cairo-ugv-smoke-high-res-Large-1152x648.jpeg",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/1f4c8db2316ac43c.jpg"
-    },
-    {
-      "category": "Tech",
-      "source": "Ars Technica",
-      "title": "Research roundup: 6 cool science stories we almost missed",
-      "url": "https://arstechnica.com/science/2026/12/research-roundup-6-cool-science-stories-we-almost-missed-8/",
-      "summary": "Plus: a bull and a donkey find forbidden love, Iron Age king was really a queen, and more.",
-      "published_at": "2026-12-04T17:10:18Z",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/xylophone-1152x648.jpg",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b09c4f9d3367d78d.jpg"
     },
     {
       "category": "Zoom",
@@ -458,18 +482,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
     },
     {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "GPT-Live | API Training - OpenAI Developers",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBNcVM1b3dIXzBIa3JxV3RwS0JPRWhwaEhOalVOSTdPT1U2SU5DbnhhQUIzeXVGcVlMQ2lqdXRTOFJockhjcTQ1WlRsUVVCT2ltMUl2WkFkRmVhMHB6b19TaA?oc=5",
-      "summary": "GPT-Live | API Training OpenAI Developers",
-      "published_at": "2026-12-03T23:35:10Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
-    },
-    {
       "category": "Business Analysis",
       "source": "Google News · iiba.org",
       "title": "How to Show Your Business Analysis Skills Before You Have the Experience - IIBA",
@@ -482,12 +494,36 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
     },
     {
+      "category": "Zoom",
+      "source": "Zoom Blog",
+      "title": "Your guide to post-quantum end-to-end encryption and how Zoom can help",
+      "url": "https://www.zoom.com/en/blog/guide-to-post-quantum-end-to-end-encryption/",
+      "summary": "Protect your data from future attacks. Learn the basics of quantum computing, end-to-end encryption, post-quantum cryptography, and how Zoom can help.",
+      "published_at": "2026-12-03T22:00:00Z",
+      "image_url": "https://media.zoom.com/images/assets/Zoom+PQ+E2EE/Zz03YmMwMzE0ODFhMDMxMWVmYTNjZmRlMDI5ZWQ2YjliOA==",
+      "video_url": "",
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/9bef77844c06b652.jpg"
+    },
+    {
       "category": "Microsoft",
       "source": "Google News · techcommunity.microsoft.com",
       "title": "Congrats to the Winners of the 2026 MECC & MEWC! - Microsoft Community Hub",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSXpWZjY3WU5vb3JZanl6cU1aTnY3UjlJMXRZbEY5aWEyMlZkWDVMRVM3YUJTZkd4dFpES29ybDJGelJVYkp0Sy1WbVJtSzhFb3VONXlrZ0lBaHlhRGcxYUh0RG0zcXRjOGhhQkd4SWdGVUgyV1ZuX18wVXFmcW5fbnhaNzlFNENLeFFPXzVyWGtCalpSR2NCaENpWjJMUkdMNXJlRWg4S2I?oc=5",
       "summary": "Congrats to the Winners of the 2026 MECC & MEWC! Microsoft Community Hub",
       "published_at": "2026-12-03T21:43:00Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
+    },
+    {
+      "category": "Microsoft",
+      "source": "Google News · techcommunity.microsoft.com",
+      "title": "Bringing AI Agents with Lifelike Avatars and Natural Voices into Microsoft Teams Meetings - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNbGR3SUpYRDQyVFYyclZSWVlzSjFSbjRSdUV1cHhjSUlwMUk3Q0pnRGg3a0tSQ25tX0pkZVJSalkyb3BFRzQ4Q25XeURzOXpBTUNwcjVMNzk5dzBjQW10ZE9pZExCOHN2Rk5Da3plN1VYSG1NLXR2N1NKQnFQbi1GTFlnZ29rQVQ4UTl2NnYwT2Z2dHRBWWJLLW0tOHB6d1NYaVVvR05Rd0d3U2dOTGw4SG11VmVMemtfWVoyT0RIOXRNT1lieEQ3SGZyT2xtZFlqbXZXYUJZSzNNRm5VWkRSWDNMWFJxdw?oc=5",
+      "summary": "Bringing AI Agents with Lifelike Avatars and Natural Voices into Microsoft Teams Meetings Microsoft Community Hub",
+      "published_at": "2026-12-03T20:03:53Z",
       "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -542,28 +578,16 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/20e40b3b1ce53347.jpg"
     },
     {
-      "category": "AI",
-      "source": "OpenAI News",
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "url": "https://openai.com/business/customer-stories/intuit",
-      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-      "published_at": "2026-12-03T14:00:00Z",
-      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/2L72uPoBSjK97itM3XrvHr/8c94fd50ce5f79ed125d5791815b46a7/Intuit-NightFalcon-SEO.png?w=1600&h=900&fit=fill",
+      "category": "Microsoft",
+      "source": "Google News · techcommunity.microsoft.com",
+      "title": "Save new files automatically to the cloud in Microsoft 365 apps for Windows - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQUmxheDdtQS1nRm92alZyYm1Rbm9lQzQweVV3TTJDdWhwdE9DUnRJUUFUYnBsMWFvN2lobWVkdlIxOFFaZE1SRXhoSHZwc0NRY1hDVUV2cEJiNEd3cEVkdlRIOVItTmdCTzY5UkJSal95MlVEVi1kbzJDYXRHX0NiZE5pWVJlVk9VU0ctdzhWZlkxRElnNG5DVThjZVRNRlR0dkc1aUNGZ2U3ZEVOYlNfMk5CN2JBQUxpY3o4TVFMUTdUSmxiZXJXd2Jyb3hrQWREUTJJeDh5TmpKYVA3WktoZTFB?oc=5",
+      "summary": "Save new files automatically to the cloud in Microsoft 365 apps for Windows Microsoft Community Hub",
+      "published_at": "2026-12-03T08:50:41Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
       "video_url": "",
-      "image_kind": "article",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/1d1ad61da0b482b7.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "OpenAI News",
-      "title": "Pillsbury is rethinking access to its collective legal knowledge",
-      "url": "https://openai.com/business/customer-stories/pillsbury",
-      "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
-      "published_at": "2026-12-03T08:00:00Z",
-      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/4X6eOKOY9LAkPWQjZz0PaA/e24a32e0928ab017396904c0f0568c7a/og.png?w=1600&h=900&fit=fill",
-      "video_url": "",
-      "image_kind": "article",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b45e5cbe9546eedf.jpg"
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
     },
     {
       "category": "Microsoft",
@@ -660,30 +684,6 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
-    },
-    {
-      "category": "Microsoft",
-      "source": "Google News · techcommunity.microsoft.com",
-      "title": "A more powerful Excel: New functions and Copilot capabilities - Microsoft Community Hub",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQa1N0NjBQOEtjZXBvYnR3YmVuTUdJRDBkTU5ncUo2WDFidU1PY21CeXkwd2twZTQ2U0VHNVI5N3hQUkgwYW53VklNNlJ0RkQxWWtQTElKMlk0enp5LW9VeWFGU2w2SzJMZzFIdzRkWVM4NmNja0F5ZDhzR2hzMTVFNzE4Zm1IcjVDS1Z5QzZoQ0xxd0oxLW1WYVY4WXlUcm05b3pwdjJTMUdUeE9TbEVOektZMEVXbGJuTmVN?oc=5",
-      "summary": "A more powerful Excel: New functions and Copilot capabilities Microsoft Community Hub",
-      "published_at": "2026-12-01T17:34:46Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
-    },
-    {
-      "category": "Microsoft",
-      "source": "Microsoft Tech Community",
-      "title": "What's new in Work IQ at Ignite 2026: agents that get work done",
-      "url": "https://techcommunity.microsoft.com/t5/microsoft-365-blog/what-s-new-in-work-iq-at-ignite-2026-agents-that-get-work-done/ba-p/4572219",
-      "summary": "Every team has someone who remembers the backstory. They know why a decision was made, and they know who you should talk to. That knowledge is invaluable. It can also bury them in everyone else’s work. Agents h…",
-      "published_at": "2026-11-30T21:21:30Z",
-      "image_url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS00NTcyMjE5LVhDRWpQTQ?revision=9",
-      "video_url": "",
-      "image_kind": "article",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/18770784cbcb365b.jpg"
     },
     {
       "category": "Business Analysis",
