@@ -1,13 +1,49 @@
 {
-  "updated_at": "2026-12-06T02:25:18Z",
+  "updated_at": "2026-12-06T12:08:00Z",
   "articles": [
+    {
+      "category": "Zoom",
+      "source": "Google News · zoom.com",
+      "title": "Zoom 2086423488 - Zoom",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRDhENDhuQXhxVjhRYUxqMHd6LTBFMFNQdHZWelRtVzdZWk1vQW9KekRWbXc4SWc4dHhmZXlDeVAtQlpUSjFZVDdFZDNLQldMMlphY2NNNjV0Y2FfOGM3eXUyV2RwMG1qMG5wbDQ5MXJZTEtwa2FUWnVkT2xHYzhBY3pJSGJpQQ?oc=5",
+      "summary": "Zoom 2086423488 Zoom",
+      "published_at": "2026-12-06T05:07:08Z",
+      "image_url": "https://zoom.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
+    },
+    {
+      "category": "Zoom",
+      "source": "Google News · zoom.com",
+      "title": "Zoom 60260550488 - Zoom",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMjBmMVVHWkpwUjV0RTEzR2tHTVdkaVRSMUh4QXotbVhmekZ2SGlQYl9BM2R2bzluT2xVVkNEU09rQXFCbE5aZ0s1ZFAwdFREWlBRTGRvV1huX0VmeXVWMWJSMng3bG90MTFoRnF5Zjd2VjZTLTdTRmh5bGtULVM0NjJsS19lTVE?oc=5",
+      "summary": "Zoom 60260550488 Zoom",
+      "published_at": "2026-12-06T05:06:25Z",
+      "image_url": "https://zoom.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Delayed sign-in verification in ChatGPT - OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9zQ25pNFotZVoxU2tDSHJrek40RkpMd3ZNRWkzZHJLWGd4b2RyYktlODd0XzZVZFRXdkM4LVBzQWRnZTJjQlNwSXozZTB1eWFTMTl5bzlpam4yb2JBSnhDc0xQNTZCWVREMUFvSW91aw?oc=5",
+      "summary": "Delayed sign-in verification in ChatGPT OpenAI",
+      "published_at": "2026-12-06T01:49:48Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
     {
       "category": "AI",
       "source": "Google News · openai.com",
       "title": "Elevated errors in ChatGPT conversations - OpenAI",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB2SXpkRE55bWZUWkpvcE8zS0h3U1FTV3k1TnlYUkN1dE5ScWk2bVQ4RkY5elZ4TkNlVHA2eUY4Z0o3dUFWdjRqZ1E5N3dqNGc4bDd3WW1qcXpDMmNNN3JGSjVzTFFvQVk5SDUtYTd3Zw?oc=5",
       "summary": "Elevated errors in ChatGPT conversations OpenAI",
-      "published_at": "2026-12-05T22:36:44Z",
+      "published_at": "2026-12-05T22:34:59Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -38,6 +74,18 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/eed43df230ef53bd.jpg"
     },
     {
+      "category": "Zoom",
+      "source": "Google News · zoom.com",
+      "title": "Official Zoom Support | Help Center - Zoom",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNeFdkNEl0cmZjVFFnc0c5X2NlUG1pYnFnbW5yN1gwSUNRM29wVllCZFlQYVlUTHJha0hfNGJ2NUpTNXJuMFFxc3RZRkdyZ1QtVXZvZW9FSThPdUtLcC1oTnhleDNPOFl2bjg5emNzZURIVGVrMFc5blkxX1NMaS1LczVSMHR2T0pEQ2ZuMVBVZjV4NURGZEJzck9lY1B1NHFJNFVJSlpjY1RhOHpPM05zaTdTeEI1STFsZU8yUWpzY0FJRzJGb0c2enNXdlluWGJHTm1JUmtjZnBoTzFtTkF4Y2lrNHlNMlAyTmdLSC1KU1JxV1BUSk15LTV0YmRhRDhTNkQwazB3?oc=5",
+      "summary": "Official Zoom Support | Help Center Zoom",
+      "published_at": "2026-12-05T12:07:50Z",
+      "image_url": "https://zoom.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
+    },
+    {
       "category": "Tech",
       "source": "Ars Technica",
       "title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole",
@@ -52,10 +100,34 @@
     {
       "category": "Zoom",
       "source": "Google News · zoom.com",
+      "title": "Adding and using the Tableau for Zoom app - Zoom",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5OYTIwSXVSaEEyOVIxOFdaM0lvcG9haGFQSlp2Zk56czh0TDRQbWpSMG01b0ExX1VuZEpoc3hNb0had1Axc0NRVkhoMGF1TGpWZ2ViMmdyS3Q1ZnlFd0s1S3p2WUh1WmFrdHlaSWtqM25rSHhsek9HUzR0TVN6dw?oc=5",
+      "summary": "Adding and using the Tableau for Zoom app Zoom",
+      "published_at": "2026-12-05T09:35:21Z",
+      "image_url": "https://zoom.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
+    },
+    {
+      "category": "Zoom",
+      "source": "Google News · zoom.com",
       "title": "Adding Zoom Scheduler to your WordPress.com site - Zoom",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1OZnJPeFBGZTlCMVk3ZVhFemVOaXk0TVg0SlA2Q2x3YVowa2xLSDVLMDN0Z01OU2dqdTF1cWNRTTBwaUpILVNOanlCd2hQT1F0cnoweVNtX3hmSXpvek1LY291ZkNNaVhOQ0RSVzMwUExEWGsxLVlYUEsyVTcyQQ?oc=5",
       "summary": "Adding Zoom Scheduler to your WordPress.com site Zoom",
       "published_at": "2026-12-05T07:08:19Z",
+      "image_url": "https://zoom.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
+    },
+    {
+      "category": "Zoom",
+      "source": "Google News · zoom.com",
+      "title": "Using the Microsoft Power BI for Zoom app with Zoom Digital Signage - Zoom",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1VMENEekp6d3duekdIWXljR25EMzlvbmFsNE1HMnZSWHp2QVlkNTFYLUpzTzFSWmlPN2hyYi1rNnpxQXYwNUlsMWR3TWVoTFVrSXk0VUpmbWwyTXduc1ppWHBjZFVVcmpZSFBKakQxdUNWcVRyXzFHT0Nua0psQQ?oc=5",
+      "summary": "Using the Microsoft Power BI for Zoom app with Zoom Digital Signage Zoom",
+      "published_at": "2026-12-05T06:32:18Z",
       "image_url": "https://zoom.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -76,9 +148,9 @@
     {
       "category": "AI",
       "source": "Google News · openai.com",
-      "title": "Reuse memory and history across sessions - OpenAI Developers",
+      "title": "Reuse memory and history across sessions | OpenAI API - OpenAI Developers",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUkdud0RHLXVNc214SVpNUWNXOHZRT3owLXBhWDhwckZ1OG5DY0hneDhLM21mM3RyU0o1YkpkZ294cmdkQWtpeUppTjZ4Rk9nWldEcXQyZHpkeU1GNlFRZ00zVkJmcE5FUWJOT04xV3hib2wybUt3dHVaQkdOd2t5MW9HNU1ubDFOZEN2UA?oc=5",
-      "summary": "Reuse memory and history across sessions OpenAI Developers",
+      "summary": "Reuse memory and history across sessions | OpenAI API OpenAI Developers",
       "published_at": "2026-12-04T23:34:25Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
@@ -127,30 +199,6 @@
       "title": "Introduction to AIforce Workshop - Salesforce Developers",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBEeXBTVTV3RlhCSTlSMTlkWXFwMTBhcTNqTlN6TktyVHhMcXkwalV5OC1VWDF4SmJVTW5FQWFScWZ0N1NMU2FfZTZRaVNEZHVKcFdDbWE0MU5KUFFaMWVseHh4QzdON1FjM2JfUWo3Yjd0SzQ?oc=5",
       "summary": "Introduction to AIforce Workshop Salesforce Developers",
-      "published_at": "2026-12-04T22:37:49Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
-    },
-    {
-      "category": "Salesforce",
-      "source": "Google News · developer.salesforce.com",
-      "title": "Build and Extend with AIforce Workshop - Salesforce Developers",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSDZCZEpVRVFLdlhJNF9YQjhPZ3ZQSDRhSkJ1T0RFVnRleTdrNXo5UGpPYTFKdWZfemJKb0x6bWxWa05rLURHYTFOTkFUOElSemNXTjF1SC1iaFZSX3pvdVN6WVJNNlhiWlBCSFloSDBwTjJlX09wcjRFUzlqaE9NeHFTZ040WW9QWFc2TzJ0ZFFSUkI2YU5KWGprWkVFbElIaVFyN0xrWE9mRUZJdjBkazhPRQ?oc=5",
-      "summary": "Build and Extend with AIforce Workshop Salesforce Developers",
-      "published_at": "2026-12-04T22:37:49Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
-    },
-    {
-      "category": "Salesforce",
-      "source": "Google News · developer.salesforce.com",
-      "title": "Build and Extend with AIforce Workshop - Salesforce Developers",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRlR0ODlvYXU3eGNzTzlsQ0dqQlVkdVlQM29FUlJQbTF1M0xGQ3F1eDV3VEdBU194MlRpQnVJYUJZcHBYa3RHa2J5QnJXcVBOb1F4QnNBMnljSVhQelN2M1JoQTM4akpteEhJNzNtd2Q4YmlfRlVJZ2dpNXU1VUNsMlNONFN1WC05ZUFFYWExaFBUeWRQVjBEY05JYU9GZEE?oc=5",
-      "summary": "Build and Extend with AIforce Workshop Salesforce Developers",
       "published_at": "2026-12-04T22:37:49Z",
       "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
       "video_url": "",
@@ -268,9 +316,9 @@
     {
       "category": "Tech",
       "source": "Ars Technica",
-      "title": "Robot dogs and drones win DARPA's disaster triage challenge",
+      "title": "Robot dogs and drones win DARPA’s disaster triage challenge - Ars Technica",
       "url": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/",
-      "summary": "How a university team mixed people and tech to decide who needs treatment fast.",
+      "summary": "Robot dogs and drones win DARPA’s disaster triage challenge Ars Technica",
       "published_at": "2026-12-04T17:37:42Z",
       "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-roboscout-cairo-ugv-smoke-high-res-Large-1152x648.jpeg",
       "video_url": "",
@@ -300,6 +348,18 @@
       "video_url": "",
       "image_kind": "article",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/7754df27fadc483c.jpg"
+    },
+    {
+      "category": "Zoom",
+      "source": "Google News · zoom.com",
+      "title": "Virtual Agent How-To Guide ZVA-ZCX - Zoom",
+      "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPMGlJMGpuVkpmeHZlb1dDNDNyelppaEhwUXYyQnR2d011VXFXbUhXYkJjamJObWRrQVRYaDNwQl9IRDEyd0hGUjFqclEzdDVZOXNvb25FTGI2WXo3QzB4WTVxU2N5LVJGOFZRdGJIZk8tc1pzNlVtT1BIR1FueGhwWEZyTmpkWnV2MXpUdGZLVk9HWVA1Z256WDE4Y2ZrX0NadGcwcDhHTWg0cDFEWkFOZ2MwcjBHNnVLcE5KekZhSWpLY3lOc2NFLTBpYXQ5WjhyTkM3cVQ2Z1hjcmVwZVJuaUR4TS14S1M3VTNRRFA2cFB2akhVUUN0dk5Kc3BOaWo1MEhuRzNBVGJKNEt5VW1iMVBDdG5wS3VvV1VERWNmVE8yekg5ZG4zUQ?oc=5",
+      "summary": "Virtual Agent How-To Guide ZVA-ZCX Zoom",
+      "published_at": "2026-12-04T16:29:18Z",
+      "image_url": "https://zoom.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
     },
     {
       "category": "AI",
@@ -398,6 +458,18 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
     },
     {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "GPT-Live | API Training - OpenAI Developers",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBNcVM1b3dIXzBIa3JxV3RwS0JPRWhwaEhOalVOSTdPT1U2SU5DbnhhQUIzeXVGcVlMQ2lqdXRTOFJockhjcTQ1WlRsUVVCT2ltMUl2WkFkRmVhMHB6b19TaA?oc=5",
+      "summary": "GPT-Live | API Training OpenAI Developers",
+      "published_at": "2026-12-03T23:35:10Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
+    {
       "category": "Business Analysis",
       "source": "Google News · iiba.org",
       "title": "How to Show Your Business Analysis Skills Before You Have the Experience - IIBA",
@@ -408,30 +480,6 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
-    },
-    {
-      "category": "Zoom",
-      "source": "Zoom Blog",
-      "title": "Your guide to post-quantum end-to-end encryption and how Zoom can help",
-      "url": "https://www.zoom.com/en/blog/guide-to-post-quantum-end-to-end-encryption/",
-      "summary": "Protect your data from future attacks. Learn the basics of quantum computing, end-to-end encryption, post-quantum cryptography, and how Zoom can help.",
-      "published_at": "2026-12-03T22:00:00Z",
-      "image_url": "https://media.zoom.com/images/assets/Zoom+PQ+E2EE/Zz03YmMwMzE0ODFhMDMxMWVmYTNjZmRlMDI5ZWQ2YjliOA==",
-      "video_url": "",
-      "image_kind": "article",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/9bef77844c06b652.jpg"
-    },
-    {
-      "category": "Zoom",
-      "source": "Zoom Blog",
-      "title": "Webinar lead generation: a complete guide to turning registrants into pipeline",
-      "url": "https://www.zoom.com/en/blog/webinar-lead-generation/",
-      "summary": "Learn strategies for using webinar registration, engagement, and follow-up to support lead-generation efforts.",
-      "published_at": "2026-12-03T21:47:37Z",
-      "image_url": "https://media.zoom.com/images/assets/Getty+image+for+SEO+plan/Zz0wYTI4YmRhYWVmNjQxMWYxYTYyNTc2ODNmZDhjYmRlOQ==",
-      "video_url": "",
-      "image_kind": "article",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/2b16d248de72d6d4.jpg"
     },
     {
       "category": "Microsoft",
@@ -494,64 +542,16 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/20e40b3b1ce53347.jpg"
     },
     {
-      "category": "Zoom",
-      "source": "Google News · zoom.com",
-      "title": "Using Google Sheets for Zoom with Zoom Virtual Agent - Zoom",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5NTTU5aGx0bHhZTGJFOElWTVlQVlE1RXpkU3VGNG9uYVFWUXBtNmt4NEpMQ3gzM3p3RjZTTkwxRGtteTdHdlZLaHRueEM1SHhZRDdqU2VJR0JWSFNodU0zS2tEaWlYMnZmaVVIUjZWUVEwMXlTc3NVUW9uTUp4UQ?oc=5",
-      "summary": "Using Google Sheets for Zoom with Zoom Virtual Agent Zoom",
-      "published_at": "2026-12-03T15:21:38Z",
-      "image_url": "https://zoom.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
-    },
-    {
       "category": "AI",
       "source": "OpenAI News",
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows - OpenAI",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
       "url": "https://openai.com/business/customer-stories/intuit",
-      "summary": "Intuit and OpenAI build NightFalcon to secure complex workflows OpenAI",
-      "published_at": "2026-12-03T14:16:02Z",
+      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+      "published_at": "2026-12-03T14:00:00Z",
       "image_url": "https://images.ctfassets.net/kftzwdyauwt9/2L72uPoBSjK97itM3XrvHr/8c94fd50ce5f79ed125d5791815b46a7/Intuit-NightFalcon-SEO.png?w=1600&h=900&fit=fill",
       "video_url": "",
       "image_kind": "article",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/1d1ad61da0b482b7.jpg"
-    },
-    {
-      "category": "Zoom",
-      "source": "Google News · zoom.com",
-      "title": "Signage and Signage Plus Comparison - Zoom",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5aZWp1dHlZWTRBc0pwVmhYZHBGWkRsdnBEQnZlSmx0QS04V04yeWdlNGhzYU5UVzVNMW5HRGVDZUhOMC1oM3lFLV9ESHYzb20zRGs5ZWdYVUk5TWpmblZ3Y2pycjZCVGE1b2ViNS1ZTzJ5XzlIUWNrc2VZSk9hUQ?oc=5",
-      "summary": "Signage and Signage Plus Comparison Zoom",
-      "published_at": "2026-12-03T14:02:50Z",
-      "image_url": "https://zoom.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
-    },
-    {
-      "category": "Zoom",
-      "source": "Google News · zoom.com",
-      "title": "Official Zoom Support | Help Center - Zoom",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOWjdHT0RNSUJmbDY4VzJjYmMxTjRPUFRNa2RiUW1kRXpRb19uZzMwR2FzanZubUJhZjAxY1ZzNVhJYjI4NzYtVl9vMHlPWUVZaWpkS3VCMjhTUFYyZzd0endrUnVvRGlIREt1ZnpYMHdPaUdQM1hPTTBGbnh5Sl83eU9MU2NYak43eVFRMWJWNlJfX2tWYTBxUDcxVnpzSVdnbWlFVDB2R25QcHpJck5xVEI3aW4zanROV2pkanMzd2NIbGdNaGVqa0Jqc2N6R0pDWHV5cVE4b1dLRkU5OVlKR2Z6ZWQ5TzFEQlF4RWpTVFI3ZU1weTFXd3NEY2Fwb2VY?oc=5",
-      "summary": "Official Zoom Support | Help Center Zoom",
-      "published_at": "2026-12-03T13:31:44Z",
-      "image_url": "https://zoom.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
-    },
-    {
-      "category": "Zoom",
-      "source": "Google News · zoom.com",
-      "title": "Frequently asked questions about Zoom Signage and Signage Plus - Zoom",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE05cU5DaldUTHM1Smtja1JNTWxwSjY4bnpNTGxWTVVpb3plbENobXRwM3VsYUltZk5qWjlJOTloUjlPOFFsSk5DRm9hZGxHWnhUbkZFREVINl9xUHlxQ2dPOEhVYnRVYjBETGdSZE5PYVpCbElvMDI1aUVZekhOQQ?oc=5",
-      "summary": "Frequently asked questions about Zoom Signage and Signage Plus Zoom",
-      "published_at": "2026-12-03T09:06:59Z",
-      "image_url": "https://zoom.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
     },
     {
       "category": "AI",
@@ -578,18 +578,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
     },
     {
-      "category": "AI",
-      "source": "OpenAI News",
-      "title": "Joint statement on transition to post-quantum cryptography - OpenAI",
-      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-      "summary": "Joint statement on transition to post-quantum cryptography OpenAI",
-      "published_at": "2026-12-03T03:50:07Z",
-      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/4i5JSEfHzmpKdlymmK1xpy/956a70024fcb0287d1a456f6718c8625/Post-quantum-cryptography-floral-SEO.png?w=1600&h=900&fit=fill",
-      "video_url": "",
-      "image_kind": "article",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/ad5a314891b1eac1.jpg"
-    },
-    {
       "category": "Business Analysis",
       "source": "Google News · iiba.org",
       "title": "The Strategic Change Agent: Human Intelligence in an AI World - IIBA South Africa",
@@ -600,18 +588,6 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "OpenAI News",
-      "title": "The demand for frontier intelligence",
-      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-      "published_at": "2026-12-02T20:00:00Z",
-      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/6OmckQSE6VeSswlbPSOkbg/755013556a6364910570cbdf1f3ea5fd/the-demand-for-frontier-intelligence-cover.png?w=1600&h=900&fit=fill",
-      "video_url": "",
-      "image_kind": "article",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/1d9e0415cc9def41.jpg"
     },
     {
       "category": "Business Analysis",
@@ -751,7 +727,7 @@
       "title": "What Hiring Leaders See in Certifications and Upskilling - IIBA",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNa25mZVdyRTRjZ2RXbTRER0ZsY1A0RzBKRFpmTnhvODF6Vk5qbHN0b042SDA1aG84MVY5ZGpIZ0dGSXBkNWR1SFF2Q3BkNnFjbk5KOFpnUmNjM2J2VEVuVEEwdkJtU3NYai1YdWk0UVFkX3V6M3I2dXZ6YWtWajBaYUhEQTRTWFdtVUtjcllaTWNaNFg3V0VRY09iNEdBNEtpSC1hMw?oc=5",
       "summary": "What Hiring Leaders See in Certifications and Upskilling IIBA",
-      "published_at": "2026-11-26T21:54:08Z",
+      "published_at": "2026-11-26T08:00:00Z",
       "image_url": "https://iiba.org/favicon.ico",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -864,6 +840,30 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/571c75c4704f3cac.jpg"
+    },
+    {
+      "category": "Salesforce",
+      "source": "Salesforce Developers",
+      "title": "Quick Pages (Beta) を Developer Edition で試す : 有効化からページの作成まで",
+      "url": "https://developer.salesforce.com/blogs/2026/11/quick-pages-beta-developer-edition-jp",
+      "summary": "ベータ公開された Quick Pages を Developer Edition で試す手順です。機能の有効化と権限セットの割り当てから、自然言語でのページ作成、会話での修正、保存・共有までを画面付きで紹介します。ダミーデータを作る Anonymous Apex のスクリプトも公開しています。 The post Quick Pages (Beta) を Developer Edition で試す : 有効化からページ…",
+      "published_at": "2026-11-09T01:33:40Z",
+      "image_url": "https://d259t2jj6zp7qm.cloudfront.net/images/20261107162256/quick-pages-beta-developer-edition_1200x600.png?w=1200",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/ec331c48523fda12.jpg"
+    },
+    {
+      "category": "Salesforce",
+      "source": "Google News · developer.salesforce.com",
+      "title": "cgcloud__Visit_Template__c - Salesforce Developers",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaDlNdkdyRTNOZ2lzdmlocUZJcEJWMW8ya1lQOWdfM2pjOWZMX1RnTHFNeXlnckZGc1A0U1k2bVFhczl6Q0FHVXBlWFdWYWZlVVFOOVpSMGNSM1I2MG9zWjNEVFlpZ1AzY19PT3duQ3pDMjEwb1dhQ20zVjhjNnRsUGVjSnBqc3FmdUpQZkR4ZTMxS1dpa0RDdV9xZld1RDA1MWVNOHdOZ3lXYmV0QW5id0NjTVo5TUU?oc=5",
+      "summary": "cgcloud__Visit_Template__c Salesforce Developers",
+      "published_at": "2026-11-08T11:55:10Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
     }
   ],
   "sources_ok": [
