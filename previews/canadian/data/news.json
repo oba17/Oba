@@ -1,6 +1,90 @@
 {
-  "updated_at": "2026-12-07T02:39:01Z",
+  "updated_at": "2026-12-07T13:44:47Z",
   "articles": [
+    {
+      "category": "Tech",
+      "source": "Ars Technica",
+      "title": "SpaceX and Tesla abandon merger, can't agree on how much Tesla is worth",
+      "url": "https://arstechnica.com/space/2026/12/spacex-and-tesla-abandon-merger-cant-agree-on-how-much-tesla-is-worth/",
+      "summary": "Musk thinks merger \"would be a good idea,\" but Tesla's shareholders might not.",
+      "published_at": "2026-12-07T13:20:40Z",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/tesla-in-space-1152x648.jpg",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/ded46662d05c2cde.jpg"
+    },
+    {
+      "category": "Tech",
+      "source": "Ars Technica",
+      "title": "It's been a long wait, but here's the Beyond the Spider-Verse trailer",
+      "url": "https://arstechnica.com/culture/2026/12/its-been-a-long-wait-but-heres-the-beyond-the-spider-verse-trailer/",
+      "summary": "“You always gotta make a choice, Miles, or the choice will make you.”",
+      "published_at": "2026-12-07T12:18:49Z",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/beyond2-1152x648.jpg",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/99072d5280a6c7f6.jpg"
+    },
+    {
+      "category": "Zoom",
+      "source": "Google News · zoom.com",
+      "title": "Community - Zoom Community",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNWxINWdMRGFpcHVCblBCUk03VXN5NkVIenltU2l0X1VWZEw4RGVJQUNHUFpLZGxoeF9WUnJiUm4tMFVmdW5wYW9PX3o1dU1hM0ZNMExwbVotbXQ3ZVY1LU51elZGeUxzZ2RoY204Q1d2MGloUVI3a05YM3c5c29jYm14TjZ0ZmQ3N0FMdFhsTmN2YkVIb2J6SFdMNDFaR3RLemVobWhB?oc=5",
+      "summary": "Community Zoom Community",
+      "published_at": "2026-12-07T10:33:33Z",
+      "image_url": "https://zoom.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Elevated errors with ChatGPT conversations - OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAyOEFrOEdBRFFXX1dveDZxQ1EyZW9xeW12aV9TbkVwbWhvWDFJcHNySTlaRG1CM0h3aUFiQlNzb0tBVy1GcmpVV1l4RnZHNDhuMEI1bHBiQlVpeER5V2MycHBOc2ZfTV90VlNKS05kNA?oc=5",
+      "summary": "Elevated errors with ChatGPT conversations OpenAI",
+      "published_at": "2026-12-07T04:59:05Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
+    {
+      "category": "Business Analysis",
+      "source": "Adaptive US",
+      "title": "Business Model Canvas Explained with Worked Out Example",
+      "url": "https://www.adaptiveus.com/blog/business-model-canvas/",
+      "summary": "Introduction How does an organization create, deliver and earn from value? Most business analysts can answer that for one project. Answering it for a whole enterprise on a single page is harder. The Business Mo…",
+      "published_at": "2026-12-07T03:59:42Z",
+      "image_url": "https://7768311.fs1.hubspotusercontent-na1.net/hubfs/7768311/chub_backup/Blog%20Hero%20Header.webp",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/31b07726c4c74d72.jpg"
+    },
+    {
+      "category": "Microsoft",
+      "source": "Google News · techcommunity.microsoft.com",
+      "title": "Addressing the Exchange Server December 2026 vulnerability CVE-2026-145693 - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPa1l1SUlVTVcwQVlmVlhGWmNLRlpnbzN5TV9XNDRLNzF6S0FrNjNNaHVCVXBPMUJFbUdkNXNydWE1UHRMMTJvZi03cXU0Q3Y5NkY0SHc4cVc5aXY4R2tydjVvQTlscHYtdHRzUzFfdjJMVFVFbGdCZGQ3ODQ2UC1xQ2piWXlWWmJiZVF3US1JLXBVWERGSEtXa2RDY2R0MUYxdXdfbks3UTdaZ3EtSWxCQzdiS00xX085OFpZMEZacnh6bFFOQzlvNFVheHE?oc=5",
+      "summary": "Addressing the Exchange Server December 2026 vulnerability CVE-2026-145693 Microsoft Community Hub",
+      "published_at": "2026-12-07T01:35:56Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Inactive conversation branches leak into model context - OpenAI Developer Community",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOemw5Q29vMDRVQTlmS3ltVDZ3RUtyZ2ZhSGFkZE9KZHJZS1BpX3ptdFBycTZkVnlPS0dKYlQzMXZzZzdzdUhTTFk2ZWxmYnBBcGdXWHJwSDJkaHdSVU4zUk13TWpobnlnSnI2N2h3WGVIY1dJR1BHVGhZcUlNaVppaENpREVRQUNTMENPazhOeUJxNWZBS2QwdQ?oc=5",
+      "summary": "Inactive conversation branches leak into model context OpenAI Developer Community",
+      "published_at": "2026-12-06T22:47:24Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
     {
       "category": "Tech",
       "source": "Ars Technica",
@@ -24,18 +108,6 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/821d1712046dd9b6.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Double quota reset + Google Play billing switch followed by -26% weekly drop with minimal usage (Dec 5) - OpenAI Developer Community",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOQUZXUl9meU91TUU1T3EtcEFxZXNaUW9mYlZRSWpteGpEUVk4UmdLeWlZcGtrbUU1VEtvU1NtNWxVcWlwYUhtamxmTlE3T3lNMjFJR2hmblBPcUpydC1zcFpNR2pNSHRMQ1NaRFVxUnczblBkRS1QLU9BS1hQXzNPbFdab0RiTjFMYVhzd0cwVFJyVUVWUWZhSmZQV1NJRUlMeEd3V0ZlcG1MVmFNNzJEY1ZxZ0FhQy1DQ25RbzNRQXdVZnEtVjBHeGNqdGpISTNlVWc?oc=5",
-      "summary": "Double quota reset + Google Play billing switch followed by -26% weekly drop with minimal usage (Dec 5) OpenAI Developer Community",
-      "published_at": "2026-12-06T03:56:29Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
       "category": "AI",
@@ -124,18 +196,6 @@
     {
       "category": "Zoom",
       "source": "Google News · zoom.com",
-      "title": "Adding and using the Tableau for Zoom app - Zoom",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5OYTIwSXVSaEEyOVIxOFdaM0lvcG9haGFQSlp2Zk56czh0TDRQbWpSMG01b0ExX1VuZEpoc3hNb0had1Axc0NRVkhoMGF1TGpWZ2ViMmdyS3Q1ZnlFd0s1S3p2WUh1WmFrdHlaSWtqM25rSHhsek9HUzR0TVN6dw?oc=5",
-      "summary": "Adding and using the Tableau for Zoom app Zoom",
-      "published_at": "2026-12-05T09:35:21Z",
-      "image_url": "https://zoom.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
-    },
-    {
-      "category": "Zoom",
-      "source": "Google News · zoom.com",
       "title": "Adding Zoom Scheduler to your WordPress.com site - Zoom",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1OZnJPeFBGZTlCMVk3ZVhFemVOaXk0TVg0SlA2Q2x3YVowa2xLSDVLMDN0Z01OU2dqdTF1cWNRTTBwaUpILVNOanlCd2hQT1F0cnoweVNtX3hmSXpvek1LY291ZkNNaVhOQ0RSVzMwUExEWGsxLVlYUEsyVTcyQQ?oc=5",
       "summary": "Adding Zoom Scheduler to your WordPress.com site Zoom",
@@ -156,18 +216,6 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Setting up your business on ChatGPT | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORGs2WGtjd2laRGxleFNUREVpOXZkR0V5NDd0QkFSeDZhRmlSX2c1SkxfVlRpbC1CdC1CbDJTV0dyV1Q3cXFoZXREblJjOXgwZS1iY0dzN0pxUnRCNHQwbTdpODZUYk5INnV2Sy1xRGVXb1ZKOXFjMEE5LXJFMXZfWGh3V2s4Ymc?oc=5",
-      "summary": "Setting up your business on ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-05T02:07:47Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
       "category": "Zoom",
@@ -192,18 +240,6 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "OpenAI News",
-      "title": "Sierra completes 3 months of work in 2 days with Codex - OpenAI",
-      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "summary": "Sierra completes 3 months of work in 2 days with Codex OpenAI",
-      "published_at": "2026-12-04T23:17:08Z",
-      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/5mpKOX08Mu3GehDy7Tc9Ts/67d3138e9e55851fb909c1ff4a566710/Sierra-SEO-1920.png?w=1600&h=900&fit=fill",
-      "video_url": "",
-      "image_kind": "article",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/ba382e8a13f5e804.jpg"
     },
     {
       "category": "Tech",
@@ -244,9 +280,9 @@
     {
       "category": "Tech",
       "source": "Ars Technica",
-      "title": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
+      "title": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt - Ars Technica",
       "url": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/",
-      "summary": "LA used 100+ people and 2 helicopters in search for man.",
+      "summary": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt Ars Technica",
       "published_at": "2026-12-04T22:14:15Z",
       "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/influencer-la-river-1152x648-1796422261.jpg",
       "video_url": "",
@@ -302,18 +338,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/bc1f8f62d538305a.jpg"
     },
     {
-      "category": "Tech",
-      "source": "Ars Technica",
-      "title": "Trump bafflingly wants MMR vaccine split; FDA is bafflingly pursuing it: Report",
-      "url": "https://arstechnica.com/health/2026/12/report-fda-actually-discussing-trumps-bonkers-idea-to-split-mmr-vaccine/",
-      "summary": "The idea of splitting the MMR into separate shots is based on anti-vaccine misinformation.",
-      "published_at": "2026-12-04T19:39:23Z",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/08/GettyImages-2289379931-1152x648.jpg",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c3c5c43a4ca9faad.jpg"
-    },
-    {
       "category": "AI",
       "source": "Google News · openai.com",
       "title": "Intermittent errors starting and resuming Codex Cloud tasks - OpenAI",
@@ -338,18 +362,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
     },
     {
-      "category": "Tech",
-      "source": "Ars Technica",
-      "title": "The European Space Agency is seeking its own human spaceflight program - Ars Technica",
-      "url": "https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/",
-      "summary": "The European Space Agency is seeking its own human spaceflight program Ars Technica",
-      "published_at": "2026-12-04T18:27:06Z",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2304012313-1152x648.jpg",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/3a1d8eaa71d5f29d.jpg"
-    },
-    {
       "category": "Zoom",
       "source": "Zoom Blog",
       "title": "The post-quantum clock is ticking. Here's how to turn on protection in Zoom Meetings.",
@@ -360,18 +372,6 @@
       "video_url": "",
       "image_kind": "article",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/7754df27fadc483c.jpg"
-    },
-    {
-      "category": "Zoom",
-      "source": "Google News · zoom.com",
-      "title": "Virtual Agent How-To Guide ZVA-ZCX - Zoom",
-      "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPMGlJMGpuVkpmeHZlb1dDNDNyelppaEhwUXYyQnR2d011VXFXbUhXYkJjamJObWRrQVRYaDNwQl9IRDEyd0hGUjFqclEzdDVZOXNvb25FTGI2WXo3QzB4WTVxU2N5LVJGOFZRdGJIZk8tc1pzNlVtT1BIR1FueGhwWEZyTmpkWnV2MXpUdGZLVk9HWVA1Z256WDE4Y2ZrX0NadGcwcDhHTWg0cDFEWkFOZ2MwcjBHNnVLcE5KekZhSWpLY3lOc2NFLTBpYXQ5WjhyTkM3cVQ2Z1hjcmVwZVJuaUR4TS14S1M3VTNRRFA2cFB2akhVUUN0dk5Kc3BOaWo1MEhuRzNBVGJKNEt5VW1iMVBDdG5wS3VvV1VERWNmVE8yekg5ZG4zUQ?oc=5",
-      "summary": "Virtual Agent How-To Guide ZVA-ZCX Zoom",
-      "published_at": "2026-12-04T16:29:18Z",
-      "image_url": "https://zoom.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
     },
     {
       "category": "AI",
@@ -396,6 +396,18 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Setting up your business on ChatGPT | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORGs2WGtjd2laRGxleFNUREVpOXZkR0V5NDd0QkFSeDZhRmlSX2c1SkxfVlRpbC1CdC1CbDJTV0dyV1Q3cXFoZXREblJjOXgwZS1iY0dzN0pxUnRCNHQwbTdpODZUYk5INnV2Sy1xRGVXb1ZKOXFjMEE5LXJFMXZfWGh3V2s4Ymc?oc=5",
+      "summary": "Setting up your business on ChatGPT | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-12-04T12:59:45Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
       "category": "Microsoft",
@@ -458,6 +470,18 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
     },
     {
+      "category": "AI",
+      "source": "OpenAI News",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "published_at": "2026-12-04T00:00:00Z",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/5mpKOX08Mu3GehDy7Tc9Ts/67d3138e9e55851fb909c1ff4a566710/Sierra-SEO-1920.png?w=1600&h=900&fit=fill",
+      "video_url": "",
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/ba382e8a13f5e804.jpg"
+    },
+    {
       "category": "Business Analysis",
       "source": "Google News · iiba.org",
       "title": "How to Show Your Business Analysis Skills Before You Have the Experience - IIBA",
@@ -518,18 +542,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
     },
     {
-      "category": "AI",
-      "source": "OpenAI News",
-      "title": "How we measure alignment - OpenAI",
-      "url": "https://openai.com/index/how-we-measure-alignment",
-      "summary": "How we measure alignment OpenAI",
-      "published_at": "2026-12-03T18:18:54Z",
-      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/4ZS0o1ptFdm4gcLSp43XqE/adba41479316613ef5e7f5dc0c80d873/how-we-measure-alignment-social.png?w=1600&h=900&fit=fill",
-      "video_url": "",
-      "image_kind": "article",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/bc36426a2ceef539.jpg"
-    },
-    {
       "category": "Microsoft",
       "source": "Google News · techcommunity.microsoft.com",
       "title": "MAI-Transcribe-2.5: #1 on multilingual accuracy and speed, at $0.10 per hour of audio - Microsoft Community Hub",
@@ -564,6 +576,18 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/20e40b3b1ce53347.jpg"
+    },
+    {
+      "category": "Zoom",
+      "source": "Google News · zoom.com",
+      "title": "Using Google Sheets for Zoom with Zoom Virtual Agent - Zoom",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5NTTU5aGx0bHhZTGJFOElWTVlQVlE1RXpkU3VGNG9uYVFWUXBtNmt4NEpMQ3gzM3p3RjZTTkwxRGtteTdHdlZLaHRueEM1SHhZRDdqU2VJR0JWSFNodU0zS2tEaWlYMnZmaVVIUjZWUVEwMXlTc3NVUW9uTUp4UQ?oc=5",
+      "summary": "Using Google Sheets for Zoom with Zoom Virtual Agent Zoom",
+      "published_at": "2026-12-03T15:21:38Z",
+      "image_url": "https://zoom.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
     },
     {
       "category": "Microsoft",
@@ -662,18 +686,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
     },
     {
-      "category": "Microsoft",
-      "source": "Google News · techcommunity.microsoft.com",
-      "title": "Build your own data types right in the Excel grid - Microsoft Community Hub",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbEg3eGpDaGxwLU9Ma3UxRjViX1RNWS1vR3hqZjh2VXVXZnZON2xIR3BSTmdqVnd4UjJoOVFfMEUtcXFUX2VLVWNWVXJtdEtyVUd5OU5qWWU4QU1MUlFkOFp4UUd1ZGJ5Q3Q0UWFZUzRfUzNOUXFHeklsYjhGNUJ2cGJRX09Kc0NDMmtmM2lUX0FsUFZIcU9KZl9VN2ZPRW9ydDk5UzlxQTZlSzBLWDNfTlFyVElSV1hWNVBuSzY0QQ?oc=5",
-      "summary": "Build your own data types right in the Excel grid Microsoft Community Hub",
-      "published_at": "2026-12-01T17:34:46Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
-    },
-    {
       "category": "Business Analysis",
       "source": "Google News · iiba.org",
       "title": "IIBA Bay Area Book Club - December 2026 - IIBA Bay Area Chapter",
@@ -746,18 +758,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/e3b68edb7f9c182c.jpg"
     },
     {
-      "category": "Business Analysis",
-      "source": "Google News · iiba.org",
-      "title": "BA Connect Georgia 2026 - IIBA",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9wb0tXTXduMWxCdEltTTNKZWs1bFgyLU8xVy1NNkM3Ukg1WWhxdFAtODhMOTZxYnJfSGUyelhYRHJCVWJPTzJJTm9mekVWUjd0LWFUZW81aHluTm03RFRfakVsQjBEZw?oc=5",
-      "summary": "BA Connect Georgia 2026 IIBA",
-      "published_at": "2026-11-21T08:00:00Z",
-      "image_url": "https://iiba.org/favicon.ico",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
-    },
-    {
       "category": "Salesforce",
       "source": "Google News · developer.salesforce.com",
       "title": "Get Started with the Salesforce Connect Cross-Org Adapter - Salesforce Developers",
@@ -819,6 +819,18 @@
     },
     {
       "category": "Salesforce",
+      "source": "Google News · developer.salesforce.com",
+      "title": "Apex Reference Guide - Salesforce Developers",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcmUzSE1NbnFyQlV1SXpFLWY2S3NnWGhSSnBFNmpBanpNaWxIRXUxdXJZazNhaFROSnJCNS1VazFoM3IwWGNmdWR1eExuQXR1VW9Gb2tPOEwyQkFPSlVhaERySGw3WmJnZi1MbEc1VmZHVnNFdk9GdXRlTlZmWkFRZDVxcmtWSkJEdlZXS0IxV3dUNF82LWxyYWVseHV2UFFZZEJvU3FIUzNrdWFfSHRfbWJTVWNiSjMwZ3pjZ0tuX2dpUQ?oc=5",
+      "summary": "Apex Reference Guide Salesforce Developers",
+      "published_at": "2026-11-10T21:24:30Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
+    },
+    {
+      "category": "Salesforce",
       "source": "Salesforce Developers",
       "title": "Accelerate Agent-Driven Development with the Headless Toolkit",
       "url": "https://developer.salesforce.com/blogs/2026/11/accelerate-agent-driven-development-with-the-headless-toolkit",
@@ -848,18 +860,6 @@
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaDlNdkdyRTNOZ2lzdmlocUZJcEJWMW8ya1lQOWdfM2pjOWZMX1RnTHFNeXlnckZGc1A0U1k2bVFhczl6Q0FHVXBlWFdWYWZlVVFOOVpSMGNSM1I2MG9zWjNEVFlpZ1AzY19PT3duQ3pDMjEwb1dhQ20zVjhjNnRsUGVjSnBqc3FmdUpQZkR4ZTMxS1dpa0RDdV9xZld1RDA1MWVNOHdOZ3lXYmV0QW5id0NjTVo5TUU?oc=5",
       "summary": "cgcloud__Visit_Template__c Salesforce Developers",
       "published_at": "2026-11-08T11:55:10Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
-    },
-    {
-      "category": "Salesforce",
-      "source": "Google News · developer.salesforce.com",
-      "title": "EducInstitutionOffering - Salesforce Developers",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUnhHejNSYVFBSGVJaXQ1ZGM0cFJPU3M5MFhtVmdELUFyTS1zX3UtOGdVTTl3TEVfYlhPVDJwbVJtWUljS2YxdTJheFdNbW9walg2R0s5SDVLRVhmUWRkZjBGRWE4MDRyRERkTUJmSXJLVWk4Tnd6VzlHVFpTRG9wTlFadnJqRU5NSi00R3dmQWJ5RzBMeFNpVXhOczdUQUdWLVRRRFVOdmsxZzBtWDQ2SFk3cnN6YjRMbDJJOE1GRQ?oc=5",
-      "summary": "EducInstitutionOffering Salesforce Developers",
-      "published_at": "2026-11-07T23:09:38Z",
       "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
       "video_url": "",
       "image_kind": "publisher_logo",
