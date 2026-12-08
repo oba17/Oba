@@ -1,41 +1,221 @@
 {
-  "updated_at": "2026-12-07T13:44:47Z",
+  "updated_at": "2026-12-08T03:37:08Z",
   "articles": [
     {
       "category": "Tech",
       "source": "Ars Technica",
-      "title": "SpaceX and Tesla abandon merger, can't agree on how much Tesla is worth",
+      "title": "NASA's Roman telescope opens its eyes to an infinitude of galactic wonders",
+      "url": "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/",
+      "summary": "\"I think you'll just be left in a state of wonder at what is out there.\"",
+      "published_at": "2026-12-08T02:25:21Z",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/2000x1244-1152x648-1796695395.jpg",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/90972878170214db.jpg"
+    },
+    {
+      "category": "Zoom",
+      "source": "Zoom Blog",
+      "title": "How to run a town hall meeting that people actually attend",
+      "url": "https://www.zoom.com/en/blog/how-to-run-a-town-hall-meeting/",
+      "summary": "A town hall meeting brings leaders and employees together for updates and live Q&A. Learn the format, a step-by-step plan, and how to host one on Zoom",
+      "published_at": "2026-12-07T23:00:00Z",
+      "image_url": "https://media.zoom.com/images/assets/Getty+image+for+SEO+plan/Zz0xNDc1MzdjMGYyOGUxMWYxODU3NTQyOTI2MWNhZjExMQ==",
+      "video_url": "",
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/fbdaf1e149b3c301.jpg"
+    },
+    {
+      "category": "Tech",
+      "source": "Ars Technica",
+      "title": "Recovered files expose years of bar exam tampering in Arkansas",
+      "url": "https://arstechnica.com/tech-policy/2026/12/shady-spreadsheets-altered-scantrons-arkansas-bar-exam-scandal-blows-wide-open/",
+      "summary": "Alleged tampering went on for 5 years.",
+      "published_at": "2026-12-07T22:30:19Z",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-97702476-1152x648-1796680783.jpg",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b87cae71e152b9f1.jpg"
+    },
+    {
+      "category": "Tech",
+      "source": "Ars Technica",
+      "title": "New obesity drug, retatrutide, confirmed as most powerful yet in head-to-head",
+      "url": "https://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head/",
+      "summary": "People on retatrutide lost up to 29% of weight, while those on tirzepatide lost up 23.5%.",
+      "published_at": "2026-12-07T22:07:54Z",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2289752682-1024x648.jpg",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/062149b5089be9e9.jpg"
+    },
+    {
+      "category": "Zoom",
+      "source": "Zoom Blog",
+      "title": "What is event management? A complete guide to planning virtual and hybrid events",
+      "url": "https://www.zoom.com/en/blog/what-is-event-management/",
+      "summary": "Learn what event management is, explore five key phases, compare event formats, and see how Zoom Events supports virtual and hybrid programs.",
+      "published_at": "2026-12-07T22:00:00Z",
+      "image_url": "https://media.zoom.com/images/assets/Getty+image+for+SEO+plan/Zz1hMGEyNmFlOGYyODgxMWYxYmY2YTUyNTA5MjY5N2FmNw==",
+      "video_url": "",
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/25583c229f6a114d.jpg"
+    },
+    {
+      "category": "Tech",
+      "source": "Ars Technica",
+      "title": "California orders wireless carriers to publish accurate signal strength maps",
+      "url": "https://arstechnica.com/tech-policy/2026/12/california-orders-wireless-carriers-to-publish-accurate-signal-strength-maps/",
+      "summary": "AT&T, Verizon, and T-Mobile want to keep their internal coverage data secret.",
+      "published_at": "2026-12-07T21:41:12Z",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/cellular-tower-1152x648-1796672423.jpg",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/f329744a7764fa16.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Manufacturing Optical Engineer - OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE93b09LLXRxdmdYVnN6bVN3SldoZUpGNlhPcjA4aEN4SWJDcHkzUmdxU0pxeFJTTllISDF0WnVzaGpmNnJyMDhiS18yQV9QTDhaU2htU0w2N3pYMlh2aXlKaHVhTTN1WjFxb1dvVS1RU3A3ME9CTjZGMjVQMVk?oc=5",
+      "summary": "Manufacturing Optical Engineer OpenAI",
+      "published_at": "2026-12-07T19:59:29Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
+    {
+      "category": "Tech",
+      "source": "Ars Technica",
+      "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz - Ars Technica",
+      "url": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/",
+      "summary": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz Ars Technica",
+      "published_at": "2026-12-07T19:02:43Z",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Saronic_Corsair-1152x648.jpg",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/a49c0a0f78aefc51.jpg"
+    },
+    {
+      "category": "Zoom",
+      "source": "Google News · zoom.com",
+      "title": "Getting Started with Agent Architect - Zoom Technical Library",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPZ2M4TnR2RmhZUHpzcFU3VTBiQ0RGakQ5OXBxRU9fSTE5UHBNOUhHUlI0cWlPVUF2Zk5sa0VRTk9ERWl6X21tUWRBaXhZYlhmbVVZMWNpb3o1QlRjUm4yYkFQZHhMajNGMWt4dURfdmd5Tmc1eFJOUmVVZW9sQkVDUFBYX1REd1B6Qnp2dnYzQ0NEMWZjZ3FsdTRCaHJLbjRCbDBzWFRWWVMxWlg3ZlI3Q2N0VllqS1JxeS03WEVnamd6Uk4zQnZOUE9KaU94OEQ1clZJaW82M1piYlZZczhOTlFvWU8?oc=5",
+      "summary": "Getting Started with Agent Architect Zoom Technical Library",
+      "published_at": "2026-12-07T17:59:38Z",
+      "image_url": "https://zoom.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
+    },
+    {
+      "category": "Tech",
+      "source": "Ars Technica",
+      "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious - Ars Technica",
+      "url": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
+      "summary": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious Ars Technica",
+      "published_at": "2026-12-07T17:52:54Z",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ck3-1152x648.jpg",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/313ef1101c31611c.jpg"
+    },
+    {
+      "category": "Zoom",
+      "source": "Google News · zoom.com",
+      "title": "Understanding the Pass Rate and Performance Score - Zoom Technical Library",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPcVFMVDVTRXdsanR5T2pZaXduU24wbTV5M2JxWGZvRTFxRmstV2ItNlBIYV9UQUtENWw0YVdnWWVlamlaTmVrMlg4T1dHUkdaSVAybDBkX0dLc2lRRTZBdzZjemUtRnZDZVVXQnNIS1E3R2JUZ1oyUmhzXzJNZE1zR2Q0dkt0X1hLOG5RSWQ2OE1waFZIMU0wdVl5VERrb0hmTURXSE5WaHpyYmFRV2dHUklqU0UwS3ZPSDh5cU1XTnM5Y2tSOXRabHpCc2lBMkU3TkxTYURNaDhibVVYT0JXaHB0VG1UcEVoWU9JZk1wX211dVZuRU1NWQ?oc=5",
+      "summary": "Understanding the Pass Rate and Performance Score Zoom Technical Library",
+      "published_at": "2026-12-07T17:49:37Z",
+      "image_url": "https://zoom.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
+    },
+    {
+      "category": "Zoom",
+      "source": "Google News · zoom.com",
+      "title": "Agent Performance - Zoom Technical Library",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOc0J4aW8ybjU2ZEg0ZDB4ZWJGTXBEOEhDMUlzOTlGRGZiYk9nTTRrMmFPRHpoNTBaWUlhbzN6bTVESjJhYmJHbEdIN3BoUlp0WEdjQTNyOUN1elhDakVfN056RVhuN1lJTXRZT3dZSDJmaTk0VnZCc2NEQjVDWk9pb2pOTDljUHQwVS1IVXRmcUJrVkRxQjJQT1FQQzFHekU1cEtDVHI5dlV5aHNrQ01aWXEyYXo1dw?oc=5",
+      "summary": "Agent Performance Zoom Technical Library",
+      "published_at": "2026-12-07T17:47:36Z",
+      "image_url": "https://zoom.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
+    },
+    {
+      "category": "Tech",
+      "source": "Ars Technica",
+      "title": "F1 in Abu Dhabi: Now no one has to drive these cars again",
+      "url": "https://arstechnica.com/cars/2026/12/f1-in-abu-dhabi-an-unexpectedly-good-race-even-if-the-stakes-were-low/",
+      "summary": "The 2026 season delivered some good racing despite flawed technical regulations.",
+      "published_at": "2026-12-07T17:17:43Z",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308393305-1152x648.jpg",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/654c4ac303c819fc.jpg"
+    },
+    {
+      "category": "Tech",
+      "source": "Ars Technica",
+      "title": "Ars Live: How to make sure AI benefits society",
+      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+      "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+      "published_at": "2026-12-07T16:00:39Z",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/bc1f8f62d538305a.jpg"
+    },
+    {
+      "category": "Tech",
+      "source": "Ars Technica",
+      "title": "2027 Lucid Gravity GT-S first drive: another 1,000 hp electric SUV",
+      "url": "https://arstechnica.com/cars/2026/12/2027-lucid-gravity-gt-s-first-drive-another-1000-hp-electric-suv/",
+      "summary": "The new GT-S is more performance-focused than the Grand Touring.",
+      "published_at": "2026-12-07T15:15:45Z",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/LM26-452_GravityEPKMY27_MountainTerrace_851A4035_GTS_EXT-1152x648.jpg",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/4de86733594075a3.jpg"
+    },
+    {
+      "category": "Tech",
+      "source": "Ars Technica",
+      "title": "A love letter to arcades: How I helped make Arcade Dreams - Ars Technica",
+      "url": "https://arstechnica.com/gaming/2026/12/how-i-helped-make-a-documentary-about-the-history-of-arcades/",
+      "summary": "A love letter to arcades: How I helped make Arcade Dreams Ars Technica",
+      "published_at": "2026-12-07T14:37:31Z",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ArcadeDreamslead-1152x648.png",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b40a10b994c28a65.jpg"
+    },
+    {
+      "category": "Tech",
+      "source": "Ars Technica",
+      "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
+      "url": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
+      "summary": "About 85,000 AI songs hit Tidal daily, and 96% never get a single listen.",
+      "published_at": "2026-12-07T14:27:44Z",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/tidal-1152x648.jpg",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/1445a9fdda3febd9.jpg"
+    },
+    {
+      "category": "Tech",
+      "source": "Ars Technica",
+      "title": "SpaceX and Tesla abandon merger, can’t agree on how much Tesla is worth - Ars Technica",
       "url": "https://arstechnica.com/space/2026/12/spacex-and-tesla-abandon-merger-cant-agree-on-how-much-tesla-is-worth/",
-      "summary": "Musk thinks merger \"would be a good idea,\" but Tesla's shareholders might not.",
+      "summary": "SpaceX and Tesla abandon merger, can’t agree on how much Tesla is worth Ars Technica",
       "published_at": "2026-12-07T13:20:40Z",
       "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/tesla-in-space-1152x648.jpg",
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/ded46662d05c2cde.jpg"
-    },
-    {
-      "category": "Tech",
-      "source": "Ars Technica",
-      "title": "It's been a long wait, but here's the Beyond the Spider-Verse trailer",
-      "url": "https://arstechnica.com/culture/2026/12/its-been-a-long-wait-but-heres-the-beyond-the-spider-verse-trailer/",
-      "summary": "“You always gotta make a choice, Miles, or the choice will make you.”",
-      "published_at": "2026-12-07T12:18:49Z",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/beyond2-1152x648.jpg",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/99072d5280a6c7f6.jpg"
-    },
-    {
-      "category": "Zoom",
-      "source": "Google News · zoom.com",
-      "title": "Community - Zoom Community",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNWxINWdMRGFpcHVCblBCUk03VXN5NkVIenltU2l0X1VWZEw4RGVJQUNHUFpLZGxoeF9WUnJiUm4tMFVmdW5wYW9PX3o1dU1hM0ZNMExwbVotbXQ3ZVY1LU51elZGeUxzZ2RoY204Q1d2MGloUVI3a05YM3c5c29jYm14TjZ0ZmQ3N0FMdFhsTmN2YkVIb2J6SFdMNDFaR3RLemVobWhB?oc=5",
-      "summary": "Community Zoom Community",
-      "published_at": "2026-12-07T10:33:33Z",
-      "image_url": "https://zoom.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
     },
     {
       "category": "AI",
@@ -44,6 +224,18 @@
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAyOEFrOEdBRFFXX1dveDZxQ1EyZW9xeW12aV9TbkVwbWhvWDFJcHNySTlaRG1CM0h3aUFiQlNzb0tBVy1GcmpVV1l4RnZHNDhuMEI1bHBiQlVpeER5V2MycHBOc2ZfTV90VlNKS05kNA?oc=5",
       "summary": "Elevated errors with ChatGPT conversations OpenAI",
       "published_at": "2026-12-07T04:59:05Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Using the new experience in the ChatGPT mobile app | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPX3B3NDU4RTRjc0ZYNFFqNTAtVnA5VlExQ1BGWWhKUFk2eWt5QmVpMXYxNTktNXBabGc1UTd4WnlKMFMtSWpramp3enV4N3ltby1LclZtZnZuTm1RZUJmcnc0RS1BeUtZOEk4TXZ0dlRPNElWQzd6bUQtaDItal9HU0FiSVVmYXNKcDBCRzVGQnVLREtCelkxQnUwaw?oc=5",
+      "summary": "Using the new experience in the ChatGPT mobile app | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-12-07T04:18:21Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -86,36 +278,12 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
-      "category": "Tech",
-      "source": "Ars Technica",
-      "title": "Prime Video drops Vought Rising trailer at CCXP Brazil - Ars Technica",
-      "url": "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/",
-      "summary": "Prime Video drops Vought Rising trailer at CCXP Brazil Ars Technica",
-      "published_at": "2026-12-06T17:29:12Z",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/vought4-1152x648-1796576342.jpg",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/660870024817ef79.jpg"
-    },
-    {
-      "category": "Tech",
-      "source": "Ars Technica",
-      "title": "Steam’s canceled Next Fest leaves indie developers scrambling to survive - Ars Technica",
-      "url": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
-      "summary": "Steam’s canceled Next Fest leaves indie developers scrambling to survive Ars Technica",
-      "published_at": "2026-12-06T12:15:42Z",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/steam.jpeg",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/821d1712046dd9b6.jpg"
-    },
-    {
       "category": "AI",
       "source": "Google News · openai.com",
       "title": "Delayed sign-in verification in ChatGPT - OpenAI",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9zQ25pNFotZVoxU2tDSHJrek40RkpMd3ZNRWkzZHJLWGd4b2RyYktlODd0XzZVZFRXdkM4LVBzQWRnZTJjQlNwSXozZTB1eWFTMTl5bzlpam4yb2JBSnhDc0xQNTZCWVREMUFvSW91aw?oc=5",
       "summary": "Delayed sign-in verification in ChatGPT OpenAI",
-      "published_at": "2026-12-06T01:49:48Z",
+      "published_at": "2026-12-06T01:34:55Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -134,18 +302,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
-      "category": "Tech",
-      "source": "Ars Technica",
-      "title": "US official: China tested a new kind of space weapon nobody else has - Ars Technica",
-      "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
-      "summary": "US official: China tested a new kind of space weapon nobody else has Ars Technica",
-      "published_at": "2026-12-05T20:24:32Z",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/sy-33_vantor-1152x648.jpg",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/f41b83f576784725.jpg"
-    },
-    {
       "category": "AI",
       "source": "OpenAI News",
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography - OpenAI",
@@ -158,18 +314,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/eed43df230ef53bd.jpg"
     },
     {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "MCP Filesystem / mcpfs (OpenAI demo) - OpenAI Developer Community",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9HY1QtTjBUVF9pUmFiZVdCMWlCRms0eVA3SDREZlF4SDh4cjRuVmZTWWstTGd2aExOYTVFNFlvNEM2WllBNGJxUEI1b2lYY3kwcjZrRGxTOHpEYXpsN21VMWNQMGtUWFY1T1huLXlQdE82UU1qZHJzcFg1Yw?oc=5",
-      "summary": "MCP Filesystem / mcpfs (OpenAI demo) OpenAI Developer Community",
-      "published_at": "2026-12-05T17:33:10Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
-    },
-    {
       "category": "Zoom",
       "source": "Google News · zoom.com",
       "title": "Official Zoom Support | Help Center - Zoom",
@@ -180,18 +324,6 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
-    },
-    {
-      "category": "Tech",
-      "source": "Ars Technica",
-      "title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole",
-      "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
-      "summary": "Researchers say one in four recommended videos violated TikTok's own safety policies.",
-      "published_at": "2026-12-05T12:00:40Z",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/vanity-1152x648.jpg",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/83b050cca5786633.jpg"
     },
     {
       "category": "Zoom",
@@ -242,30 +374,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
-      "category": "Tech",
-      "source": "Ars Technica",
-      "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent - Ars Technica",
-      "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
-      "summary": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent Ars Technica",
-      "published_at": "2026-12-04T22:52:03Z",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/phone-agent-mannequin-1152x648.jpg",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e9e3847c7921aea7.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Elevated error rates in the Agents API - OpenAI",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5uUDlTUHdaMnI3YVJKbzJYa2hZcjgwdTRkX3ByekliSHJwZnkyeEpoUWNBeUgxYmVyRXlEODl4SzNtVHJGSjBOWTlvOGR0OGQ5YTloWjIyQkxNMFBZTWVmSS04ZFZyQTI1Zk1TT3V6NA?oc=5",
-      "summary": "Elevated error rates in the Agents API OpenAI",
-      "published_at": "2026-12-04T22:46:18Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
-    },
-    {
       "category": "Zoom",
       "source": "Zoom Blog",
       "title": "How to set up an AI receptionist in minutes",
@@ -278,64 +386,16 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/16d19d533e720dce.jpg"
     },
     {
-      "category": "Tech",
-      "source": "Ars Technica",
-      "title": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt - Ars Technica",
-      "url": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/",
-      "summary": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt Ars Technica",
-      "published_at": "2026-12-04T22:14:15Z",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/influencer-la-river-1152x648-1796422261.jpg",
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Strategic Intelligence Analyst, Model Behavior and Alignment - OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaXppejFiQUtTMC15aUNEdVVQdWJQMXd2ZVkzbDE2ak5Uai1TMWhvS2tEZ19OUEFjZDFydGxpdzM5dWU2TVUycDZzYzE4SjVfVXBfczdNVVJKTHRyd2hzLXZqNnZFRUpFOHhfeW1FOGhYRDk2UW1Fdm9JUldyQlVZcEFCa2swOV85cHJmc09CZlN1RUFDR19BS3d0UDI5TXFaYUE4?oc=5",
+      "summary": "Strategic Intelligence Analyst, Model Behavior and Alignment OpenAI",
+      "published_at": "2026-12-04T20:28:09Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/76bd86e7aed7cc19.jpg"
-    },
-    {
-      "category": "Tech",
-      "source": "Ars Technica",
-      "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing - Ars Technica",
-      "url": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
-      "summary": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing Ars Technica",
-      "published_at": "2026-12-04T21:12:07Z",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308082820-1024x648.jpg",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/02085f950f2e885c.jpg"
-    },
-    {
-      "category": "Tech",
-      "source": "Ars Technica",
-      "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls - Ars Technica",
-      "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
-      "summary": "Robo-soldier startup imploding after co-founder firing, missed payrolls Ars Technica",
-      "published_at": "2026-12-04T20:37:49Z",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Foundation-Future-Industries-founder-and-robot-with-flags-1152x648.jpg",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/5e6a0c8d14ade9a1.jpg"
-    },
-    {
-      "category": "Tech",
-      "source": "Ars Technica",
-      "title": "Chrome will stop trusting popular HTTPS certificates in March - Ars Technica",
-      "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
-      "summary": "Chrome will stop trusting popular HTTPS certificates in March Ars Technica",
-      "published_at": "2026-12-04T20:09:20Z",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2021/03/Chrome-Getty-1152x648.jpg",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/3bd68afcaa1e6d81.jpg"
-    },
-    {
-      "category": "Tech",
-      "source": "Ars Technica",
-      "title": "Ars Live: How to make sure AI benefits society",
-      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
-      "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
-      "published_at": "2026-12-04T19:48:39Z",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/bc1f8f62d538305a.jpg"
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
       "category": "AI",
@@ -374,6 +434,18 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/7754df27fadc483c.jpg"
     },
     {
+      "category": "Zoom",
+      "source": "Google News · zoom.com",
+      "title": "Virtual Agent How-To Guide ZVA-ZCX - Zoom",
+      "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPMGlJMGpuVkpmeHZlb1dDNDNyelppaEhwUXYyQnR2d011VXFXbUhXYkJjamJObWRrQVRYaDNwQl9IRDEyd0hGUjFqclEzdDVZOXNvb25FTGI2WXo3QzB4WTVxU2N5LVJGOFZRdGJIZk8tc1pzNlVtT1BIR1FueGhwWEZyTmpkWnV2MXpUdGZLVk9HWVA1Z256WDE4Y2ZrX0NadGcwcDhHTWg0cDFEWkFOZ2MwcjBHNnVLcE5KekZhSWpLY3lOc2NFLTBpYXQ5WjhyTkM3cVQ2Z1hjcmVwZVJuaUR4TS14S1M3VTNRRFA2cFB2akhVUUN0dk5Kc3BOaWo1MEhuRzNBVGJKNEt5VW1iMVBDdG5wS3VvV1VERWNmVE8yekg5ZG4zUQ?oc=5",
+      "summary": "Virtual Agent How-To Guide ZVA-ZCX Zoom",
+      "published_at": "2026-12-04T16:29:18Z",
+      "image_url": "https://zoom.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
+    },
+    {
       "category": "AI",
       "source": "OpenAI News",
       "title": "Expanding AI access for California’s public servants",
@@ -398,18 +470,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
     },
     {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Setting up your business on ChatGPT | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORGs2WGtjd2laRGxleFNUREVpOXZkR0V5NDd0QkFSeDZhRmlSX2c1SkxfVlRpbC1CdC1CbDJTV0dyV1Q3cXFoZXREblJjOXgwZS1iY0dzN0pxUnRCNHQwbTdpODZUYk5INnV2Sy1xRGVXb1ZKOXFjMEE5LXJFMXZfWGh3V2s4Ymc?oc=5",
-      "summary": "Setting up your business on ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-04T12:59:45Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
-    },
-    {
       "category": "Microsoft",
       "source": "Google News · techcommunity.microsoft.com",
       "title": "What's New in Microsoft Teams | October - December 2026 - Microsoft Community Hub",
@@ -422,16 +482,16 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
     },
     {
-      "category": "Zoom",
-      "source": "Google News · zoom.com",
-      "title": "Adding and using the Pipedrive for Zoom app - Zoom",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5lRFZCcEFOdE1qcXptMmJxTXM4UElSMU51VnB6bGdsdmhJbEJKM2JLTWVZNUg2N1RSbjhBNVphcHl2LWpEOTRZQ1RBQnVqSkpJNG9Lb2RaOS1jZ2tUcmRIUTVid3VHQVJubXFpV09KcnJTQkNhSWh0Smh6Uzdjdw?oc=5",
-      "summary": "Adding and using the Pipedrive for Zoom app Zoom",
-      "published_at": "2026-12-04T09:19:48Z",
-      "image_url": "https://zoom.com/apple-touch-icon.png",
+      "category": "Microsoft",
+      "source": "Google News · techcommunity.microsoft.com",
+      "title": "Save new files automatically to the cloud in Microsoft 365 apps for Windows - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQUmxheDdtQS1nRm92alZyYm1Rbm9lQzQweVV3TTJDdWhwdE9DUnRJUUFUYnBsMWFvN2lobWVkdlIxOFFaZE1SRXhoSHZwc0NRY1hDVUV2cEJiNEd3cEVkdlRIOVItTmdCTzY5UkJSal95MlVEVi1kbzJDYXRHX0NiZE5pWVJlVk9VU0ctdzhWZlkxRElnNG5DVThjZVRNRlR0dkc1aUNGZ2U3ZEVOYlNfMk5CN2JBQUxpY3o4TVFMUTdUSmxiZXJXd2Jyb3hrQWREUTJJeDh5TmpKYVA3WktoZTFB?oc=5",
+      "summary": "Save new files automatically to the cloud in Microsoft 365 apps for Windows Microsoft Community Hub",
+      "published_at": "2026-12-04T08:00:00Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
       "video_url": "",
       "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
     },
     {
       "category": "Business Analysis",
@@ -444,18 +504,6 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
-    },
-    {
-      "category": "Zoom",
-      "source": "Google News · zoom.com",
-      "title": "Using Zoho CRM with Send Meeting Data in ZoomMate and My Notes workflows - Zoom",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1UNFVzbnl6ektrS3NTNUh4UFZhWW5CUkh3cExjN2FBcWhUWlhTWExlNEthMFF6YnItamtBYi04aDFwMEkyaGlQMHJYa3FCQlRiaW9mRTNWYWt2bm5tbWtqa0NIQURyeDk4YWNnMW94VFNwTUJiSG1mMUNjdTA0UQ?oc=5",
-      "summary": "Using Zoho CRM with Send Meeting Data in ZoomMate and My Notes workflows Zoom",
-      "published_at": "2026-12-04T00:45:34Z",
-      "image_url": "https://zoom.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
     },
     {
       "category": "Salesforce",
@@ -494,48 +542,12 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
     },
     {
-      "category": "Zoom",
-      "source": "Zoom Blog",
-      "title": "Your guide to post-quantum end-to-end encryption and how Zoom can help",
-      "url": "https://www.zoom.com/en/blog/guide-to-post-quantum-end-to-end-encryption/",
-      "summary": "Protect your data from future attacks. Learn the basics of quantum computing, end-to-end encryption, post-quantum cryptography, and how Zoom can help.",
-      "published_at": "2026-12-03T22:00:00Z",
-      "image_url": "https://media.zoom.com/images/assets/Zoom+PQ+E2EE/Zz03YmMwMzE0ODFhMDMxMWVmYTNjZmRlMDI5ZWQ2YjliOA==",
-      "video_url": "",
-      "image_kind": "article",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/9bef77844c06b652.jpg"
-    },
-    {
-      "category": "Zoom",
-      "source": "Zoom Blog",
-      "title": "Webinar lead generation: a complete guide to turning registrants into pipeline",
-      "url": "https://www.zoom.com/en/blog/webinar-lead-generation/",
-      "summary": "Learn strategies for using webinar registration, engagement, and follow-up to support lead-generation efforts.",
-      "published_at": "2026-12-03T21:47:37Z",
-      "image_url": "https://media.zoom.com/images/assets/Getty+image+for+SEO+plan/Zz0wYTI4YmRhYWVmNjQxMWYxYTYyNTc2ODNmZDhjYmRlOQ==",
-      "video_url": "",
-      "image_kind": "article",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/2b16d248de72d6d4.jpg"
-    },
-    {
       "category": "Microsoft",
       "source": "Google News · techcommunity.microsoft.com",
       "title": "Congrats to the Winners of the 2026 MECC & MEWC! - Microsoft Community Hub",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSXpWZjY3WU5vb3JZanl6cU1aTnY3UjlJMXRZbEY5aWEyMlZkWDVMRVM3YUJTZkd4dFpES29ybDJGelJVYkp0Sy1WbVJtSzhFb3VONXlrZ0lBaHlhRGcxYUh0RG0zcXRjOGhhQkd4SWdGVUgyV1ZuX18wVXFmcW5fbnhaNzlFNENLeFFPXzVyWGtCalpSR2NCaENpWjJMUkdMNXJlRWg4S2I?oc=5",
       "summary": "Congrats to the Winners of the 2026 MECC & MEWC! Microsoft Community Hub",
       "published_at": "2026-12-03T21:43:00Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
-    },
-    {
-      "category": "Microsoft",
-      "source": "Google News · techcommunity.microsoft.com",
-      "title": "Bringing AI Agents with Lifelike Avatars and Natural Voices into Microsoft Teams Meetings - Microsoft Community Hub",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNbGR3SUpYRDQyVFYyclZSWVlzSjFSbjRSdUV1cHhjSUlwMUk3Q0pnRGg3a0tSQ25tX0pkZVJSalkyb3BFRzQ4Q25XeURzOXpBTUNwcjVMNzk5dzBjQW10ZE9pZExCOHN2Rk5Da3plN1VYSG1NLXR2N1NKQnFQbi1GTFlnZ29rQVQ4UTl2NnYwT2Z2dHRBWWJLLW0tOHB6d1NYaVVvR05Rd0d3U2dOTGw4SG11VmVMemtfWVoyT0RIOXRNT1lieEQ3SGZyT2xtZFlqbXZXYUJZSzNNRm5VWkRSWDNMWFJxdw?oc=5",
-      "summary": "Bringing AI Agents with Lifelike Avatars and Natural Voices into Microsoft Teams Meetings Microsoft Community Hub",
-      "published_at": "2026-12-03T20:03:53Z",
       "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -576,30 +588,6 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/20e40b3b1ce53347.jpg"
-    },
-    {
-      "category": "Zoom",
-      "source": "Google News · zoom.com",
-      "title": "Using Google Sheets for Zoom with Zoom Virtual Agent - Zoom",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5NTTU5aGx0bHhZTGJFOElWTVlQVlE1RXpkU3VGNG9uYVFWUXBtNmt4NEpMQ3gzM3p3RjZTTkwxRGtteTdHdlZLaHRueEM1SHhZRDdqU2VJR0JWSFNodU0zS2tEaWlYMnZmaVVIUjZWUVEwMXlTc3NVUW9uTUp4UQ?oc=5",
-      "summary": "Using Google Sheets for Zoom with Zoom Virtual Agent Zoom",
-      "published_at": "2026-12-03T15:21:38Z",
-      "image_url": "https://zoom.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
-    },
-    {
-      "category": "Microsoft",
-      "source": "Google News · techcommunity.microsoft.com",
-      "title": "Save new files automatically to the cloud in Microsoft 365 apps for Windows - Microsoft Community Hub",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQUmxheDdtQS1nRm92alZyYm1Rbm9lQzQweVV3TTJDdWhwdE9DUnRJUUFUYnBsMWFvN2lobWVkdlIxOFFaZE1SRXhoSHZwc0NRY1hDVUV2cEJiNEd3cEVkdlRIOVItTmdCTzY5UkJSal95MlVEVi1kbzJDYXRHX0NiZE5pWVJlVk9VU0ctdzhWZlkxRElnNG5DVThjZVRNRlR0dkc1aUNGZ2U3ZEVOYlNfMk5CN2JBQUxpY3o4TVFMUTdUSmxiZXJXd2Jyb3hrQWREUTJJeDh5TmpKYVA3WktoZTFB?oc=5",
-      "summary": "Save new files automatically to the cloud in Microsoft 365 apps for Windows Microsoft Community Hub",
-      "published_at": "2026-12-03T08:50:41Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
     },
     {
       "category": "Microsoft",
@@ -686,24 +674,24 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
     },
     {
+      "category": "Microsoft",
+      "source": "Google News · techcommunity.microsoft.com",
+      "title": "Build your own data types right in the Excel grid - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbEg3eGpDaGxwLU9Ma3UxRjViX1RNWS1vR3hqZjh2VXVXZnZON2xIR3BSTmdqVnd4UjJoOVFfMEUtcXFUX2VLVWNWVXJtdEtyVUd5OU5qWWU4QU1MUlFkOFp4UUd1ZGJ5Q3Q0UWFZUzRfUzNOUXFHeklsYjhGNUJ2cGJRX09Kc0NDMmtmM2lUX0FsUFZIcU9KZl9VN2ZPRW9ydDk5UzlxQTZlSzBLWDNfTlFyVElSV1hWNVBuSzY0QQ?oc=5",
+      "summary": "Build your own data types right in the Excel grid Microsoft Community Hub",
+      "published_at": "2026-12-01T17:34:46Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
+    },
+    {
       "category": "Business Analysis",
       "source": "Google News · iiba.org",
       "title": "IIBA Bay Area Book Club - December 2026 - IIBA Bay Area Chapter",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1GYkM2QXBPQnR5dXBnaWEyTE50SUE0cFBUOU1WY0lTR1ZmTHd3bE83NURjZkZGMEFvM3d2d24zSFpGVFg1OWdOMks0bEVWdUVCRlVwUTFUNDZFekh4X0xaZ2Y4WlZFSElaYVI2cXZld2xqaDl4X0g4UA?oc=5",
       "summary": "IIBA Bay Area Book Club - December 2026 IIBA Bay Area Chapter",
       "published_at": "2026-11-29T21:13:48Z",
-      "image_url": "https://iiba.org/favicon.ico",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
-    },
-    {
-      "category": "Business Analysis",
-      "source": "Google News · iiba.org",
-      "title": "But We Document Everything: Why Decisions Still Get Lost - IIBA",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTWVCbUY2dTdDenQ2RU9PMXA0SjJNWXlXc3R0M2RVcHdaSUNJX214WHRYaC1TTDVaUjdhX3ZlYzRRYzRrMHBDQXJxU1NTN2V0RlRFQmpIVGtycWoxRjJtUGluQVBtSGJ5cGFyWHRKanh5cDczWlQtV0JkYUtmMk9saFRZa095T1Y3VXg4MTRHYmI2WFl6Y3RGUnZCQ1UzUlJERXptU0NRalhGR2QtTldtTzR4RmdNeTQ?oc=5",
-      "summary": "But We Document Everything: Why Decisions Still Get Lost IIBA",
-      "published_at": "2026-11-27T16:07:32Z",
       "image_url": "https://iiba.org/favicon.ico",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -724,6 +712,18 @@
     {
       "category": "Business Analysis",
       "source": "Google News · iiba.org",
+      "title": "But We Document Everything: Why Decisions Still Get Lost - IIBA",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTWVCbUY2dTdDenQ2RU9PMXA0SjJNWXlXc3R0M2RVcHdaSUNJX214WHRYaC1TTDVaUjdhX3ZlYzRRYzRrMHBDQXJxU1NTN2V0RlRFQmpIVGtycWoxRjJtUGluQVBtSGJ5cGFyWHRKanh5cDczWlQtV0JkYUtmMk9saFRZa095T1Y3VXg4MTRHYmI2WFl6Y3RGUnZCQ1UzUlJERXptU0NRalhGR2QtTldtTzR4RmdNeTQ?oc=5",
+      "summary": "But We Document Everything: Why Decisions Still Get Lost IIBA",
+      "published_at": "2026-11-27T08:00:00Z",
+      "image_url": "https://iiba.org/favicon.ico",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
+    },
+    {
+      "category": "Business Analysis",
+      "source": "Google News · iiba.org",
       "title": "What Hiring Leaders See in Certifications and Upskilling - IIBA",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNa25mZVdyRTRjZ2RXbTRER0ZsY1A0RzBKRFpmTnhvODF6Vk5qbHN0b042SDA1aG84MVY5ZGpIZ0dGSXBkNWR1SFF2Q3BkNnFjbk5KOFpnUmNjM2J2VEVuVEEwdkJtU3NYai1YdWk0UVFkX3V6M3I2dXZ6YWtWajBaYUhEQTRTWFdtVUtjcllaTWNaNFg3V0VRY09iNEdBNEtpSC1hMw?oc=5",
       "summary": "What Hiring Leaders See in Certifications and Upskilling IIBA",
@@ -732,6 +732,18 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
+    },
+    {
+      "category": "Salesforce",
+      "source": "Salesforce Developers",
+      "title": "Bring Salesforce Developer Docs into Your AI Tools",
+      "url": "https://developer.salesforce.com/blogs/2026/11/bring-salesforce-developer-docs-into-your-ai-tools",
+      "summary": "Bring Salesforce Developer docs into your AI workflow with new page actions. Copy documentation as Markdown, open pages in ChatGPT or Claude, and use llms.txt to help AI agents find the right information. The p…",
+      "published_at": "2026-11-24T16:00:44Z",
+      "image_url": "https://d259t2jj6zp7qm.cloudfront.net/images/20261119121043/Generic-B-9-e1795119054922.png?w=1000",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e3b68edb7f9c182c.jpg"
     },
     {
       "category": "Business Analysis",
@@ -744,18 +756,6 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/e738b38290616cbc.jpg"
-    },
-    {
-      "category": "Salesforce",
-      "source": "Salesforce Developers",
-      "title": "Bring Salesforce Developer Docs into Your AI Tools - Salesforce Developers",
-      "url": "https://developer.salesforce.com/blogs/2026/11/bring-salesforce-developer-docs-into-your-ai-tools",
-      "summary": "Bring Salesforce Developer Docs into Your AI Tools Salesforce Developers",
-      "published_at": "2026-11-24T08:00:00Z",
-      "image_url": "https://d259t2jj6zp7qm.cloudfront.net/images/20261119121043/Generic-B-9-e1795119054922.png?w=1000",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e3b68edb7f9c182c.jpg"
     },
     {
       "category": "Salesforce",
@@ -808,10 +808,10 @@
     {
       "category": "Salesforce",
       "source": "Salesforce Developers",
-      "title": "Agentforce Metadata Types in Winter ’27: Dive into AiAgentDefinition - Salesforce Developers",
+      "title": "Agentforce Metadata Types in Winter ’27: Dive into AiAgentDefinition",
       "url": "https://developer.salesforce.com/blogs/2026/11/agentforce-metadata-types-in-winter-27-dive-into-aiagentdefinition",
-      "summary": "Agentforce Metadata Types in Winter ’27: Dive into AiAgentDefinition Salesforce Developers",
-      "published_at": "2026-11-11T08:00:00Z",
+      "summary": "Explore two new Agentforce metadata types in Winter ’27 that simplify managing, retrieving, and deploying agents across Salesforce orgs. Learn how these enhancements streamline agent versioning and development…",
+      "published_at": "2026-11-11T16:00:42Z",
       "image_url": "https://d259t2jj6zp7qm.cloudfront.net/images/20261110110101/Generic-B-8-e1794337302733.png?w=1000",
       "video_url": "",
       "image_kind": "",
