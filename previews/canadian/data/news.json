@@ -1,12 +1,60 @@
 {
-  "updated_at": "2026-12-09T01:55:10Z",
+  "updated_at": "2026-12-09T15:00:32Z",
   "articles": [
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Set up and use your dot’s email | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOR2tta2ZfVm0yQkNxS2JDUEdLMFQ3dDhsNG9jbWwtdnFBUllCNnl2WXowcWpBM3R2MWZuN0NwYlBjSnNqemNzUlR0cmZnTGh4TkRsclFpdXZ1Ry13YThCZGtGdkZ2TjF2N1llT0NuNnUtZVNrLUVIOVNzcWJORXVhTQ?oc=5",
+      "summary": "Set up and use your dot’s email | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-12-09T14:14:08Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
     {
       "category": "Tech",
       "source": "Ars Technica",
-      "title": "Man lands in ICU after eating bear meat salad riddled with sinister worms - Ars Technica",
+      "title": "Vinyl in 2026: The state of an unlikely music-industry survivor",
+      "url": "https://arstechnica.com/gadgets/2026/12/vinyl-in-2026-the-state-of-an-unlikely-music-industry-survivor/",
+      "summary": "And what do you need if you want to join in on the fun?",
+      "published_at": "2026-12-09T12:00:04Z",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/IMG_6145-1152x648.jpg",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/187f038572e2076f.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Capturing screenshots and videos in Codex | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQV3V2dUh1dlNkV1pmTHk4UWw5N05naldXWWlUa0xHZ3Jybl9rOFRHQUN4QkVyMEdpVklvLVo5bEZqTWU5eF9Wdk5aNC1UT3F5YkFZa3dOT2R2LVR5Y183SmFwREU5NnRVTHhZRkRJaWJxOHZrV0h6MTRyS3h0N0hyVnFiVEppeVZYUDU3Qm9CYw?oc=5",
+      "summary": "Capturing screenshots and videos in Codex | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-12-09T09:15:21Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Ads and privacy controls in ChatGPT - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTmpaTG1uZ3k3M29aUHJMOUNMUC15cHg3S1ZjRHNVQmltSzBzZnZNOWtVazdxY2xabVowa0NZYUV2cE9HSmEtNndRNm5wYmZrMnRYUzlyWVFtSTVycmRPbGx4TDQxbmxhcFVSTGpvRzFWVzJwRHA1ZDVyS0NUVFNFWHFRYWpaWnc?oc=5",
+      "summary": "Ads and privacy controls in ChatGPT OpenAI Help Center",
+      "published_at": "2026-12-09T05:50:36Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
+    {
+      "category": "Tech",
+      "source": "Ars Technica",
+      "title": "Man lands in ICU after eating bear meat salad riddled with sinister worms",
       "url": "https://arstechnica.com/health/2026/12/man-lands-in-icu-after-eating-bear-meat-salad-riddled-with-sinister-worms/",
-      "summary": "Man lands in ICU after eating bear meat salad riddled with sinister worms Ars Technica",
+      "summary": "In a bear vs. human vs. worms matchup, the worms have a sinister edge.",
       "published_at": "2026-12-08T23:27:28Z",
       "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-601067166-1152x648.jpg",
       "video_url": "",
@@ -16,9 +64,9 @@
     {
       "category": "Tech",
       "source": "Ars Technica",
-      "title": "Outlook classic users will dodge a 2027 forced migration bullet",
+      "title": "Outlook classic users will dodge a 2027 forced migration bullet - Ars Technica",
       "url": "https://arstechnica.com/gadgets/2026/12/classic-outlook-lives-on-as-microsoft-scraps-automatic-2027-migration/",
-      "summary": "Microsoft hands migration control to IT administrators.",
+      "summary": "Outlook classic users will dodge a 2027 forced migration bullet Ars Technica",
       "published_at": "2026-12-08T23:09:00Z",
       "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/new_MS_Outlook.png",
       "video_url": "",
@@ -26,16 +74,16 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/51b0de0b0907add5.jpg"
     },
     {
-      "category": "Tech",
-      "source": "Google News · arstechnica.com",
-      "title": "Classic Outlook lives on as Microsoft scraps automatic 2027 migration - Ars Technica",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSWh1eHVMZWFzSV81QXRqaTRydFN1UTlYQnF2YlFFUk44MDF4VlQyNF9zYUFlOUd5MUhreWRWUUNETmRjWS1vN0dkZWtoUjJBX1RUd0lKN0VFUlJLdDJXM2xSOVh1ZFVnX1p4eVIzeWFoQzRLQldraW9pNmJyS2E4WHlacGlEb05ldV9INkVFNmV2UWpaSUhsazhjbWRzdFNuNmg3N04zdkEwTHd2MlJZ?oc=5",
-      "summary": "Classic Outlook lives on as Microsoft scraps automatic 2027 migration Ars Technica",
-      "published_at": "2026-12-08T23:09:00Z",
-      "image_url": "https://arstechnica.com/favicon.ico",
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Real Estate Agent plugin for ChatGPT - OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5EdDZaRzVsMFkzcWtZVWlRbElVZHhBRnZEbldSSHNRanZUSmREUDhFNmdSUnlnN1VOTmVJZzA4WXItenNqbjhzcUl1M3hWSHVJS01tZDhWMTdFdDU1RGs0WEtKaGc?oc=5",
+      "summary": "Real Estate Agent plugin for ChatGPT OpenAI",
+      "published_at": "2026-12-08T23:01:01Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/269c9b816b6ee7ec.jpg"
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
       "category": "AI",
@@ -100,9 +148,9 @@
     {
       "category": "Tech",
       "source": "Ars Technica",
-      "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
+      "title": "Amazon rolls out delivery robots again for deliveries to Texas customers - Ars Technica",
       "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
-      "summary": "Amazon’s new delivery robots are part of a broader push into robotics, drones.",
+      "summary": "Amazon rolls out delivery robots again for deliveries to Texas customers Ars Technica",
       "published_at": "2026-12-08T19:53:50Z",
       "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Amazon-delivery-robot-1152x648.jpeg",
       "video_url": "",
@@ -124,10 +172,10 @@
     {
       "category": "AI",
       "source": "Google News · openai.com",
-      "title": "Setting up your business on ChatGPT | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORGs2WGtjd2laRGxleFNUREVpOXZkR0V5NDd0QkFSeDZhRmlSX2c1SkxfVlRpbC1CdC1CbDJTV0dyV1Q3cXFoZXREblJjOXgwZS1iY0dzN0pxUnRCNHQwbTdpODZUYk5INnV2Sy1xRGVXb1ZKOXFjMEE5LXJFMXZfWGh3V2s4Ymc?oc=5",
-      "summary": "Setting up your business on ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-08T19:43:38Z",
+      "title": "ChatGPT Ads overview for advertisers - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUmdyUUlKdlc4TXNpenpFLUpEMEJ5cGdRcWU2NnhWTTNIM2RYOGVNNnQ5cDl0bXhvQ0t0cDVhQ3hSWWN1VVNsMEY1WGxNYjNjeW5tQnh4Y2NYYnZDZUdvYncwMHRRSDkxeld0Q19ySExxU1pTTl9RRzhGVENaVHlnUjRybGIxTm52?oc=5",
+      "summary": "ChatGPT Ads overview for advertisers OpenAI Help Center",
+      "published_at": "2026-12-08T19:26:18Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -170,6 +218,30 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
     },
     {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Ads Manager availability by country - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUkhRQmhldzVmWjRJYkRmSGtLdUtSVWU5a19UUm9MUFBzcVJ1akcyOGRpY3MwbEdxbnh5YTZHMFAteEk5SV9fMjFqTjlpazVVOXpQVUJaamp2M2xtSDB0UXVKNUVVVUhMdkVySF9fQWFOWEVha005UXVxc2FEQk5fQlRaa1BNUXM?oc=5",
+      "summary": "Ads Manager availability by country OpenAI Help Center",
+      "published_at": "2026-12-08T18:48:22Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Billing and payments for ChatGPT Ads - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOV1FlMDF6NUNac1dNbl9CaV9NdERhNERkbUNxeVk5eW9rOTBFcWlaZUtfV3FVZ0o4X3ZJRFJOdFVTdkpxUXRUZWxkNXp6dE1hRVJqcnV3c0ZJRklNeVVZeFVWSnl1TFh2enVodVdFeE85Q0JwT1A2c25Na2QydHJYMzJHV3QzN3g4?oc=5",
+      "summary": "Billing and payments for ChatGPT Ads OpenAI Help Center",
+      "published_at": "2026-12-08T18:41:13Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
+    {
       "category": "Microsoft",
       "source": "Google News · techcommunity.microsoft.com",
       "title": "Released: December 2026 Exchange Server Security Updates - Microsoft Community Hub",
@@ -180,6 +252,30 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Creating campaigns from product feeds in Ads Manager - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVUhhTGF3SlptWU0xbzdTcHJVNkFUM2wta2E0S092RnhuR1dZejZyWG9OREVCc3ZMb2hSOTZEQlVudDRTdW5sRUNqZWRXRzV0ZTAxVGdTeF9XVC1pZUN5YmxOcWl5dHpXd1U5YWtZanlEV1hrcTBqYVhMcE5MQ0RzcVFNQnl0SHFaUGY5Z3oxamJzcV9PSmg0cDNNQkhkdw?oc=5",
+      "summary": "Creating campaigns from product feeds in Ads Manager OpenAI Help Center",
+      "published_at": "2026-12-08T18:24:25Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "The Deployment Gap - OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBiWllSaDYtSDY0NVVPQVZlNlhaS0oyX0ZLN3M2V0x1YmIxZzlpMGM0cmkwWlB5V1hfQmlCSWlDaDhKUi11U1hvQVpXRmZmUjBUMDM2dGxqcHZCU1lDYzN5LUZCZw?oc=5",
+      "summary": "The Deployment Gap OpenAI",
+      "published_at": "2026-12-08T18:08:10Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
       "category": "Zoom",
@@ -196,9 +292,9 @@
     {
       "category": "Tech",
       "source": "Ars Technica",
-      "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
+      "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers - Ars Technica",
       "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
-      "summary": "Car buyers prepare to pay the toll as memory chip shortage comes for automakers.",
+      "summary": "Car prices to tick up as AI data centers gobble up chips needed by automakers Ars Technica",
       "published_at": "2026-12-08T17:53:05Z",
       "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lincoln-SUVs-for-sale-1152x648.jpg",
       "video_url": "",
@@ -232,9 +328,9 @@
     {
       "category": "Tech",
       "source": "Ars Technica",
-      "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
+      "title": "Google unveils Nano Banana 3 image model supporting transparency and layers - Ars Technica",
       "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
-      "summary": "The new model rolls out across Google's Gemini ecosystem today.",
+      "summary": "Google unveils Nano Banana 3 image model supporting transparency and layers Ars Technica",
       "published_at": "2026-12-08T17:14:00Z",
       "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Nano-Banana-3-1152x648.png",
       "video_url": "",
@@ -266,30 +362,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/1d7b8bf5c4c043d9.jpg"
     },
     {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Capturing screenshots and videos in Codex | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQV3V2dUh1dlNkV1pmTHk4UWw5N05naldXWWlUa0xHZ3Jybl9rOFRHQUN4QkVyMEdpVklvLVo5bEZqTWU5eF9Wdk5aNC1UT3F5YkFZa3dOT2R2LVR5Y183SmFwREU5NnRVTHhZRkRJaWJxOHZrV0h6MTRyS3h0N0hyVnFiVEppeVZYUDU3Qm9CYw?oc=5",
-      "summary": "Capturing screenshots and videos in Codex | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-08T13:58:10Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "OpenAI News",
-      "title": "Millennium expands access to OpenAI models and expertise - OpenAI",
-      "url": "https://openai.com/index/millennium-expands-openai-access",
-      "summary": "Millennium expands access to OpenAI models and expertise OpenAI",
-      "published_at": "2026-12-08T12:58:01Z",
-      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/5pt7orUcBpvyslllK9o1Wx/0ebb634a9199ac3dc43c8b18035b6aba/millennium-expands-openai-access-social.png?w=1600&h=900&fit=fill",
-      "video_url": "",
-      "image_kind": "article",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/087c87bf193d085e.jpg"
-    },
-    {
       "category": "Zoom",
       "source": "Google News · zoom.com",
       "title": "Using Kanban boards in Zoom Whiteboard - Zoom",
@@ -302,18 +374,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
     },
     {
-      "category": "AI",
-      "source": "OpenAI News",
-      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
-      "published_at": "2026-12-08T08:00:00Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
-    },
-    {
       "category": "Zoom",
       "source": "Google News · zoom.com",
       "title": "undefined - Zoom",
@@ -324,18 +384,6 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Set up and use your dot’s email - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOR2tta2ZfVm0yQkNxS2JDUEdLMFQ3dDhsNG9jbWwtdnFBUllCNnl2WXowcWpBM3R2MWZuN0NwYlBjSnNqemNzUlR0cmZnTGh4TkRsclFpdXZ1Ry13YThCZGtGdkZ2TjF2N1llT0NuNnUtZVNrLUVIOVNzcWJORXVhTQ?oc=5",
-      "summary": "Set up and use your dot’s email OpenAI Help Center",
-      "published_at": "2026-12-07T23:57:58Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
       "category": "Zoom",
@@ -360,30 +408,6 @@
       "video_url": "",
       "image_kind": "article",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/25583c229f6a114d.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Using the new experience in the ChatGPT mobile app | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPX3B3NDU4RTRjc0ZYNFFqNTAtVnA5VlExQ1BGWWhKUFk2eWt5QmVpMXYxNTktNXBabGc1UTd4WnlKMFMtSWpramp3enV4N3ltby1LclZtZnZuTm1RZUJmcnc0RS1BeUtZOEk4TXZ0dlRPNElWQzd6bUQtaDItal9HU0FiSVVmYXNKcDBCRzVGQnVLREtCelkxQnUwaw?oc=5",
-      "summary": "Using the new experience in the ChatGPT mobile app | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-07T20:38:16Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Manufacturing Optical Engineer - OpenAI",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE93b09LLXRxdmdYVnN6bVN3SldoZUpGNlhPcjA4aEN4SWJDcHkzUmdxU0pxeFJTTllISDF0WnVzaGpmNnJyMDhiS18yQV9QTDhaU2htU0w2N3pYMlh2aXlKaHVhTTN1WjFxb1dvVS1RU3A3ME9CTjZGMjVQMVk?oc=5",
-      "summary": "Manufacturing Optical Engineer OpenAI",
-      "published_at": "2026-12-07T19:59:29Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
       "category": "Microsoft",
@@ -434,6 +458,18 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
     },
     {
+      "category": "Zoom",
+      "source": "Google News · zoom.com",
+      "title": "Zoom Privacy Statement - Zoom",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9nTlA4eXFmWHZoX3FCbFlSdWFjVk8wQlo5TG9hVFJxT1hUTUFjclJGTnRsQ1Y1RGZEVUJLcFVrUlZ0VXVpZXZmSVNheXg3djhaZEE3bVpEaVRWUGI0Q05NVk4xSHk1TGc?oc=5",
+      "summary": "Zoom Privacy Statement Zoom",
+      "published_at": "2026-12-07T08:00:00Z",
+      "image_url": "https://zoom.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
+    },
+    {
       "category": "Business Analysis",
       "source": "Adaptive US",
       "title": "Business Model Canvas Explained with Worked Out Example",
@@ -444,18 +480,6 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/31b07726c4c74d72.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Elevated errors with ChatGPT conversations - OpenAI",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAyOEFrOEdBRFFXX1dveDZxQ1EyZW9xeW12aV9TbkVwbWhvWDFJcHNySTlaRG1CM0h3aUFiQlNzb0tBVy1GcmpVV1l4RnZHNDhuMEI1bHBiQlVpeER5V2MycHBOc2ZfTV90VlNKS05kNA?oc=5",
-      "summary": "Elevated errors with ChatGPT conversations OpenAI",
-      "published_at": "2026-12-07T03:01:35Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
       "category": "Microsoft",
@@ -470,28 +494,16 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
     },
     {
-      "category": "Zoom",
-      "source": "Google News · zoom.com",
-      "title": "Official Zoom Support | Help Center - Zoom",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUmVWQTdnSXA1YndSUGhDb004TTVpZ1JJSmNTMWpFamc3dG04RVlrSUdTdWxpMnlQZkxVNHVKSVR4R052VVBRQklDRjZSeTN3RFVVVHY2ekRPbTR3X1ZVX3dmeUxmMzBTemNNY0tiRHduRjRhSHQzQ0k1T2t1TUdyS3Y5QndjUW9yRzRtTGwzY3JYd2hUSUEwRG1KWGxNVXU2YXVBY0xMZFNON2FyYzViNmlUU0VxU00xbm9EZjByNVR3Y29uaDUw?oc=5",
-      "summary": "Official Zoom Support | Help Center Zoom",
-      "published_at": "2026-12-07T00:11:49Z",
-      "image_url": "https://zoom.com/apple-touch-icon.png",
+      "category": "Microsoft",
+      "source": "Google News · techcommunity.microsoft.com",
+      "title": "Building Deterministic AI Agents for Azure Infrastructure Operations - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZC1IY0d6LXU3Vm5nWFlaWWxESmRCYnkyT3gwSDAyQ2xRbGNDcWhSbGlVQmNtYnVTLVAzckVCWmZXZkRndVBESmNHTFNxOGF2UU9QTVdxQ1ItUUpLNVBSUjFiNmU1VjZ6WWRlZHlFTDhGaWdqWklwTlJGWl84RGdFb1ZZUXhOOVNoeDNBZnhrbkhkdVJGd053NEFhSktBQV9YZ2NzVVBMbjhiMFVDOXYyX2YwMVFNbDNvNC1WdUxiam5GRWVfNkxRWFBjTmlGSFdaSkoybzBFbTc?oc=5",
+      "summary": "Building Deterministic AI Agents for Azure Infrastructure Operations Microsoft Community Hub",
+      "published_at": "2026-12-06T18:47:35Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
       "video_url": "",
       "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Delayed sign-in verification in ChatGPT - OpenAI",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9zQ25pNFotZVoxU2tDSHJrek40RkpMd3ZNRWkzZHJLWGd4b2RyYktlODd0XzZVZFRXdkM4LVBzQWRnZTJjQlNwSXozZTB1eWFTMTl5bzlpam4yb2JBSnhDc0xQNTZCWVREMUFvSW91aw?oc=5",
-      "summary": "Delayed sign-in verification in ChatGPT OpenAI",
-      "published_at": "2026-12-06T01:34:55Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
     },
     {
       "category": "Zoom",
@@ -508,10 +520,10 @@
     {
       "category": "Zoom",
       "source": "Google News · zoom.com",
-      "title": "Adding Zoom Scheduler to your WordPress.com site - Zoom",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1OZnJPeFBGZTlCMVk3ZVhFemVOaXk0TVg0SlA2Q2x3YVowa2xLSDVLMDN0Z01OU2dqdTF1cWNRTTBwaUpILVNOanlCd2hQT1F0cnoweVNtX3hmSXpvek1LY291ZkNNaVhOQ0RSVzMwUExEWGsxLVlYUEsyVTcyQQ?oc=5",
-      "summary": "Adding Zoom Scheduler to your WordPress.com site Zoom",
-      "published_at": "2026-12-05T07:08:19Z",
+      "title": "Adding and using the Tableau for Zoom app - Zoom",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5OYTIwSXVSaEEyOVIxOFdaM0lvcG9haGFQSlp2Zk56czh0TDRQbWpSMG01b0ExX1VuZEpoc3hNb0had1Axc0NRVkhoMGF1TGpWZ2ViMmdyS3Q1ZnlFd0s1S3p2WUh1WmFrdHlaSWtqM25rSHhsek9HUzR0TVN6dw?oc=5",
+      "summary": "Adding and using the Tableau for Zoom app Zoom",
+      "published_at": "2026-12-05T09:35:21Z",
       "image_url": "https://zoom.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -566,18 +578,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
     },
     {
-      "category": "Salesforce",
-      "source": "Google News · developer.salesforce.com",
-      "title": "VoiceWorkflowVersion - Salesforce Developers",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOGZnOWZhSWhZOFNMUXdjMk1mUEFJNmxMVWhMY3NMTjlVcWk4Wm8tdThuTEdEcmJVajZCVkxOSnRtTnJWWUVQWkpmVUhlVkpkZm13WmwzUFlVdlpsZjFRblNscEZSWUVrNG5qZHRqUExyeUhBaXB0SXplb1pTRXBDR1J1Ml9fV2FVdHpvRmgzcjlPZ0pxSWk0WTZXQm1lZWZHQ1FvcQ?oc=5",
-      "summary": "VoiceWorkflowVersion Salesforce Developers",
-      "published_at": "2026-12-04T00:18:17Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
-    },
-    {
       "category": "Business Analysis",
       "source": "Google News · iiba.org",
       "title": "How to Show Your Business Analysis Skills Before You Have the Experience - IIBA",
@@ -604,10 +604,10 @@
     {
       "category": "Microsoft",
       "source": "Google News · techcommunity.microsoft.com",
-      "title": "MAI-Transcribe-2.5: #1 on multilingual accuracy and speed, at $0.10 per hour of audio - Microsoft Community Hub",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQNEdFU0FUWlRnRkV4VzdObFV2Ukw2OUp2VjJKMTB1QlhkUFIxS1d5aDVkeHl6Zk55ZjBQTUl2dUNsVkFyR3otanBqbUdha0F0eHZKVGJIQUNYb1B3Zm1ZNHJrVG1HWDAxak5iaWZzVkNhVW9ZZ242Z2dCWVpFaHFsTW5XZ1R2cTZkOWNCa0ZnSE4wT3E0SGlOTzV5Z3lTTHZhS3ptRjQ1ZW4zRFV0dTV0VVd1enpNMmxfdFMzaUFjaE1DSVdqSHZJSnRKVXlwRTVVanNwSTdYZy15c0dDUWdWQXJCWVBkQQ?oc=5",
-      "summary": "MAI-Transcribe-2.5: #1 on multilingual accuracy and speed, at $0.10 per hour of audio Microsoft Community Hub",
-      "published_at": "2026-12-03T17:11:27Z",
+      "title": "Bringing AI Agents with Lifelike Avatars and Natural Voices into Microsoft Teams Meetings - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNbGR3SUpYRDQyVFYyclZSWVlzSjFSbjRSdUV1cHhjSUlwMUk3Q0pnRGg3a0tSQ25tX0pkZVJSalkyb3BFRzQ4Q25XeURzOXpBTUNwcjVMNzk5dzBjQW10ZE9pZExCOHN2Rk5Da3plN1VYSG1NLXR2N1NKQnFQbi1GTFlnZ29rQVQ4UTl2NnYwT2Z2dHRBWWJLLW0tOHB6d1NYaVVvR05Rd0d3U2dOTGw4SG11VmVMemtfWVoyT0RIOXRNT1lieEQ3SGZyT2xtZFlqbXZXYUJZSzNNRm5VWkRSWDNMWFJxdw?oc=5",
+      "summary": "Bringing AI Agents with Lifelike Avatars and Natural Voices into Microsoft Teams Meetings Microsoft Community Hub",
+      "published_at": "2026-12-03T20:03:53Z",
       "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -655,18 +655,6 @@
       "title": "Your SRE Agent just joined Microsoft Teams - Microsoft Community Hub",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWTB0RHZ2RS1DT0tReHNEcWN4bnVKQkxpN1dkTjRmY21fSV91OHZHMWxiTGJidUZTZjQ3Z3hHME1XaklDZEpHTlMzOFRGQ0NFR3JBVlRteXBJZXE2OGdxNW9mOW5aY3MzNHVSQ0NzSW0tRVJlWW04SnNDb1h3WXoybkVKTi1oOHhKTVBJNEpQN0pZVGtqX1d2dll0OGIyVDN1Y1pFaDVfR0ZFNlk?oc=5",
       "summary": "Your SRE Agent just joined Microsoft Teams Microsoft Community Hub",
-      "published_at": "2026-12-03T08:00:00Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
-    },
-    {
-      "category": "Microsoft",
-      "source": "Google News · techcommunity.microsoft.com",
-      "title": "Ask Microsoft Anything: Microsoft Perception Roadmap, New Capabilities & What's Next - Microsoft Community Hub",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOU3U5WVRIR1luUHJvbFh5NzVtVHpHeUNXcHJwSEh4MXpMUlJiOTB6Z0FJS0V4R0Q1VXk4MFhLa0djOVpoR1ZQRnZXdG0tdWMzcTlWTldCY1JuQVg3WGtHdGxFX2Q5OEdQYWx4Q3JrZktrWGRzN1N0VWc1SndPTEpRc2lVb25tNjAtN0Z4aV9PLVZXZzdyU1VhVXpadjRTaGtSbTFIbXdSc3NxOFhFYmM4U1BlV1VMTUJUUk1NdUJ4V2l0WEExaU9nUlZRNzZ1T19tdnl3ZlZySDlpMFVQY2xCbmI3dVRTR2puazZPNQ?oc=5",
-      "summary": "Ask Microsoft Anything: Microsoft Perception Roadmap, New Capabilities & What's Next Microsoft Community Hub",
       "published_at": "2026-12-03T08:00:00Z",
       "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
       "video_url": "",
@@ -746,18 +734,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
     },
     {
-      "category": "Business Analysis",
-      "source": "Google News · iiba.org",
-      "title": "What Hiring Leaders See in Certifications and Upskilling - IIBA",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNa25mZVdyRTRjZ2RXbTRER0ZsY1A0RzBKRFpmTnhvODF6Vk5qbHN0b042SDA1aG84MVY5ZGpIZ0dGSXBkNWR1SFF2Q3BkNnFjbk5KOFpnUmNjM2J2VEVuVEEwdkJtU3NYai1YdWk0UVFkX3V6M3I2dXZ6YWtWajBaYUhEQTRTWFdtVUtjcllaTWNaNFg3V0VRY09iNEdBNEtpSC1hMw?oc=5",
-      "summary": "What Hiring Leaders See in Certifications and Upskilling IIBA",
-      "published_at": "2026-11-26T08:00:00Z",
-      "image_url": "https://iiba.org/favicon.ico",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
-    },
-    {
       "category": "Salesforce",
       "source": "Salesforce Developers",
       "title": "Bring Salesforce Developer Docs into Your AI Tools",
@@ -768,6 +744,18 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/e3b68edb7f9c182c.jpg"
+    },
+    {
+      "category": "Business Analysis",
+      "source": "Adaptive US",
+      "title": "From BRD to Quote: Turning ERP Requirements Into a Cost Estimate",
+      "url": "https://www.adaptiveus.com/blog/brd-to-erp-implementation-cost-estimation/",
+      "summary": "The BRD is signed. Stakeholders have approved 140 requirements, the traceability matrix is clean, and the sponsor asks the question you knew was coming: \"So what will this cost?\" Most business analysts hand the…",
+      "published_at": "2026-11-24T09:01:53Z",
+      "image_url": "https://7768311.fs1.hubspotusercontent-na1.net/hubfs/7768311/ERP%20implementation.jpg",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e738b38290616cbc.jpg"
     },
     {
       "category": "Salesforce",
@@ -864,6 +852,18 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/ec331c48523fda12.jpg"
+    },
+    {
+      "category": "Salesforce",
+      "source": "Google News · developer.salesforce.com",
+      "title": "cgcloud__Visit_Template__c - Salesforce Developers",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaDlNdkdyRTNOZ2lzdmlocUZJcEJWMW8ya1lQOWdfM2pjOWZMX1RnTHFNeXlnckZGc1A0U1k2bVFhczl6Q0FHVXBlWFdWYWZlVVFOOVpSMGNSM1I2MG9zWjNEVFlpZ1AzY19PT3duQ3pDMjEwb1dhQ20zVjhjNnRsUGVjSnBqc3FmdUpQZkR4ZTMxS1dpa0RDdV9xZld1RDA1MWVNOHdOZ3lXYmV0QW5id0NjTVo5TUU?oc=5",
+      "summary": "cgcloud__Visit_Template__c Salesforce Developers",
+      "published_at": "2026-11-08T11:55:10Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
     }
   ],
   "sources_ok": [
@@ -872,7 +872,6 @@
     "AI",
     "Zoom",
     "Tech",
-    "Business Analysis",
     "Business Analysis",
     "Business Analysis",
     "Salesforce",
