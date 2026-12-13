@@ -1,13 +1,25 @@
 {
-  "updated_at": "2026-12-12T22:24:43Z",
+  "updated_at": "2026-12-13T10:02:31Z",
   "articles": [
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Set up and use your dot’s email | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOR2tta2ZfVm0yQkNxS2JDUEdLMFQ3dDhsNG9jbWwtdnFBUllCNnl2WXowcWpBM3R2MWZuN0NwYlBjSnNqemNzUlR0cmZnTGh4TkRsclFpdXZ1Ry13YThCZGtGdkZ2TjF2N1llT0NuNnUtZVNrLUVIOVNzcWJORXVhTQ?oc=5",
+      "summary": "Set up and use your dot’s email | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-12-13T09:59:23Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
     {
       "category": "AI",
       "source": "Google News · openai.com",
       "title": "Follow Up Boss plugin for ChatGPT - OpenAI",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85LWZXU2E4ZlN1VmhfcXV4cThhVWFzYk5fQ0MzTTBtM3ZycmdlY01ZTEZIbnh1NldTdHQxMjBkRmtwd2taNDZGNGVCaGdPMjV3cTFiUWNPZFhReGVrcmcxWA?oc=5",
       "summary": "Follow Up Boss plugin for ChatGPT OpenAI",
-      "published_at": "2026-12-12T21:46:08Z",
+      "published_at": "2026-12-13T09:59:23Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -16,33 +28,33 @@
     {
       "category": "AI",
       "source": "Google News · openai.com",
-      "title": "Uploading files, audio, and videos to ChatGPT | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZ1RrbWFrQVFYdkczMmlwOS1WSkx1X1Q5UFNXXzRDTV9NdktVaWN1eTVkZnQwZExBWkpWektoSHJkc0lSVmpRUDFlOHV4QXhjUWNJSGdZUEplazN3SG9TU2Rzd3Y0M3FzN3NRVU4tYlZfQkVod2VtWGFnaFBLOWpzdnZvb1NYOS1tUGJTYjVWQUI?oc=5",
-      "summary": "Uploading files, audio, and videos to ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-12T17:37:04Z",
+      "title": "Analyze uploaded videos with Video Understanding | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNU2otU3JaVDc4SFNUNTNCbEdab2tWMXFuMXh0aF9EZDdCX01QZGViSWJYczM0ekg1dldpQ1RHREN6Z3FrSGZOUHJFRXNrWWpyTHRfMnZaTW1fZHpnU3VZcDQ3TVRnOWlIQWx0SFhEMjRtS0tQWTBJSVYxQ3dtSy0wdE1DeW5xWFgwcktSUlBkUUxwUHhfLVc0RQ?oc=5",
+      "summary": "Analyze uploaded videos with Video Understanding | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-12-13T02:01:53Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Elevated errors with ChatGPT conversations on Business, Education and Team plans, and Work - OpenAI",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5aZkJzTFJUeV9mRnVoelpta3ZjUlRuamZrRWxqbkhqVkdrMU4zSEpoSHFEckRfQWRCb0tRdDdFYWdSUlAtdTcxdFY2MXhNMnRnNVZFUEdiSzhhTHJRdWRkajkyVWZpcW44NmkyZzZJVQ?oc=5",
-      "summary": "Elevated errors with ChatGPT conversations on Business, Education and Team plans, and Work OpenAI",
-      "published_at": "2026-12-12T15:00:05Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
+      "category": "Zoom",
+      "source": "Google News · zoom.com",
+      "title": "欢迎来到 Zoom 社区！ - Zoom Community",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONUN0bWlGbTNsenFtVTRVUE1TYlpzM253dFFmd2hTMmZZenlkWjk1UlJZcFpHbzI0M2RZcWZsZjU3anVoNExPX2lOd3UycDI4UERHVjlLNXZnLURobkZmMFpDVzdnb2FNcGZ6cWYzWkdiY291eGRsQ0g4ZmpCUWZtT1haS0s5ZmdPOUFIVk8ybmFHTDJ4UnY4ZVZXZWZLaG4xeE9FNmtHSm9qaXpBT1Qtcm1hSm4?oc=5",
+      "summary": "欢迎来到 Zoom 社区！ Zoom Community",
+      "published_at": "2026-12-12T18:31:17Z",
+      "image_url": "https://zoom.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
     },
     {
       "category": "Tech",
       "source": "Ars Technica",
-      "title": "For sale: Custom space program, ready to launch",
+      "title": "For sale: Custom space program, ready to launch - Ars Technica",
       "url": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
-      "summary": "Countries no longer need a national space program. What does that mean for geopolitics?",
+      "summary": "For sale: Custom space program, ready to launch Ars Technica",
       "published_at": "2026-12-12T12:11:14Z",
       "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/hst_vantor-1080x648.jpg",
       "video_url": "",
@@ -62,18 +74,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/12852b450a8e74ec.jpg"
     },
     {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Set up and use your dot’s email | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOR2tta2ZfVm0yQkNxS2JDUEdLMFQ3dDhsNG9jbWwtdnFBUllCNnl2WXowcWpBM3R2MWZuN0NwYlBjSnNqemNzUlR0cmZnTGh4TkRsclFpdXZ1Ry13YThCZGtGdkZ2TjF2N1llT0NuNnUtZVNrLUVIOVNzcWJORXVhTQ?oc=5",
-      "summary": "Set up and use your dot’s email | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-12T01:48:00Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
-    },
-    {
       "category": "Business Analysis",
       "source": "Google News · iiba.org",
       "title": "Bill Jones's Credentials wallet • International Institute of Business Analysis™ | IIBA® - Emeritus",
@@ -88,33 +88,21 @@
     {
       "category": "AI",
       "source": "Google News · openai.com",
-      "title": "Analyze uploaded videos with Video Understanding | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNU2otU3JaVDc4SFNUNTNCbEdab2tWMXFuMXh0aF9EZDdCX01QZGViSWJYczM0ekg1dldpQ1RHREN6Z3FrSGZOUHJFRXNrWWpyTHRfMnZaTW1fZHpnU3VZcDQ3TVRnOWlIQWx0SFhEMjRtS0tQWTBJSVYxQ3dtSy0wdE1DeW5xWFgwcktSUlBkUUxwUHhfLVc0RQ?oc=5",
-      "summary": "Analyze uploaded videos with Video Understanding | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-12T00:59:51Z",
+      "title": "Analyze uploaded audio with Audio Understanding | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSWZFeG1nU1p2QTJxLUJFWjkyR1pYUm5Gb3RVVWxLMVAtaHRZemxVTU16Snh4YmtNRk83RU9EQU5oZ0hzYy1FMG9RZEdpamEwV2l6eGlMZnB0R1dLQjBqMDFfNjdtTEVkYVFoaFE4cm5EUXp4aWgxR2M2a0RXV3J1VWxBOEJnU2tESU1qc1MxVUhYVlQwOEg0?oc=5",
+      "summary": "Analyze uploaded audio with Audio Understanding | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-12-12T00:47:54Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
-      "category": "Zoom",
-      "source": "Google News · zoom.com",
-      "title": "Community - Zoom Community",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTUFVZUVUTTQtaXlEYUNfTXVBbXdMVXhUYmpGZ25JREtrUlFkV19MZUg5VDNuM21ScDBmRUdGZ0h3Z29jSWd3UEltelV2ZjQ0TFAtQTliV3ZKMHk4NFZkNnhod3RPVzFnamJ1OXQ0VnlHVThyUExiTmNJdmpjbFBraDczNlQzMW8xMXVPc3BDci10amRBT1V5b1V2MVZXbGNIZGNKTzJB?oc=5",
-      "summary": "Community Zoom Community",
-      "published_at": "2026-12-11T23:24:26Z",
-      "image_url": "https://zoom.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
-    },
-    {
       "category": "Tech",
       "source": "Ars Technica",
-      "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B: Report",
+      "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B: Report - Ars Technica",
       "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
-      "summary": "Stat reporters analyzed \"actual realized gains\" of more than 350 CEOs.",
+      "summary": "As medical bills crush Americans, healthcare CEOs take home $4.3B: Report Ars Technica",
       "published_at": "2026-12-11T22:44:19Z",
       "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2018/09/GettyImages-148302547-1152x648.jpg",
       "video_url": "",
@@ -136,9 +124,9 @@
     {
       "category": "Tech",
       "source": "Ars Technica",
-      "title": "Discord is ditching Electron for a new Rust-based client - Ars Technica",
+      "title": "Discord is ditching Electron for a new Rust-based client",
       "url": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/",
-      "summary": "Discord is ditching Electron for a new Rust-based client Ars Technica",
+      "summary": "Discord Phoenix promises faster load times and a smaller memory footprint.",
       "published_at": "2026-12-11T22:24:07Z",
       "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Discord_Welcome_to_Phoenix.png",
       "video_url": "",
@@ -160,14 +148,26 @@
     {
       "category": "Tech",
       "source": "Ars Technica",
-      "title": "VMware now requires “entitlement-verified logins” to access support articles",
+      "title": "VMware now requires “entitlement-verified logins” to access support articles - Ars Technica",
       "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
-      "summary": "This will boost \"platform security,\" Broadcom tells Ars.",
+      "summary": "VMware now requires “entitlement-verified logins” to access support articles Ars Technica",
       "published_at": "2026-12-11T21:21:37Z",
       "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/02/GettyImages-2188662122-1024x648.jpg",
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/a9a81c62c22a14ba.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Software Engineer, Workplace Systems - OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPLW91Y0VoMWdtdHpXMnRYc3dUN0hwanJjZllpb0ViN0IzMGd3WUFONzlRQlNYME14M1lLeDBDV1E0VlVzTVR0N2dpN0FCR1VUdnI2WkRSczVLbEZyenFzSHYwNXhSOTZtR3lKT3RKdENqTUJWWmJ6NkEtcmk4ZVViT1lpcw?oc=5",
+      "summary": "Software Engineer, Workplace Systems OpenAI",
+      "published_at": "2026-12-11T20:43:58Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
       "category": "AI",
@@ -220,6 +220,18 @@
     {
       "category": "AI",
       "source": "Google News · openai.com",
+      "title": "OpenAI showcase - Métro Paris - OpenAI Developers",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBiTm93bVhmYlhNT25IYnJWZFhXbGVyZkhyTWJlY0J5SnZRdE50VlVjWDVDd1FxbVlEcmZGRFY0aGlBMDN3NjY0cTFKQ2NnTlNGejBNMDJiNl9LT2k2Nnlj?oc=5",
+      "summary": "OpenAI showcase - Métro Paris OpenAI Developers",
+      "published_at": "2026-12-11T19:15:32Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
       "title": "GPT-6.3 Astra System Card - OpenAI",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5zQ0pzT2FkUnVlMlc2SzgwS1VmcndlbHBnVTctd1RMRlRuNlNQWndiYjlCSC0xREdHTFB6VEFKci1vekJxZzFPaUFDcW42b1JjcHpuckZORlhQS0ZKNHI5bzhaejdmR3Nqb1BHS3pHOTY3M0lVS1E?oc=5",
       "summary": "GPT-6.3 Astra System Card OpenAI",
@@ -232,9 +244,9 @@
     {
       "category": "Tech",
       "source": "Ars Technica",
-      "title": "Trump FCC repeal of TV ownership cap to take effect as court denies stay request - Ars Technica",
+      "title": "Trump FCC repeal of TV ownership cap to take effect as court denies stay request",
       "url": "https://arstechnica.com/tech-policy/2026/12/trump-fcc-repeal-of-tv-ownership-cap-to-take-effect-as-court-denies-stay-request/",
-      "summary": "Trump FCC repeal of TV ownership cap to take effect as court denies stay request Ars Technica",
+      "summary": "Court says no harm is imminent but hasn't ruled on whether FCC repeal is legal.",
       "published_at": "2026-12-11T19:05:47Z",
       "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/02/brendan-carr-fcc-crest-1152x648-1771622570.jpg",
       "video_url": "",
@@ -280,9 +292,9 @@
     {
       "category": "Tech",
       "source": "Ars Technica",
-      "title": "myQ revises terms of service after seeking “irrevocable” rights to users’ footage",
+      "title": "myQ revises terms of service after seeking “irrevocable” rights to users’ footage - Ars Technica",
       "url": "https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage/",
-      "summary": "Previous terms forced users to allow their footage to be used for AI training.",
+      "summary": "myQ revises terms of service after seeking “irrevocable” rights to users’ footage Ars Technica",
       "published_at": "2026-12-11T18:41:06Z",
       "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/smart-cam-outdoor.png",
       "video_url": "",
@@ -300,18 +312,6 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/763e1ac23e55b71c.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "OpenAI News",
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs - OpenAI",
-      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "summary": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs OpenAI",
-      "published_at": "2026-12-11T17:12:36Z",
-      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/5OH75rfTFeORS6gHNTNelA/4082d4baf7c39f79525de0e9857f0970/Mozilla_SEO.png?w=1600&h=900&fit=fill",
-      "video_url": "",
-      "image_kind": "article",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b911b0cb1f26b8a5.jpg"
     },
     {
       "category": "Zoom",
@@ -384,18 +384,6 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
-    },
-    {
-      "category": "Zoom",
-      "source": "Google News · zoom.com",
-      "title": "Official Zoom Support | Help Center - Zoom",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeUhjckdsM0hMbVJ5R1NjQUlfRlA3UWFZWEhaaENxN3pwZWxjZlZTeFJPTFZGaC11WUxyWEtubnRMZjFiQ0JacXJaRldUaVo4cmFSM0hVT3lGQ1JKRUtMSWJaM0hWSS1oSmpsLTNBTEZQYmVrMFBIR05MSkkyMXlQTDVNN29WeEl1cXZ0Mjh1b09NYmxmS0dqc3NvSVVyTnlCRlo4eWNvQU1fMklfcVBUQldXa3BFZ0hS?oc=5",
-      "summary": "Official Zoom Support | Help Center Zoom",
-      "published_at": "2026-12-10T22:39:48Z",
-      "image_url": "https://zoom.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
     },
     {
       "category": "Zoom",
@@ -482,18 +470,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
     },
     {
-      "category": "Microsoft",
-      "source": "Google News · techcommunity.microsoft.com",
-      "title": "Addressing the Exchange Server December 2026 vulnerability CVE-2026-145693 - Microsoft Community Hub",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPa1l1SUlVTVcwQVlmVlhGWmNLRlpnbzN5TV9XNDRLNzF6S0FrNjNNaHVCVXBPMUJFbUdkNXNydWE1UHRMMTJvZi03cXU0Q3Y5NkY0SHc4cVc5aXY4R2tydjVvQTlscHYtdHRzUzFfdjJMVFVFbGdCZGQ3ODQ2UC1xQ2piWXlWWmJiZVF3US1JLXBVWERGSEtXa2RDY2R0MUYxdXdfbks3UTdaZ3EtSWxCQzdiS00xX085OFpZMEZacnh6bFFOQzlvNFVheHE?oc=5",
-      "summary": "Addressing the Exchange Server December 2026 vulnerability CVE-2026-145693 Microsoft Community Hub",
-      "published_at": "2026-12-10T08:00:00Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
-    },
-    {
       "category": "Zoom",
       "source": "Zoom Blog",
       "title": "What is AEO? A step-by-step guide for small businesses and solopreneurs",
@@ -552,6 +528,30 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
+    },
+    {
+      "category": "Zoom",
+      "source": "Google News · zoom.com",
+      "title": "Support - Zoom",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbFF2MVBUTWhaQlBIdlV4YTd6TXVLSEJpZHpNazlmaXI3YkZJNmQ3YThKT0RjRGw1dHRWei1iaTlzZDNNaVlNNWxQRnJfck85MW1PUnBsUjNKdU1IT0g5UzBGdnRHUXpvczNlQnBYQi1Oa3FOMHRGS0owT1Z3NHljNUdCMXN6a1FIQmlmM3BaY0lCWEJpbEI1UW0wSEptdUdjVURyM2xSOTJsY1dNY2hqN3NiaU5wVTRO?oc=5",
+      "summary": "Support Zoom",
+      "published_at": "2026-12-09T09:40:34Z",
+      "image_url": "https://zoom.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
+    },
+    {
+      "category": "Microsoft",
+      "source": "Google News · techcommunity.microsoft.com",
+      "title": "Configure Windows quality update experience during OOBE - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOa3NLUEdCNU1kclBHTkdkWTF1Z3I1T0VNemJtUDd2YjZEV3VkMUhiYm8yQWxUQWRnaWlYeEVGcFVoakEzTklPc0R4N1RUeUNDcVhGTUhua2hqQ1lpY1ctRkprRjN5VHN6WDBpV2djMUpnOGJUM3lHN2FlSTJHMk42V2dpZ1BTMmlpN19kZmFWaVprOE50RHJVWkpLbUhLRHpBbDVBaDBUb0gwMmFfR25Oc1RRZ0pZVWdrNGtMUk5TUnk?oc=5",
+      "summary": "Configure Windows quality update experience during OOBE Microsoft Community Hub",
+      "published_at": "2026-12-09T08:00:00Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
     },
     {
       "category": "Zoom",
@@ -628,6 +628,18 @@
     {
       "category": "Microsoft",
       "source": "Google News · techcommunity.microsoft.com",
+      "title": "What's New in Microsoft EDU - December 2026 - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSlFnNmRFWW9ZQ0hJcW00Q1FkSHdSTHMzTWlXQ3Rad1FraEdQNTBoa0dqbFA5S2duUjFranhCNDFxQ2pSdWNyUDd6WlJSQXFjelQyU1daQ1ZBNkZsZjl2QldQdkdJMkZ0UXZOYTBrM2NVVmduclNidy1SLWdFQnBWaG1OU2hFa2loS2kyV3MyOU5sRXVIM3JXb1pFRXBGV1ZnYWVtTFg4Nkc?oc=5",
+      "summary": "What's New in Microsoft EDU - December 2026 Microsoft Community Hub",
+      "published_at": "2026-12-08T14:45:44Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
+    },
+    {
+      "category": "Microsoft",
+      "source": "Google News · techcommunity.microsoft.com",
       "title": "From first alert to verified outcome: How to operationalize Microsoft Perception - Microsoft Community Hub",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOb2JORGc1bkZObWJXWEdvYUgtcVRsanFyN21DZktlRl81UDlhOWF0NlRYTzJDRmRidEZJcEthSlpZRzBnQ1diYm1QMDJ6MTY3ME5yek40YWlyZFlPTmtmSzBoY2ZLLVZXanM0akNhcFlsMnNnRnU3T0VpdmN4cUpDa0gtZVBTMWtTQ1pZeDlZczBmX1FJZ2FIekk5N2RITFdIOW1MOGNTOTc3N185TTFMQmJnRDhqWXNrTHFzWVVac2E0bUxMbTJOdmRZX3YwbFpfNmZEOGFvY3pzSUlR?oc=5",
       "summary": "From first alert to verified outcome: How to operationalize Microsoft Perception Microsoft Community Hub",
@@ -656,18 +668,6 @@
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRldrYlV1X3pmZTlWenZFWFozRWpKWXhMeVVBeFIyaXdVS1NTNVBDR0k0U2xqYnRoU1p3TnJMQWVUTmxBVURKTnUxdFhKU0xJaXd4dEhGckRSbGNyYjNQYXJNOXFOZWV5dkktNURjcU44Y2V5Uk5rTXJfcS1LcWRMU2VpMi1QQnVfbkxDUXFhR0VKeDVNa3VLaF9qNUZqbnRFa0U4VEkzS1BpcFlySENULUVPRW5rNGxHZ1RuVzJqNGp1TER1d2IwYU9WSlF6MmE0cmlCU3Z3Qy1xQQ?oc=5",
       "summary": "Find your shared files faster: New libraries, shortcuts and mobile experiences in OneDrive Microsoft Community Hub",
       "published_at": "2026-12-07T19:11:59Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
-    },
-    {
-      "category": "Microsoft",
-      "source": "Google News · techcommunity.microsoft.com",
-      "title": "Your SRE Agent just joined Microsoft Teams - Microsoft Community Hub",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWTB0RHZ2RS1DT0tReHNEcWN4bnVKQkxpN1dkTjRmY21fSV91OHZHMWxiTGJidUZTZjQ3Z3hHME1XaklDZEpHTlMzOFRGQ0NFR3JBVlRteXBJZXE2OGdxNW9mOW5aY3MzNHVSQ0NzSW0tRVJlWW04SnNDb1h3WXoybkVKTi1oOHhKTVBJNEpQN0pZVGtqX1d2dll0OGIyVDN1Y1pFaDVfR0ZFNlk?oc=5",
-      "summary": "Your SRE Agent just joined Microsoft Teams Microsoft Community Hub",
-      "published_at": "2026-12-07T15:38:36Z",
       "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -724,10 +724,10 @@
     {
       "category": "Salesforce",
       "source": "Salesforce Developers",
-      "title": "Code Extensions: Call Generative Models from Scripts and Functions",
+      "title": "Code Extensions: Call Generative Models from Scripts and Functions - Salesforce Developers",
       "url": "https://developer.salesforce.com/blogs/2026/12/code-extensions-call-generative-models-from-scripts-and-functions",
-      "summary": "Learn how to use generative model callouts in Data 360 code extension scripts and functions to enrich data, summarize support cases, and customize search index chunking. The post Code Extensions: Call Generativ…",
-      "published_at": "2026-12-03T16:00:41Z",
+      "summary": "Code Extensions: Call Generative Models from Scripts and Functions Salesforce Developers",
+      "published_at": "2026-12-03T08:00:00Z",
       "image_url": "https://d259t2jj6zp7qm.cloudfront.net/images/20261203070559/Generic-C-10-e1796310371501.png?w=1000",
       "video_url": "",
       "image_kind": "",
@@ -795,6 +795,18 @@
     },
     {
       "category": "Salesforce",
+      "source": "Google News · developer.salesforce.com",
+      "title": "Manufacturing Cloud Developer Guide - Salesforce Developers",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONGhhOUFBWjdvd3FrTXpSU2EwVVNtYXJxNWZNZHdDaFppYXQzNTFJNFJjR09xVWN2dWxqVERtZ08tM3l1WWhuWFZyc214MWFRM0ZHQmtzTWh4QTlFbERDTFIzZWVHV2JkUlp3SmxSc1owVkd0WEc1UXdCdWNVVVR2amFOaTFGbGpfLURvczRDUkdzaF8y?oc=5",
+      "summary": "Manufacturing Cloud Developer Guide Salesforce Developers",
+      "published_at": "2026-11-18T13:18:17Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
+    },
+    {
+      "category": "Salesforce",
       "source": "Salesforce Developers",
       "title": "Expose HXL Widgets to Slackbot with a Custom MCP Server",
       "url": "https://developer.salesforce.com/blogs/2026/11/expose-hxl-widgets-slackbot-custom-mcp-server",
@@ -852,18 +864,6 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/ec331c48523fda12.jpg"
-    },
-    {
-      "category": "Salesforce",
-      "source": "Google News · developer.salesforce.com",
-      "title": "cgcloud__Visit_Template__c - Salesforce Developers",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaDlNdkdyRTNOZ2lzdmlocUZJcEJWMW8ya1lQOWdfM2pjOWZMX1RnTHFNeXlnckZGc1A0U1k2bVFhczl6Q0FHVXBlWFdWYWZlVVFOOVpSMGNSM1I2MG9zWjNEVFlpZ1AzY19PT3duQ3pDMjEwb1dhQ20zVjhjNnRsUGVjSnBqc3FmdUpQZkR4ZTMxS1dpa0RDdV9xZld1RDA1MWVNOHdOZ3lXYmV0QW5id0NjTVo5TUU?oc=5",
-      "summary": "cgcloud__Visit_Template__c Salesforce Developers",
-      "published_at": "2026-11-08T11:55:10Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
     }
   ],
   "sources_ok": [
