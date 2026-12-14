@@ -1,29 +1,41 @@
 {
-  "updated_at": "2026-12-13T10:02:31Z",
+  "updated_at": "2026-12-14T01:59:23Z",
   "articles": [
+    {
+      "category": "Microsoft",
+      "source": "Google News · techcommunity.microsoft.com",
+      "title": "Addressing CVE-2026-105519: Upgrade guidance and Azure WAF mitigations - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPY2VDOUN1N2FYZzBaTzQ5Zmw0ZlFLUk9SR0JoVnNzLS1FWW9UcHExZjkwWTY1UWdFQTljSDZkYWFnbmdNc1VzLVh3ZlljY3ROcUt3a1QtdEtJSWlENk5NU3JkSHhKMEdYaEZNWXJCeGFvdnlrakItN2pVdndXaUNHajZmWDEwMkZ1RDNkb2U3RU9pYlRDajh0MHRhaW5XOC1LY1VfUTdxRmFOcDhvVGlHZkZxTGlDSzhYS2RCYm5wVHlXNjdnNGxmTjVyTFphdk96WGMtaXJyaVVMeEk?oc=5",
+      "summary": "Addressing CVE-2026-105519: Upgrade guidance and Azure WAF mitigations Microsoft Community Hub",
+      "published_at": "2026-12-14T00:34:14Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
+    },
     {
       "category": "AI",
       "source": "Google News · openai.com",
-      "title": "Set up and use your dot’s email | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOR2tta2ZfVm0yQkNxS2JDUEdLMFQ3dDhsNG9jbWwtdnFBUllCNnl2WXowcWpBM3R2MWZuN0NwYlBjSnNqemNzUlR0cmZnTGh4TkRsclFpdXZ1Ry13YThCZGtGdkZ2TjF2N1llT0NuNnUtZVNrLUVIOVNzcWJORXVhTQ?oc=5",
-      "summary": "Set up and use your dot’s email | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-13T09:59:23Z",
+      "title": "Elevated error rates in ChatGPT, Codex - OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9RRUszUkJPbFk5WEYwcHVjZjZzUGJxUHY2MWltMkRSel8yUDI1Y2dzUkVsZzlzczhmZmpfYXQ1YTRQS1pEd0ktc2Jaa3FIUXBQTDZQcUt5VU5GdTdBenFKdHU0YTF3ckg1OXZQbGVKVQ?oc=5",
+      "summary": "Elevated error rates in ChatGPT, Codex OpenAI",
+      "published_at": "2026-12-13T22:53:15Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Follow Up Boss plugin for ChatGPT - OpenAI",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85LWZXU2E4ZlN1VmhfcXV4cThhVWFzYk5fQ0MzTTBtM3ZycmdlY01ZTEZIbnh1NldTdHQxMjBkRmtwd2taNDZGNGVCaGdPMjV3cTFiUWNPZFhReGVrcmcxWA?oc=5",
-      "summary": "Follow Up Boss plugin for ChatGPT OpenAI",
-      "published_at": "2026-12-13T09:59:23Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
+      "category": "Tech",
+      "source": "Ars Technica",
+      "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
+      "url": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
+      "summary": "As \"Super El Niño” breaks records, an early-warning model can help detect disease.",
+      "published_at": "2026-12-13T12:05:14Z",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308813126-1152x648.jpg",
       "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/9f7e504c8d111482.jpg"
     },
     {
       "category": "AI",
@@ -31,23 +43,11 @@
       "title": "Analyze uploaded videos with Video Understanding | OpenAI Help Center - OpenAI Help Center",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNU2otU3JaVDc4SFNUNTNCbEdab2tWMXFuMXh0aF9EZDdCX01QZGViSWJYczM0ekg1dldpQ1RHREN6Z3FrSGZOUHJFRXNrWWpyTHRfMnZaTW1fZHpnU3VZcDQ3TVRnOWlIQWx0SFhEMjRtS0tQWTBJSVYxQ3dtSy0wdE1DeW5xWFgwcktSUlBkUUxwUHhfLVc0RQ?oc=5",
       "summary": "Analyze uploaded videos with Video Understanding | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-13T02:01:53Z",
+      "published_at": "2026-12-13T06:23:44Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
-    },
-    {
-      "category": "Zoom",
-      "source": "Google News · zoom.com",
-      "title": "欢迎来到 Zoom 社区！ - Zoom Community",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONUN0bWlGbTNsenFtVTRVUE1TYlpzM253dFFmd2hTMmZZenlkWjk1UlJZcFpHbzI0M2RZcWZsZjU3anVoNExPX2lOd3UycDI4UERHVjlLNXZnLURobkZmMFpDVzdnb2FNcGZ6cWYzWkdiY291eGRsQ0g4ZmpCUWZtT1haS0s5ZmdPOUFIVk8ybmFHTDJ4UnY4ZVZXZWZLaG4xeE9FNmtHSm9qaXpBT1Qtcm1hSm4?oc=5",
-      "summary": "欢迎来到 Zoom 社区！ Zoom Community",
-      "published_at": "2026-12-12T18:31:17Z",
-      "image_url": "https://zoom.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
     },
     {
       "category": "Tech",
@@ -88,10 +88,10 @@
     {
       "category": "AI",
       "source": "Google News · openai.com",
-      "title": "Analyze uploaded audio with Audio Understanding | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSWZFeG1nU1p2QTJxLUJFWjkyR1pYUm5Gb3RVVWxLMVAtaHRZemxVTU16Snh4YmtNRk83RU9EQU5oZ0hzYy1FMG9RZEdpamEwV2l6eGlMZnB0R1dLQjBqMDFfNjdtTEVkYVFoaFE4cm5EUXp4aWgxR2M2a0RXV3J1VWxBOEJnU2tESU1qc1MxVUhYVlQwOEg0?oc=5",
-      "summary": "Analyze uploaded audio with Audio Understanding | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-12T00:47:54Z",
+      "title": "Set up and use your dot’s email | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOR2tta2ZfVm0yQkNxS2JDUEdLMFQ3dDhsNG9jbWwtdnFBUllCNnl2WXowcWpBM3R2MWZuN0NwYlBjSnNqemNzUlR0cmZnTGh4TkRsclFpdXZ1Ry13YThCZGtGdkZ2TjF2N1llT0NuNnUtZVNrLUVIOVNzcWJORXVhTQ?oc=5",
+      "summary": "Set up and use your dot’s email | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-12-12T00:59:41Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -124,9 +124,9 @@
     {
       "category": "Tech",
       "source": "Ars Technica",
-      "title": "Discord is ditching Electron for a new Rust-based client",
+      "title": "Discord is ditching Electron for a new Rust-based client - Ars Technica",
       "url": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/",
-      "summary": "Discord Phoenix promises faster load times and a smaller memory footprint.",
+      "summary": "Discord is ditching Electron for a new Rust-based client Ars Technica",
       "published_at": "2026-12-11T22:24:07Z",
       "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Discord_Welcome_to_Phoenix.png",
       "video_url": "",
@@ -160,10 +160,10 @@
     {
       "category": "AI",
       "source": "Google News · openai.com",
-      "title": "Software Engineer, Workplace Systems - OpenAI",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPLW91Y0VoMWdtdHpXMnRYc3dUN0hwanJjZllpb0ViN0IzMGd3WUFONzlRQlNYME14M1lLeDBDV1E0VlVzTVR0N2dpN0FCR1VUdnI2WkRSczVLbEZyenFzSHYwNXhSOTZtR3lKT3RKdENqTUJWWmJ6NkEtcmk4ZVViT1lpcw?oc=5",
-      "summary": "Software Engineer, Workplace Systems OpenAI",
-      "published_at": "2026-12-11T20:43:58Z",
+      "title": "Introducing GPT‑6.3 Astra with Stronger coding, native audio and video understanding, and persistent mode - OpenAI Developer Community",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxORWZTYWFMdERZQXFwRXdCUThtYWhlZmUyOGhya0d4Q29iY0VmQXl1Q1BIWnNHTXhXemNvOXE5cERzQmFjQjdfMWJNcFpEd3IzVXF4SDJuT3FJbDZUTXA2WUdoeG43WEZzckhOdV95empwYnZzVk9EMjVOYS1qdkdUeVJlZ01wbmoxb1BZRWpyUHB0WDhaUWx4Y0wzLVFsNE81YjA2X2ZFczI4Zk1UNEZwNGpYN1NsdzV2NFpaZXl0dHAwM0VzMUNHMHhGUU1kTnQ1aDM0UC1JeXV0QQ?oc=5",
+      "summary": "Introducing GPT‑6.3 Astra with Stronger coding, native audio and video understanding, and persistent mode OpenAI Developer Community",
+      "published_at": "2026-12-11T20:30:16Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -172,10 +172,10 @@
     {
       "category": "AI",
       "source": "Google News · openai.com",
-      "title": "Introducing GPT‑6.3 Astra with Stronger coding, native audio and video understanding, and persistent mode - OpenAI Developer Community",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxORWZTYWFMdERZQXFwRXdCUThtYWhlZmUyOGhya0d4Q29iY0VmQXl1Q1BIWnNHTXhXemNvOXE5cERzQmFjQjdfMWJNcFpEd3IzVXF4SDJuT3FJbDZUTXA2WUdoeG43WEZzckhOdV95empwYnZzVk9EMjVOYS1qdkdUeVJlZ01wbmoxb1BZRWpyUHB0WDhaUWx4Y0wzLVFsNE81YjA2X2ZFczI4Zk1UNEZwNGpYN1NsdzV2NFpaZXl0dHAwM0VzMUNHMHhGUU1kTnQ1aDM0UC1JeXV0QQ?oc=5",
-      "summary": "Introducing GPT‑6.3 Astra with Stronger coding, native audio and video understanding, and persistent mode OpenAI Developer Community",
-      "published_at": "2026-12-11T20:30:16Z",
+      "title": "What OpenAI's marketing team has been cooking with AI - OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE93SHBJRmpEbXFSalRiV182dGdNclNyUXIxWWVkU1dOMklNaURGdmdjbnQ1ZFNkNVpOdnJ2d0hvRmRMS2MwNVA2NjNqZms1OThlNW8tMFhxNnJmV05EMWltMHhPRDFVYmVUdGcwNEtYTQ?oc=5",
+      "summary": "What OpenAI's marketing team has been cooking with AI OpenAI",
+      "published_at": "2026-12-11T20:19:01Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -220,10 +220,46 @@
     {
       "category": "AI",
       "source": "Google News · openai.com",
+      "title": "OpenAI showcase - Vesper House - OpenAI Developers",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5VQWsyeXRhWEVpYWdXR0VIQUxENHFzUGM0MjE5UDZqWERGUURMOXFSQ0lNZDZMMkNXeVRkRFNRMng2QzRhcWVyaUZZeFRvZlY5aHA1MUZFWEc4dzk1dXM4LQ?oc=5",
+      "summary": "OpenAI showcase - Vesper House OpenAI Developers",
+      "published_at": "2026-12-11T19:15:32Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
       "title": "OpenAI showcase - Métro Paris - OpenAI Developers",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBiTm93bVhmYlhNT25IYnJWZFhXbGVyZkhyTWJlY0J5SnZRdE50VlVjWDVDd1FxbVlEcmZGRFY0aGlBMDN3NjY0cTFKQ2NnTlNGejBNMDJiNl9LT2k2Nnlj?oc=5",
       "summary": "OpenAI showcase - Métro Paris OpenAI Developers",
       "published_at": "2026-12-11T19:15:32Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "OpenAI showcase - The Little Door - OpenAI Developers",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBocHhwMUNQVlY2bUlVNEdqYW9SSkI3dnNLTFlrWVQ3NlR1TXVVM2JYMlFxMDR4MUJ1ZXNLbU85ZG9JMXlTWHJKZXpoRVBXVnVmanBDOW9rSWpDMnF4eklQSkJ3Z0Q?oc=5",
+      "summary": "OpenAI showcase - The Little Door OpenAI Developers",
+      "published_at": "2026-12-11T19:15:32Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Videos - OpenAI Developers",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1FbWtna2ZVWGJheXpFemwtT2I4S1d2N2VNOWFjYldWeGR0djNLbkxQNmpfbERlNlYwWWtDWGNQcDFoVWMzbWNmNjEzZkNGX0dQcVVIWWExM1U?oc=5",
+      "summary": "Videos OpenAI Developers",
+      "published_at": "2026-12-11T19:15:16Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -255,18 +291,6 @@
     },
     {
       "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Audio understanding - OpenAI Developers",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9YYl9Ia19DWkdZYnpJQjgxQ2cyNnhiNHkteXBQc20yc01SZ2NtQ3dqU1U0Umg0NE1sd25qOXZfR0t3bzZ5UXA4c3d4a1RGM2wyYXZBRXg2eTJUaGR2ZTlEVXltc09aNW1Pbnc4VXFkSTdfSlk?oc=5",
-      "summary": "Audio understanding OpenAI Developers",
-      "published_at": "2026-12-11T19:02:36Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
-    },
-    {
-      "category": "AI",
       "source": "OpenAI News",
       "title": "Introducing GPT‑6.3 Astra - OpenAI",
       "url": "https://openai.com/index/introducing-gpt-6-3-astra",
@@ -276,18 +300,6 @@
       "video_url": "",
       "image_kind": "article",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b378055c62b75f41.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Video understanding - OpenAI Developers",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBUZldSY0dfWHhqLUpFSzdGbGZ4QkxFLXRfa1p2NWtqcE5Ea09xekpKZEZBYVVERk1scFE5Y05VRUhRNXlwQVhaVVYybG10TjNLbEFhT0ZNQnpiZGR2XzlzU1Q1eF84d1J5TnhQZW9kNGc0YzZ1ODFCM25icw?oc=5",
-      "summary": "Video understanding OpenAI Developers",
-      "published_at": "2026-12-11T19:00:51Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
       "category": "Tech",
@@ -300,18 +312,6 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/0c1e56cf4dc3e152.jpg"
-    },
-    {
-      "category": "Tech",
-      "source": "Ars Technica",
-      "title": "Why I didn’t miss CarPlay while driving the Rivian R2",
-      "url": "https://arstechnica.com/cars/2026/12/why-i-didnt-miss-carplay-while-driving-the-rivian-r2/",
-      "summary": "Rivian’s UI/UX impresses me, but life without CarPlay may have a cost.",
-      "published_at": "2026-12-11T18:13:47Z",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/2027-Rivian-R2-23-of-30-1152x648-1797007525.jpg",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/763e1ac23e55b71c.jpg"
     },
     {
       "category": "Zoom",
@@ -374,16 +374,16 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/28847752bcac0952.jpg"
     },
     {
-      "category": "Microsoft",
-      "source": "Google News · techcommunity.microsoft.com",
-      "title": "Addressing CVE-2026-105519: Upgrade guidance and Azure WAF mitigations - Microsoft Community Hub",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPY2VDOUN1N2FYZzBaTzQ5Zmw0ZlFLUk9SR0JoVnNzLS1FWW9UcHExZjkwWTY1UWdFQTljSDZkYWFnbmdNc1VzLVh3ZlljY3ROcUt3a1QtdEtJSWlENk5NU3JkSHhKMEdYaEZNWXJCeGFvdnlrakItN2pVdndXaUNHajZmWDEwMkZ1RDNkb2U3RU9pYlRDajh0MHRhaW5XOC1LY1VfUTdxRmFOcDhvVGlHZkZxTGlDSzhYS2RCYm5wVHlXNjdnNGxmTjVyTFphdk96WGMtaXJyaVVMeEk?oc=5",
-      "summary": "Addressing CVE-2026-105519: Upgrade guidance and Azure WAF mitigations Microsoft Community Hub",
-      "published_at": "2026-12-10T23:50:41Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
+      "category": "Zoom",
+      "source": "Google News · zoom.com",
+      "title": "Official Zoom Support | Help Center - Zoom",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeUhjckdsM0hMbVJ5R1NjQUlfRlA3UWFZWEhaaENxN3pwZWxjZlZTeFJPTFZGaC11WUxyWEtubnRMZjFiQ0JacXJaRldUaVo4cmFSM0hVT3lGQ1JKRUtMSWJaM0hWSS1oSmpsLTNBTEZQYmVrMFBIR05MSkkyMXlQTDVNN29WeEl1cXZ0Mjh1b09NYmxmS0dqc3NvSVVyTnlCRlo4eWNvQU1fMklfcVBUQldXa3BFZ0hS?oc=5",
+      "summary": "Official Zoom Support | Help Center Zoom",
+      "published_at": "2026-12-10T22:39:48Z",
+      "image_url": "https://zoom.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
     },
     {
       "category": "Zoom",
@@ -434,16 +434,16 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
     },
     {
-      "category": "Zoom",
-      "source": "Zoom Blog",
-      "title": "Why Your CX Strategy Keeps Failing (It's Not a Strategy) - CX Podcast",
-      "url": "https://www.zoom.com/en/blog/zoom-in-on-cx-season01-episode-05/",
-      "summary": "Most CX teams are still treating customer experience like a project instead of a culture — and it's costing them. In this episode of Zoom in on CX, Ben Neo sits down with Katie Stabler, founder of Cultivate and…",
-      "published_at": "2026-12-10T14:00:00Z",
-      "image_url": "https://media.zoom.com/images/assets/EP5+Katie+Stabler+_+LP.webp/Zz0wYjYyNGU2Y2Q5ZTcxMWYxYTQ5ODNhYzU2ZGFjYWFmYQ==",
+      "category": "Microsoft",
+      "source": "Google News · techcommunity.microsoft.com",
+      "title": "Microsoft Copilot Connectors Update: November 2026 - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeTVuM1poQ0NNWmo0R2JNM1FQX1JSdkhZbUZrbTJyV0Yzekp0MDVLMnFIOERfd2pTTFZUb29BSDhNSWRlZl9ockNNRHJYcHVMWlk5dUY3QVFkU0J2MnBkRU1RbVBHd1d3eWljcF9RZWthZWRXdnRuQTB2YU1jRDhpZE5DX3ktSkRJOFgtSzhxZnpyUzJVUGRySnJHdy0zUEpPMmhaaEE2bC1TVm5rZ1pVQ2ZPMlNWV2JjXzZOckFB?oc=5",
+      "summary": "Microsoft Copilot Connectors Update: November 2026 Microsoft Community Hub",
+      "published_at": "2026-12-10T16:41:23Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
       "video_url": "",
-      "image_kind": "article",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/0c6e593550c508df.jpg"
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
     },
     {
       "category": "Microsoft",
@@ -456,6 +456,18 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
+    },
+    {
+      "category": "Zoom",
+      "source": "Zoom Blog",
+      "title": "Why Your CX Strategy Keeps Failing (It's Not a Strategy) - CX Podcast",
+      "url": "https://www.zoom.com/en/blog/zoom-in-on-cx-season01-episode-05/",
+      "summary": "Most CX teams are still treating customer experience like a project instead of a culture — and it's costing them. In this episode of Zoom in on CX, Ben Neo sits down with Katie Stabler, founder of Cultivate and…",
+      "published_at": "2026-12-10T14:00:00Z",
+      "image_url": "https://media.zoom.com/images/assets/EP5+Katie+Stabler+_+LP.webp/Zz0wYjYyNGU2Y2Q5ZTcxMWYxYTQ5ODNhYzU2ZGFjYWFmYQ==",
+      "video_url": "",
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/0c6e593550c508df.jpg"
     },
     {
       "category": "Business Analysis",
@@ -624,18 +636,6 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/1d7b8bf5c4c043d9.jpg"
-    },
-    {
-      "category": "Microsoft",
-      "source": "Google News · techcommunity.microsoft.com",
-      "title": "What's New in Microsoft EDU - December 2026 - Microsoft Community Hub",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSlFnNmRFWW9ZQ0hJcW00Q1FkSHdSTHMzTWlXQ3Rad1FraEdQNTBoa0dqbFA5S2duUjFranhCNDFxQ2pSdWNyUDd6WlJSQXFjelQyU1daQ1ZBNkZsZjl2QldQdkdJMkZ0UXZOYTBrM2NVVmduclNidy1SLWdFQnBWaG1OU2hFa2loS2kyV3MyOU5sRXVIM3JXb1pFRXBGV1ZnYWVtTFg4Nkc?oc=5",
-      "summary": "What's New in Microsoft EDU - December 2026 Microsoft Community Hub",
-      "published_at": "2026-12-08T14:45:44Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
     },
     {
       "category": "Microsoft",
@@ -820,10 +820,10 @@
     {
       "category": "Salesforce",
       "source": "Salesforce Developers",
-      "title": "How HXL Widgets Render in Agentforce and MCP Clients",
+      "title": "How HXL Widgets Render in Agentforce and MCP Clients - Salesforce Developers",
       "url": "https://developer.salesforce.com/blogs/2026/11/how-hxl-widgets-render-in-agentforce-and-mcp-clients",
-      "summary": "Learn how Headless Experience Layer (HXL) widgets render in Agentforce and MCP clients like Claude and ChatGPT. Explore both rendering workflows and discover how to troubleshoot when widgets don't appear. The p…",
-      "published_at": "2026-11-12T16:00:43Z",
+      "summary": "How HXL Widgets Render in Agentforce and MCP Clients Salesforce Developers",
+      "published_at": "2026-11-12T08:00:00Z",
       "image_url": "https://d259t2jj6zp7qm.cloudfront.net/images/20261111111801/SingleHeadshot-14-e1794424697863.png?w=1000",
       "video_url": "",
       "image_kind": "",
