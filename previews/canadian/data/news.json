@@ -1,17 +1,65 @@
 {
-  "updated_at": "2026-12-16T07:00:37Z",
+  "updated_at": "2026-12-16T18:03:58Z",
   "articles": [
+    {
+      "category": "Tech",
+      "source": "Ars Technica",
+      "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+      "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+      "summary": "FTC gets Google to cave to parents’ demands on AI search in schools.",
+      "published_at": "2026-12-16T17:49:10Z",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Win-win-1152x648.jpeg",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/1bd8989a3785962f.jpg"
+    },
+    {
+      "category": "Microsoft",
+      "source": "Microsoft Tech Community",
+      "title": "How to Build the Enterprise Learning Loop",
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-365-blog/how-to-build-the-enterprise-learning-loop/ba-p/4582543",
+      "summary": "Executive summary: the learning loop is the advantage Most enterprises still build agents as isolated applications. They choose a model, write instructions, connect data and tools, launch, and then patch the vi…",
+      "published_at": "2026-12-16T17:00:00Z",
+      "image_url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS00NTgyNTQzLWFMNDNoVw?revision=3",
+      "video_url": "",
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/cbe0db9ac5ab32ab.jpg"
+    },
     {
       "category": "Microsoft",
       "source": "Google News · techcommunity.microsoft.com",
       "title": "Ask Microsoft Security: Defending against ARTEX and AI-powered attacks - Microsoft Community Hub",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbERHRUk5ZkxGTC1tN3dkZUgtTmNOUmdzYjNpQ05iYWs1TXFRcGlmbVFLdERqTHBkS19fa1NwT3RHUTZ0ckFLZzBDcWRrMHc5d1M0NHJLRzYzVFBvSzc0Nk9HaVRRQlJ3X01LbEhDMnhTNjdEc0tuMHI5cFdjc2MxakxrcFNZNHFDUzBJYjVaSHFpVzY3Vlg4V0szcktpSEk2a2xWck1aY3Q0OHVmbmZhaWJkX2hvaXFPRm41WEgtLUdINF9DWEhLVjhJTVBKMXNxUXBEcmxULWlyM08xZ3c?oc=5",
       "summary": "Ask Microsoft Security: Defending against ARTEX and AI-powered attacks Microsoft Community Hub",
-      "published_at": "2026-12-16T06:40:13Z",
+      "published_at": "2026-12-16T15:49:02Z",
       "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
+    },
+    {
+      "category": "Tech",
+      "source": "Ars Technica",
+      "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
+      "url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
+      "summary": "US president offered to export more semiconductors despite scrutiny over Nvidia scandal.",
+      "published_at": "2026-12-16T15:14:56Z",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2309936432-1152x648.jpg",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/ea537ae9a13d17b8.jpg"
+    },
+    {
+      "category": "Tech",
+      "source": "Ars Technica",
+      "title": "Everyone's pivoting to military space—except this deep space startup",
+      "url": "https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/",
+      "summary": "Can one build a profitable space company whose primary purpose is space exploration?",
+      "published_at": "2026-12-16T14:43:16Z",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lore_Mars-1_flyby_highres2-1152x648.jpeg",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/ab37d676e8101365.jpg"
     },
     {
       "category": "AI",
@@ -19,11 +67,35 @@
       "title": "Bringing Chat and Work together in ChatGPT | OpenAI Help Center - OpenAI Help Center",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYzBXNXM5OXgycHIwQ3oxeTZJckZmOWRkYjlrb1ZZbDZ3QXJHUkdBbnNyZnVMZXB1WWQwSmdBZEZoMi1IR2lVaHI2TG1oQVFuOV9JTFpJZFlZN2dTcTlFbDJjcnFhU1RBQ3g3LVJIMTM4cjlCRHI1Z1BmX1BnckFiSGV4T0tFNElFaU96T0xLZkE?oc=5",
       "summary": "Bringing Chat and Work together in ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-16T05:30:23Z",
+      "published_at": "2026-12-16T14:34:38Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
+    {
+      "category": "Zoom",
+      "source": "Google News · zoom.com",
+      "title": "Best way to use Zoom meeting transcripts in a RAG-based search assistant? - Zoom Community",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSXBMNk5ncUQ4TnptUHdkNHNib2hRaVgzN2hxc19mSEoyM1p4ZUpVdWNXdDJFSmFNc2tyODFzWmFjT2ZRZktoRnIyZjdPUmFBYkpuX1lkelluYlE0VWM3ekVteHpOTUhyTnRkZko2LWV5RWVxdDZpak5DNHI4aUZuX2RpZWVhMGhWQnNnaTZ3aW9nc1g3dDZVdU1BanNmQ0lsN25pejByZnNmTXNLTWdObVdDaGprMWQ0bkNTNERKbw?oc=5",
+      "summary": "Best way to use Zoom meeting transcripts in a RAG-based search assistant? Zoom Community",
+      "published_at": "2026-12-16T12:57:53Z",
+      "image_url": "https://zoom.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
+    },
+    {
+      "category": "Tech",
+      "source": "Ars Technica",
+      "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him. - Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+      "summary": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him. Ars Technica",
+      "published_at": "2026-12-16T12:15:53Z",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/gavel-circuit-1152x648.jpg",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/d477fbc49ba81e75.jpg"
     },
     {
       "category": "Salesforce",
@@ -40,14 +112,74 @@
     {
       "category": "AI",
       "source": "Google News · openai.com",
-      "title": "Using Skydive on your Mac | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9OclVTVFk2YzlCODNnVGxKMmctQzNlUlZ0bHRzVVRBNzJyazdwbEVTVi14UGo1aFUwS1B6X3NyWGNnSENoZXgtU3k2cWpmT3VZQnR2LXhUdWJCbnpzTm5rbFlTa3QtZWp2SXBNQXNrc2d0ZmhwSGhWYUFn?oc=5",
-      "summary": "Using Skydive on your Mac | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-16T02:55:20Z",
+      "title": "Possible unverbalized collusion in confession monitors - OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTVVvTkVlZlhwaF9JTl9Wc3JyaXJxRUk1RU5tMzFCNjJUbUJoMV9zQS15dUw0cC1reHExS2YwNUladHpyVG9PZWs0ZWhQZG94Z05HdkNGZzduelB2a2M2V09WMHVaOFRXbXM3OWNSOFNxNHBZdy1yY2c1T3Jfb1pQdzBLY1FoQk1tdkhpMjZiTkY1dklZdUxhVDFNRHFYYmRaaVFyTThwb0YzakNBTUdiRWln?oc=5",
+      "summary": "Possible unverbalized collusion in confession monitors OpenAI",
+      "published_at": "2026-12-16T04:09:05Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
+    {
+      "category": "Microsoft",
+      "source": "Google News · techcommunity.microsoft.com",
+      "title": "GPT-6.3 Astra is broadly available in Microsoft Foundry - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaXNxdnJZbW56SXBzV3Fqc0N4VFBQaS1FYVd2S1g0bVlPaHFneHlXX0pfbEhaSnpBRnc3SWJtdmRfeWxWTkdwYXRoUFZDdzFBQXFyMTFqLUxSdDBCYlZEVF9qbkVyNUVhNU1zWktFQS0wb1NBWWN1aW9oeDZ1MHg0VUdsLTUtaWZwSmt0SG84TVBnOG5rMnVCY1d0ZFl6UlVmdVFqYTdSQ2NWYWg3OFBiR0VpMkJLeDFWNGRXU3pnT3czQkpn?oc=5",
+      "summary": "GPT-6.3 Astra is broadly available in Microsoft Foundry Microsoft Community Hub",
+      "published_at": "2026-12-16T04:04:06Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Using Skydive on your Mac | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9OclVTVFk2YzlCODNnVGxKMmctQzNlUlZ0bHRzVVRBNzJyazdwbEVTVi14UGo1aFUwS1B6X3NyWGNnSENoZXgtU3k2cWpmT3VZQnR2LXhUdWJCbnpzTm5rbFlTa3QtZWp2SXBNQXNrc2d0ZmhwSGhWYUFn?oc=5",
+      "summary": "Using Skydive on your Mac | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-12-16T02:44:23Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
+    {
+      "category": "Salesforce",
+      "source": "Google News · developer.salesforce.com",
+      "title": "Hosted MCP Servers - Salesforce Developers",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZWdTa2JXWDdkMFhOaUU2ODBkdXRtdXlmblZMc3p4UzhhYTk1VnVqNXNJVWZUZmx4aFZwdlhmTTNnU1pPNDlGS0V3dWFmRlFBanlmMEh2SXJob3BYYUJsWk1jY005S05mcE96eTJybmtsaHJUTVFTUF9qcmhrQ1JaUWJzM29pSzViZzhWSHFmZTc4UjkwNUg0dTBSSmRPbnM?oc=5",
+      "summary": "Hosted MCP Servers Salesforce Developers",
+      "published_at": "2026-12-16T01:27:18Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "OpenAI News",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "published_at": "2026-12-16T00:00:00Z",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/7a167cvwcnjPwXHAPjX8h3/8af485d502f7687f26be2e80ff4f416f/Deutsche-Telekom-Option-A-SEO-review-v3.png?w=1600&h=900&fit=fill",
+      "video_url": "",
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/0b48479032008f8c.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "OpenAI News",
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+      "published_at": "2026-12-16T00:00:00Z",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/7omwz5toXEEIoR80XCUdPR/10f86cf2d5f268d2e521761b6064b08b/Brex-Focus-SEO.png?w=1600&h=900&fit=fill",
+      "video_url": "",
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/d64201fa2993679b.jpg"
     },
     {
       "category": "Tech",
@@ -72,6 +204,18 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Please preserve legacy Read Aloud as a permanent option - OpenAI Developer Community",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTzNYRlIxYVNvTXVJc0Z1V3RZZ1pIanN5aFVaMmc3ZEpQMmlCbHV0b2NFWmQtMTVnNFFDS3lMVVZaUmVWNzVWUHlaVV9SUXlNUmhIdjhwa0lhcXBVU3N4M0VFeS1KaV8xQXFEMEh1dVlOOWJuS293QW5FbVNFdXNWR05VWS1Udkt5OGFMQ0lnOERGU1pRWFVfcEVB?oc=5",
+      "summary": "Please preserve legacy Read Aloud as a permanent option OpenAI Developer Community",
+      "published_at": "2026-12-15T22:01:04Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
       "category": "Microsoft",
@@ -182,11 +326,23 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
     },
     {
+      "category": "Microsoft",
+      "source": "Google News · techcommunity.microsoft.com",
+      "title": "What's new in Microsoft Entra PIM: just-in-time access for the teams around you - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPSmFuU1lVQ05SNUxTSEs3dDl5ajFMOFJsUWgxTURjcGk1U21sLWc3bEFGTjVzWmNHaXdJZGNDZVRIMUpabmhQZ0w1Z3pSN29IQ241cmpxZ3E2ZHFiS29Gb2pIOTBlVFRGVU0yZFdLMDN2TkV4OUxKZEVXZElhRTFOckJ2azI5Z3owaXNBSEpYYWU2OW92T3BiNXpFZEJVLUlFUVJnYjdxSkJCZzVoQmRMNktMejBZb3ZzcGRCTzhtMWtkUmoxaVh3SmY2N2hZb0FTWk9xWkp1NWt0dG1GeTFqbw?oc=5",
+      "summary": "What's new in Microsoft Entra PIM: just-in-time access for the teams around you Microsoft Community Hub",
+      "published_at": "2026-12-15T18:01:53Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
+    },
+    {
       "category": "Tech",
       "source": "Ars Technica",
-      "title": "Google announces Lyria 4 music AI with more \"creative control\"",
+      "title": "Google announces Lyria 4 music AI with more \"creative control\" - Ars Technica",
       "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
-      "summary": "The DeepMind team believes Lyria 4 can be an element of your creative expression.",
+      "summary": "Google announces Lyria 4 music AI with more \"creative control\" Ars Technica",
       "published_at": "2026-12-15T18:00:31Z",
       "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lyria-4-Flow-Music-copy-1152x648.jpg",
       "video_url": "",
@@ -254,18 +410,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c666ccbddc790e9e.jpg"
     },
     {
-      "category": "Tech",
-      "source": "Ars Technica",
-      "title": "A majestic Aslan is front and center in new Magician's Nephew trailer",
-      "url": "https://arstechnica.com/culture/2026/12/a-majestic-aslan-is-front-and-center-in-new-magicians-nephew-trailer/",
-      "summary": "\"Once upon a time, long before the wardrobe, there was a lion who sang a world to life.\"",
-      "published_at": "2026-12-15T14:32:10Z",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/narnia1-1152x648.jpg",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/636f8bc4877b21b0.jpg"
-    },
-    {
       "category": "Salesforce",
       "source": "Google News · developer.salesforce.com",
       "title": "Salesforce Headless 360 MCP Server (Beta) - Salesforce Developers",
@@ -288,30 +432,6 @@
       "video_url": "",
       "image_kind": "article",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/d360dad91ae4829a.jpg"
-    },
-    {
-      "category": "Tech",
-      "source": "Ars Technica",
-      "title": "Ars is looking to hire a senior AI reporter—apply if that’s you! - Ars Technica",
-      "url": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/",
-      "summary": "Ars is looking to hire a senior AI reporter—apply if that’s you! Ars Technica",
-      "published_at": "2026-12-15T13:30:27Z",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2024/11/ars-subscriber-typewriter-1152x648.jpg",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/a8f10853d92e5433.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Elevated errors with Responses API background mode - OpenAI",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1zZnpVeTV6U1dLa3dPN1ZaYkh4Q0VMcHJJRTF4X21BOXhFMmhialo0WEtZYnRDSzZzTS1uU2tRX2RQNHBsc3BKZ3BnNXhzdVA1UGZrcDZheGVtVmc0UTUwVTlLY2dEZGZoMXctcmM5cw?oc=5",
-      "summary": "Elevated errors with Responses API background mode OpenAI",
-      "published_at": "2026-12-15T10:42:39Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
       "category": "Business Analysis",
@@ -386,54 +506,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/efcdaa9736ba73e9.jpg"
     },
     {
-      "category": "Salesforce",
-      "source": "Google News · developer.salesforce.com",
-      "title": "Settings - Salesforce Developers",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTnJoMVVJc19idkotVUVDMDJlbnN2dkE5QW5QazV4NW5OZ3F4REFETkp1cDVma3M0LUlBOGxka2NsZ0lzX05NalhSbW5xQ2t5RTlSRC03dFFQS2VJUmdPWmJSSnVodmJ5VXdqYmRiZW16cTdRR01EVW9laExNdUZlZTIwVmNrUlZ6N0dFN1ljbXJ3dTU4X1A4SlRfZDc5UVZ0RkE?oc=5",
-      "summary": "Settings Salesforce Developers",
-      "published_at": "2026-12-15T04:08:28Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Support for ChatGPT Work and Codex usage on personal plans - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZTRBRHkybTc5NEJFWUo0YVc0MjQwWEN2MGFiajdBZER3SGRjM0JVdzZFVlJxempXOGZCZklqNE11TnVNMWhsSmlrVmNYVTVQRTNmampXN0lmd19xTmtvY1VtV0gyS0wwajNPLUtlclcxdERJZ2E3bk5TSGlPVmNUNVdfXy1vdnV1cWV0dUpweVFyU1p3V2xwaWdRQW9fbmZPYmRQLTBn?oc=5",
-      "summary": "Support for ChatGPT Work and Codex usage on personal plans OpenAI Help Center",
-      "published_at": "2026-12-15T01:09:17Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Delays opening and sharing files in ChatGPT - OpenAI",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9pRm9WaEJlTVBVMWJuemlfSWRKN05KcldpaHNvb0VTdFdZdE9VUmxSSTBCZ01kODltU3pINlJDbnFGVjV3ZDZ4MUFJV0E2cUxTSl9SMVNOQlkxTTZnT0hpNGtkcXVGWlg3dkIxeVFfQQ?oc=5",
-      "summary": "Delays opening and sharing files in ChatGPT OpenAI",
-      "published_at": "2026-12-14T23:28:32Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "OpenAI News",
-      "title": "Preserving human understanding in the age of superintelligence - OpenAI",
-      "url": "https://openai.com/index/preserving-human-understanding",
-      "summary": "Preserving human understanding in the age of superintelligence OpenAI",
-      "published_at": "2026-12-14T23:04:01Z",
-      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/5hNEV9qo2B6yt59RS3AYGq/1d0ce408f0ac9c8bab9de60362c1344b/preserving-human-understanding-social.png?w=1600&h=900&fit=fill",
-      "video_url": "",
-      "image_kind": "article",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/bc211c9f757b2757.jpg"
-    },
-    {
       "category": "Microsoft",
       "source": "Google News · techcommunity.microsoft.com",
       "title": "Containment and Recovery Operation Guidance in the Fight Against Agentic Intrusions - Microsoft Community Hub",
@@ -444,30 +516,6 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
-    },
-    {
-      "category": "Tech",
-      "source": "Ars Technica",
-      "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered - Ars Technica",
-      "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
-      "summary": "One of the most critical Windows vulnerabilities ever keeps getting hammered Ars Technica",
-      "published_at": "2026-12-14T21:38:06Z",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2023/09/code-vulnerability-security-1000x648.jpg",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/5dc76892d67d5a24.jpg"
-    },
-    {
-      "category": "Tech",
-      "source": "Ars Technica",
-      "title": "SpaceX’s next Starship flight will shut main engines down 1 second earlier - Ars Technica",
-      "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
-      "summary": "SpaceX’s next Starship flight will shut main engines down 1 second earlier Ars Technica",
-      "published_at": "2026-12-14T21:28:02Z",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2305018954-1024x648.jpg",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/a4c3de21ffb12cae.jpg"
     },
     {
       "category": "Microsoft",
@@ -496,6 +544,18 @@
     {
       "category": "Zoom",
       "source": "Google News · zoom.com",
+      "title": "Solution - Zoom Community",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5CWlpBZUF1dGN6UWNIaDhuNGpiMlJ4dDd4cFgxcnFmaUM3QS13dGxvZTByR0dHMi1FamZrWW1WeERWWjBkV1c4SFFmZ3lLTXJYM1NPb3BOdENPMHIwcmcyV2NLcVN2U3Q3QUZIWnBRaWNWM0d1?oc=5",
+      "summary": "Solution Zoom Community",
+      "published_at": "2026-12-14T13:03:21Z",
+      "image_url": "https://zoom.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
+    },
+    {
+      "category": "Zoom",
+      "source": "Google News · zoom.com",
       "title": "Community - Zoom Community",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRUlqZThxU1EwU2ZvcndwNTY4RmZoVDV0elhVdkRWUHp0SVZKYW50c2pUZi1hZkhUSzByS3V4MXZYclVRUnZqMGlTM1Y4S2NNNVNMUHcxVzg0SmQ2c002RGh5UFN3a052YjBuWElvZnAzQ0lKQURqT2t2ano4bXhJTUJmUjItdkFaTmJzYm1TcFpQS3UtclFMd0ZmU1FKaWpqLWE2UUJn?oc=5",
       "summary": "Community Zoom Community",
@@ -508,18 +568,6 @@
     {
       "category": "Microsoft",
       "source": "Google News · techcommunity.microsoft.com",
-      "title": "Addressing CVE-2026-105519: Upgrade guidance and Azure WAF mitigations - Microsoft Community Hub",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPY2VDOUN1N2FYZzBaTzQ5Zmw0ZlFLUk9SR0JoVnNzLS1FWW9UcHExZjkwWTY1UWdFQTljSDZkYWFnbmdNc1VzLVh3ZlljY3ROcUt3a1QtdEtJSWlENk5NU3JkSHhKMEdYaEZNWXJCeGFvdnlrakItN2pVdndXaUNHajZmWDEwMkZ1RDNkb2U3RU9pYlRDajh0MHRhaW5XOC1LY1VfUTdxRmFOcDhvVGlHZkZxTGlDSzhYS2RCYm5wVHlXNjdnNGxmTjVyTFphdk96WGMtaXJyaVVMeEk?oc=5",
-      "summary": "Addressing CVE-2026-105519: Upgrade guidance and Azure WAF mitigations Microsoft Community Hub",
-      "published_at": "2026-12-13T08:00:00Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
-    },
-    {
-      "category": "Microsoft",
-      "source": "Google News · techcommunity.microsoft.com",
       "title": "Microsoft Cybersecurity Reference Architectures (MCRA) - Microsoft Community Hub",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWi1oRGd6RHotTkt0UEtvRXRmLXdLTTJEZXVuQmdZck83Y3pYcm4xeEdKazJuWUU1V2V1Ym9EeDJ0a1lmYTVoQ3ZGOG0tMTV5eEpsNnB3dWdJdGZpNEFIYk1SR1Zad3ptTzFhTXVNUGRibWRJM0NBU0xfa0drRkQ1RDFHY2FpVmJtUnRtT25sc0pSakt5WnlraE90blpIcFJSTFRTdlZoN3hvQXNJUGxHdnFDc3p6em5SVzZIeWduMV85NlU?oc=5",
       "summary": "Microsoft Cybersecurity Reference Architectures (MCRA) Microsoft Community Hub",
@@ -528,6 +576,18 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
+    },
+    {
+      "category": "Zoom",
+      "source": "Google News · zoom.com",
+      "title": "Official Zoom Support | Help Center - Zoom",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPaW1vOEJSSjRCdEtoOVU3THVLeUZQa3hYSEFFclY2R1ZvTHNBNkZEWktBUm01MFNUeTRiNTBCUEtnbUFrMmRqVEp2Qjh4YTgzRk1WbkJCZHktbkxTZ3Etcm4zUFRLR1JneHVseVJ4cms5MDJiend3WjFfN1ZGRlBQWWtEMS1rVmtBLXgyUnJiTkVDNjVHQzZveXZtejhPM0RfeG5tV2pBTWlBLTgxdm9tLXU3SzUzY0xjcFoxa1ktMC13Q1Q5N0l3QThsQkVJNUFQQVVvMzFKdXgwTUZ6Qzdnc0NSVnZYa0RuQnpiZ29yN0dmVXpobGpxZ1dyVHhua1BESkdUd1d3?oc=5",
+      "summary": "Official Zoom Support | Help Center Zoom",
+      "published_at": "2026-12-12T02:57:36Z",
+      "image_url": "https://zoom.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
     },
     {
       "category": "Business Analysis",
@@ -590,42 +650,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
     },
     {
-      "category": "Zoom",
-      "source": "Google News · zoom.com",
-      "title": "Project Launch Plan - Zoom",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUUZ4b3VsSFpJXzJIYTljZS03M3VXdExNaHA3VWk2cjJ1N2JXR2xERTh6Z1luOS1kNS1iZ0VzXzBXekl5RVQ2c1lnYjdpSTFBMDdiV004ZGdnM1luSmNMSVNNTHg5ckRpZVRQMk9VdkVFeW16ME1sc01vcXNVLUhKMHBZV0JjQWlNM2VSc2NMNjYweldtZllNRGNHbEtEZXc?oc=5",
-      "summary": "Project Launch Plan Zoom",
-      "published_at": "2026-12-11T10:07:35Z",
-      "image_url": "https://zoom.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
-    },
-    {
-      "category": "Microsoft",
-      "source": "Google News · techcommunity.microsoft.com",
-      "title": "Enhanced data sanitization in Windows - Windows IT Pro Blog - Microsoft Community Hub",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRmNjMnhyM2hkWDBXb0twaHR4NGJvcmlCeXoxdmlUMVRKRG85anpfbTMtaU95aFpYanNUU3AxblpUQTBsOUNnNDdkaW4wdkdkeXFrX2JhUEJVbVF1dk44Y2hpbmY4VWhxZ3Y1d09UNUR3YVdpd1FhaXczTElqcWlGVzhPWjRYMFFfS2I4Y2FYZ05HRFJYZ0pSLTdIYkFsdkQ1T3M0eEJnNkU?oc=5",
-      "summary": "Enhanced data sanitization in Windows - Windows IT Pro Blog Microsoft Community Hub",
-      "published_at": "2026-12-11T08:00:00Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
-    },
-    {
-      "category": "Microsoft",
-      "source": "Google News · techcommunity.microsoft.com",
-      "title": "Plugin for Microsoft Foundry is now generally available in the GitHub Copilot app - Microsoft Community Hub",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPeC1EY0lWWHhDZUdpWlR3VW5aaW9NS05wdDZ0NFl4SWY4amFWb2tjZktXcVBoa0h6RkZCbFBjLTFNcDJxTFV0ZjE0UEx3QVVfaDh6MlhicUxhNXIzMEZhRzhxNGhjUGYtYWE2LVI3QUFkc0lTNFZZTWt3NlhDZGdtUnBvWG84cW9ZSk5IbjRmRW1FQ1pPQU8xRnhPcGZEVnBGbXdwQm5SZE5VdUgwNDM2M1JqQ21GbXI4SHBnQmdkaGhBeDZiNlVNc2NMbklvS0JmLWhDQWU0SmVPVl9jbEltV1BaUjlMZw?oc=5",
-      "summary": "Plugin for Microsoft Foundry is now generally available in the GitHub Copilot app Microsoft Community Hub",
-      "published_at": "2026-12-11T08:00:00Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
-    },
-    {
       "category": "Business Analysis",
       "source": "Adaptive US",
       "title": "AI in Business Analysis: A Fad—or Here to Stay?",
@@ -663,18 +687,6 @@
     },
     {
       "category": "Zoom",
-      "source": "Google News · zoom.com",
-      "title": "Official Zoom Support | Help Center - Zoom",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeUhjckdsM0hMbVJ5R1NjQUlfRlA3UWFZWEhaaENxN3pwZWxjZlZTeFJPTFZGaC11WUxyWEtubnRMZjFiQ0JacXJaRldUaVo4cmFSM0hVT3lGQ1JKRUtMSWJaM0hWSS1oSmpsLTNBTEZQYmVrMFBIR05MSkkyMXlQTDVNN29WeEl1cXZ0Mjh1b09NYmxmS0dqc3NvSVVyTnlCRlo4eWNvQU1fMklfcVBUQldXa3BFZ0hS?oc=5",
-      "summary": "Official Zoom Support | Help Center Zoom",
-      "published_at": "2026-12-10T22:39:48Z",
-      "image_url": "https://zoom.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
-    },
-    {
-      "category": "Zoom",
       "source": "Zoom Blog",
       "title": "Webinar program 2027: 11 things marketers should know",
       "url": "https://www.zoom.com/en/blog/webinar-program-planning-tips/",
@@ -684,18 +696,6 @@
       "video_url": "",
       "image_kind": "article",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/eb08409e0fac0f10.jpg"
-    },
-    {
-      "category": "Zoom",
-      "source": "Zoom Blog",
-      "title": "Customer experience trends 2027: balancing AI with human connection",
-      "url": "https://www.zoom.com/en/blog/customer-experience-trends-2027/",
-      "summary": "Explore the top CX trends for 2027, from personal AI agents and tokenomics to human agent roles and outcome-based measurement, with analyst perspectives.",
-      "published_at": "2026-12-10T21:54:55Z",
-      "image_url": "https://media.zoom.com/images/assets/social-card.jpg/Zz0xNjhhMGZhZWZhNGUxMWVkYTk3Mjk2NmU4NWE0ZDk2ZA==",
-      "video_url": "",
-      "image_kind": "article",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/05c0a6ed5fba1126.jpg"
     },
     {
       "category": "Business Analysis",
@@ -764,18 +764,6 @@
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRlR0ODlvYXU3eGNzTzlsQ0dqQlVkdVlQM29FUlJQbTF1M0xGQ3F1eDV3VEdBU194MlRpQnVJYUJZcHBYa3RHa2J5QnJXcVBOb1F4QnNBMnljSVhQelN2M1JoQTM4akpteEhJNzNtd2Q4YmlfRlVJZ2dpNXU1VUNsMlNONFN1WC05ZUFFYWExaFBUeWRQVjBEY05JYU9GZEE?oc=5",
       "summary": "Build and Extend with AIforce Workshop Salesforce Developers",
       "published_at": "2026-12-04T22:37:49Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
-    },
-    {
-      "category": "Salesforce",
-      "source": "Google News · developer.salesforce.com",
-      "title": "Build and Extend with AIforce Workshop - Salesforce Developers",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaGI1ZTRYM1dkam1MYUk4cWoxd2NkM0EtcksxMjFLU05uajM2UF8zaW9NRDAzdGpBMmFBblN1dloxTVFFZmFqbFMyUS1iMS01T2JLY2gwVFNCc0wzMEw3akVKbmNBdHpWOE51SlZKTmhnNjRnV21wR01OZGR6b19tcVVlb2VhdGlLOUI0SS1DYno2QmYyRzB4eGMzZWtZN1ZWMHNneFNTTmljMDN2N05tZQ?oc=5",
-      "summary": "Build and Extend with AIforce Workshop Salesforce Developers",
-      "published_at": "2026-12-04T22:36:35Z",
       "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -860,6 +848,18 @@
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWFdIOU9DRDZqdDktcDI3Uk1WVUJqT2N1aWhKU01LbFVXUUNLUEI1ZVlWZzYyTGVrZXJrY2JTbWdNT3ZXLWE2cGdsT3dFa19KSzFjN19fLUlnMzlWX1U5Y2tvTWFNZEtFM1lLN3paU0djWC1VUk9tXzVGLUtPM2JmYjVhdVZ4aEhZQW1QOUhidEt6b1pDWnFSdUtyWWFLN0FuQ19ta3lMc2Y?oc=5",
       "summary": "Understanding the Cross-Org Adapter Org Configuration Salesforce Developers",
       "published_at": "2026-11-20T15:53:39Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
+    },
+    {
+      "category": "Salesforce",
+      "source": "Google News · developer.salesforce.com",
+      "title": "Salesforce Connect Developer Guide - Salesforce Developers",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQc0llcTRPenhkSk5RbE9HVF92bVdFU3FlUUhlbF82SzZwWmlHVE1IVWRORjJBLTMtRXlhaDBWYVZGUHEySEV4T3M3Nzl3eVNuX3dUYndDZHV6aE85cU9IaWVhQlpyc2lMakZIWUtRUEgycnJMdEtUYkdQWEsxclRlSi1GLVFqUW51WXhqUFEwN3MwM2dIdVFKUDhrbw?oc=5",
+      "summary": "Salesforce Connect Developer Guide Salesforce Developers",
+      "published_at": "2026-11-20T15:50:43Z",
       "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
       "video_url": "",
       "image_kind": "publisher_logo",
