@@ -1,12 +1,36 @@
 {
-  "updated_at": "2026-12-16T18:03:58Z",
+  "updated_at": "2026-12-17T00:16:50Z",
   "articles": [
     {
       "category": "Tech",
       "source": "Ars Technica",
-      "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+      "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
+      "url": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
+      "summary": "LG explains why its TV firmware mentions reviews-site \"RTINGS.\"",
+      "published_at": "2026-12-16T19:46:55Z",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2023/01/OLED-EVO_01-1152x648.jpg",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/ff5609cd9a5591bc.jpg"
+    },
+    {
+      "category": "Zoom",
+      "source": "Google News · zoom.com",
+      "title": "Mind map maker: Online mind mapping - Zoom",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4tN3VYSWxjWVFqUVZWS3BJb3Nia1p0c2dKNVRlRnBEaDhvbGI0ZmlVQmItVEI1VXA5MzRtYzR3eTVhX3N2WnItNFBvMlVadVMwaFNUTmgweXo0RnFVTURsYXFBSjFwd1lfUTY4d3FpdHh0TVFQdF90dlNn?oc=5",
+      "summary": "Mind map maker: Online mind mapping Zoom",
+      "published_at": "2026-12-16T19:27:34Z",
+      "image_url": "https://zoom.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
+    },
+    {
+      "category": "Tech",
+      "source": "Ars Technica",
+      "title": "Google’s hard stance on AI search in schools just cost it $1 billion - Ars Technica",
       "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
-      "summary": "FTC gets Google to cave to parents’ demands on AI search in schools.",
+      "summary": "Google’s hard stance on AI search in schools just cost it $1 billion Ars Technica",
       "published_at": "2026-12-16T17:49:10Z",
       "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Win-win-1152x648.jpeg",
       "video_url": "",
@@ -15,23 +39,11 @@
     },
     {
       "category": "Microsoft",
-      "source": "Microsoft Tech Community",
-      "title": "How to Build the Enterprise Learning Loop",
-      "url": "https://techcommunity.microsoft.com/t5/microsoft-365-blog/how-to-build-the-enterprise-learning-loop/ba-p/4582543",
-      "summary": "Executive summary: the learning loop is the advantage Most enterprises still build agents as isolated applications. They choose a model, write instructions, connect data and tools, launch, and then patch the vi…",
-      "published_at": "2026-12-16T17:00:00Z",
-      "image_url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS00NTgyNTQzLWFMNDNoVw?revision=3",
-      "video_url": "",
-      "image_kind": "article",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/cbe0db9ac5ab32ab.jpg"
-    },
-    {
-      "category": "Microsoft",
       "source": "Google News · techcommunity.microsoft.com",
       "title": "Ask Microsoft Security: Defending against ARTEX and AI-powered attacks - Microsoft Community Hub",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbERHRUk5ZkxGTC1tN3dkZUgtTmNOUmdzYjNpQ05iYWs1TXFRcGlmbVFLdERqTHBkS19fa1NwT3RHUTZ0ckFLZzBDcWRrMHc5d1M0NHJLRzYzVFBvSzc0Nk9HaVRRQlJ3X01LbEhDMnhTNjdEc0tuMHI5cFdjc2MxakxrcFNZNHFDUzBJYjVaSHFpVzY3Vlg4V0szcktpSEk2a2xWck1aY3Q0OHVmbmZhaWJkX2hvaXFPRm41WEgtLUdINF9DWEhLVjhJTVBKMXNxUXBEcmxULWlyM08xZ3c?oc=5",
       "summary": "Ask Microsoft Security: Defending against ARTEX and AI-powered attacks Microsoft Community Hub",
-      "published_at": "2026-12-16T15:49:02Z",
+      "published_at": "2026-12-16T16:00:00Z",
       "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -52,38 +64,14 @@
     {
       "category": "Tech",
       "source": "Ars Technica",
-      "title": "Everyone's pivoting to military space—except this deep space startup",
+      "title": "Everyone’s pivoting to military space—except this deep space startup - Ars Technica",
       "url": "https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/",
-      "summary": "Can one build a profitable space company whose primary purpose is space exploration?",
+      "summary": "Everyone’s pivoting to military space—except this deep space startup Ars Technica",
       "published_at": "2026-12-16T14:43:16Z",
       "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lore_Mars-1_flyby_highres2-1152x648.jpeg",
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/ab37d676e8101365.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Bringing Chat and Work together in ChatGPT | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYzBXNXM5OXgycHIwQ3oxeTZJckZmOWRkYjlrb1ZZbDZ3QXJHUkdBbnNyZnVMZXB1WWQwSmdBZEZoMi1IR2lVaHI2TG1oQVFuOV9JTFpJZFlZN2dTcTlFbDJjcnFhU1RBQ3g3LVJIMTM4cjlCRHI1Z1BmX1BnckFiSGV4T0tFNElFaU96T0xLZkE?oc=5",
-      "summary": "Bringing Chat and Work together in ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-16T14:34:38Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
-    },
-    {
-      "category": "Zoom",
-      "source": "Google News · zoom.com",
-      "title": "Best way to use Zoom meeting transcripts in a RAG-based search assistant? - Zoom Community",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSXBMNk5ncUQ4TnptUHdkNHNib2hRaVgzN2hxc19mSEoyM1p4ZUpVdWNXdDJFSmFNc2tyODFzWmFjT2ZRZktoRnIyZjdPUmFBYkpuX1lkelluYlE0VWM3ekVteHpOTUhyTnRkZko2LWV5RWVxdDZpak5DNHI4aUZuX2RpZWVhMGhWQnNnaTZ3aW9nc1g3dDZVdU1BanNmQ0lsN25pejByZnNmTXNLTWdObVdDaGprMWQ0bkNTNERKbw?oc=5",
-      "summary": "Best way to use Zoom meeting transcripts in a RAG-based search assistant? Zoom Community",
-      "published_at": "2026-12-16T12:57:53Z",
-      "image_url": "https://zoom.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
     },
     {
       "category": "Tech",
@@ -139,7 +127,19 @@
       "title": "Using Skydive on your Mac | OpenAI Help Center - OpenAI Help Center",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9OclVTVFk2YzlCODNnVGxKMmctQzNlUlZ0bHRzVVRBNzJyazdwbEVTVi14UGo1aFUwS1B6X3NyWGNnSENoZXgtU3k2cWpmT3VZQnR2LXhUdWJCbnpzTm5rbFlTa3QtZWp2SXBNQXNrc2d0ZmhwSGhWYUFn?oc=5",
       "summary": "Using Skydive on your Mac | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-16T02:44:23Z",
+      "published_at": "2026-12-16T02:07:45Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Bringing Chat and Work together in ChatGPT | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYzBXNXM5OXgycHIwQ3oxeTZJckZmOWRkYjlrb1ZZbDZ3QXJHUkdBbnNyZnVMZXB1WWQwSmdBZEZoMi1IR2lVaHI2TG1oQVFuOV9JTFpJZFlZN2dTcTlFbDJjcnFhU1RBQ3g3LVJIMTM4cjlCRHI1Z1BmX1BnckFiSGV4T0tFNElFaU96T0xLZkE?oc=5",
+      "summary": "Bringing Chat and Work together in ChatGPT | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-12-16T01:31:13Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -245,7 +245,7 @@
       "category": "AI",
       "source": "Google News · openai.com",
       "title": "Some private plugin skills may not load in ChatGPT - OpenAI",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBic2NFa3pKS1ZRU1FpZnhXNWplbXVKR3VPbllZSDg5NEgzZUlFM1luN1dJZkxBVjYydGZEalZQSnZMemNGcFY3NnloNjRtY25CT0w0WllpTEtmeENPM0JlZmtQUUJTT0wyWU42ZFJkTQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBzWlhsT2l0TnJSZV9UczZHdjVFRUdwTlBLYnFZckhvaTZfSzhRUy1uOHVESnJaQVdpcldlcmFWVjA1bWhzd2J6SEVVZjdIZXpWZi1ITFNBNA?oc=5",
       "summary": "Some private plugin skills may not load in ChatGPT OpenAI",
       "published_at": "2026-12-15T20:25:28Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
@@ -288,6 +288,18 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/e39a4073b1158e77.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Support for ChatGPT Work and Codex usage on personal plans - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZTRBRHkybTc5NEJFWUo0YVc0MjQwWEN2MGFiajdBZER3SGRjM0JVdzZFVlJxempXOGZCZklqNE11TnVNMWhsSmlrVmNYVTVQRTNmampXN0lmd19xTmtvY1VtV0gyS0wwajNPLUtlclcxdERJZ2E3bk5TSGlPVmNUNVdfXy1vdnV1cWV0dUpweVFyU1p3V2xwaWdRQW9fbmZPYmRQLTBn?oc=5",
+      "summary": "Support for ChatGPT Work and Codex usage on personal plans OpenAI Help Center",
+      "published_at": "2026-12-15T18:25:04Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
       "category": "AI",
@@ -398,18 +410,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/60611a0c8096adf6.jpg"
     },
     {
-      "category": "Tech",
-      "source": "Ars Technica",
-      "title": "The satellite launch market is broken—how might we fix it? - Ars Technica",
-      "url": "https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis/",
-      "summary": "The satellite launch market is broken—how might we fix it? Ars Technica",
-      "published_at": "2026-12-15T14:55:42Z",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2025/07/GettyImages-2225024852-1152x648-1753423348.jpg",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c666ccbddc790e9e.jpg"
-    },
-    {
       "category": "Salesforce",
       "source": "Google News · developer.salesforce.com",
       "title": "Salesforce Headless 360 MCP Server (Beta) - Salesforce Developers",
@@ -446,18 +446,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/31b07726c4c74d72.jpg"
     },
     {
-      "category": "Salesforce",
-      "source": "Google News · developer.salesforce.com",
-      "title": "Advanced Orders for Telesales – Assortment | Industries | Data Model Gallery - Salesforce Developers",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeW9sVzRfcm85ZWZWUEZNaENqVmlsdUxMSWo4Y3lUeS1ZOG5HNWdoWk11a3dpeWRmdVR0NnZpUjYtaFhBZVBrMnJWYjFSdnR2RnlCWVlpYjg1OVpDamNtWHFkWk5WUDBITG56akFZSXFfcnZwVkZFZEtxZzFScVRJMUFnajRsTUlvTWYzaERnN0J4OVVvUzVXeHJtSlc?oc=5",
-      "summary": "Advanced Orders for Telesales – Assortment | Industries | Data Model Gallery Salesforce Developers",
-      "published_at": "2026-12-15T08:53:09Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
-    },
-    {
       "category": "AI",
       "source": "OpenAI News",
       "title": "How Meesho lets AI clear low-risk pull requests",
@@ -480,18 +468,6 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "The server IP address for prism.openai.com could not be found - OpenAI Developer Community",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOTNGUlVib0RzRW9SQkIxUFk2NU5WT3BtUE9MRjZHVlVjXzF6a2habzFwOTRtUFMtMFkwRjJxNWhUOUpTQ3V6Z3ZNZ2E1N2lvMGE2U1RycWRPbVNiRHVDV0xGYkJDQXFXNHJNZVM4R1lJYU9paXQwWFpQYTA3WFZYSGVDbmN5SmVVd2FMZlFpSlpSMzZBZ3lONzRvX2k4Y01lMWc?oc=5",
-      "summary": "The server IP address for prism.openai.com could not be found OpenAI Developer Community",
-      "published_at": "2026-12-15T07:21:32Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
       "category": "Zoom",
@@ -650,6 +626,18 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
     },
     {
+      "category": "Microsoft",
+      "source": "Google News · techcommunity.microsoft.com",
+      "title": "Enhanced data sanitization in Windows - Windows IT Pro Blog - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRmNjMnhyM2hkWDBXb0twaHR4NGJvcmlCeXoxdmlUMVRKRG85anpfbTMtaU95aFpYanNUU3AxblpUQTBsOUNnNDdkaW4wdkdkeXFrX2JhUEJVbVF1dk44Y2hpbmY4VWhxZ3Y1d09UNUR3YVdpd1FhaXczTElqcWlGVzhPWjRYMFFfS2I4Y2FYZ05HRFJYZ0pSLTdIYkFsdkQ1T3M0eEJnNkU?oc=5",
+      "summary": "Enhanced data sanitization in Windows - Windows IT Pro Blog Microsoft Community Hub",
+      "published_at": "2026-12-11T08:00:00Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
+    },
+    {
       "category": "Business Analysis",
       "source": "Adaptive US",
       "title": "AI in Business Analysis: A Fad—or Here to Stay?",
@@ -761,25 +749,13 @@
       "category": "Salesforce",
       "source": "Google News · developer.salesforce.com",
       "title": "Build and Extend with AIforce Workshop - Salesforce Developers",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRlR0ODlvYXU3eGNzTzlsQ0dqQlVkdVlQM29FUlJQbTF1M0xGQ3F1eDV3VEdBU194MlRpQnVJYUJZcHBYa3RHa2J5QnJXcVBOb1F4QnNBMnljSVhQelN2M1JoQTM4akpteEhJNzNtd2Q4YmlfRlVJZ2dpNXU1VUNsMlNONFN1WC05ZUFFYWExaFBUeWRQVjBEY05JYU9GZEE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaGI1ZTRYM1dkam1MYUk4cWoxd2NkM0EtcksxMjFLU05uajM2UF8zaW9NRDAzdGpBMmFBblN1dloxTVFFZmFqbFMyUS1iMS01T2JLY2gwVFNCc0wzMEw3akVKbmNBdHpWOE51SlZKTmhnNjRnV21wR01OZGR6b19tcVVlb2VhdGlLOUI0SS1DYno2QmYyRzB4eGMzZWtZN1ZWMHNneFNTTmljMDN2N05tZQ?oc=5",
       "summary": "Build and Extend with AIforce Workshop Salesforce Developers",
-      "published_at": "2026-12-04T22:37:49Z",
+      "published_at": "2026-12-04T22:36:35Z",
       "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
-    },
-    {
-      "category": "Business Analysis",
-      "source": "Google News · iiba.org",
-      "title": "Celebrating Certifications - Tampa IIBA",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Fd1d5TVBMOUVweU14TDdJUmU4TlFrZS1tazdBX1RBRjZWNXA5R25EWXdDb2lYbXBYMGxGd2sxaU9sMkVFSU16YWJ5WHpXek96MnEwRW5sWXpYbk53aXc2V3RWYjF2NGNr?oc=5",
-      "summary": "Celebrating Certifications Tampa IIBA",
-      "published_at": "2026-12-04T15:15:11Z",
-      "image_url": "https://iiba.org/favicon.ico",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
     },
     {
       "category": "Business Analysis",
@@ -792,18 +768,6 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
-    },
-    {
-      "category": "Salesforce",
-      "source": "Google News · developer.salesforce.com",
-      "title": "AVIF and WebP - Salesforce Developers",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQLUtQelZydXdpM0NRbC1xWl83M0g4d0hZU0IzNmFuMTA5c2xSaS1TM1lTdWZIQmNMWjVWbkpUQlJ0V0YtSGhuNEFHUlhNeElIMko0ODdFUFNicHg0cmJNSXF4b09zaS1VenBPOGMtSDc2YnUwakRtcmR0N1VScVBuMFI3WUx3M041QlMyOG5uSjVRREFvd0dQTTM5d0hGaDhQUWc?oc=5",
-      "summary": "AVIF and WebP Salesforce Developers",
-      "published_at": "2026-12-04T01:01:13Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
     },
     {
       "category": "Business Analysis",
@@ -830,6 +794,18 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/20e40b3b1ce53347.jpg"
     },
     {
+      "category": "Business Analysis",
+      "source": "Adaptive US",
+      "title": "Generative AI: Where It Helps and Where It Doesn't",
+      "url": "https://www.adaptiveus.com/blog/generative-ai-use-cases-limitations-and-risks/",
+      "summary": "Recently, the hype surrounding AI has been growing rapidly, and the technology is advancing, offering users more and more possibilities. For example, “chain-of-thought” reasoning has emerged, in which artificia…",
+      "published_at": "2026-12-02T10:22:28Z",
+      "image_url": "https://7768311.fs1.hubspotusercontent-na1.net/hubfs/7768311/chub_backup/Blog%20Hero%20Header.webp",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/31b07726c4c74d72.jpg"
+    },
+    {
       "category": "Salesforce",
       "source": "Salesforce Developers",
       "title": "Bring Salesforce Developer Docs into Your AI Tools - Salesforce Developers",
@@ -847,7 +823,7 @@
       "title": "Understanding the Cross-Org Adapter Org Configuration - Salesforce Developers",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWFdIOU9DRDZqdDktcDI3Uk1WVUJqT2N1aWhKU01LbFVXUUNLUEI1ZVlWZzYyTGVrZXJrY2JTbWdNT3ZXLWE2cGdsT3dFa19KSzFjN19fLUlnMzlWX1U5Y2tvTWFNZEtFM1lLN3paU0djWC1VUk9tXzVGLUtPM2JmYjVhdVZ4aEhZQW1QOUhidEt6b1pDWnFSdUtyWWFLN0FuQ19ta3lMc2Y?oc=5",
       "summary": "Understanding the Cross-Org Adapter Org Configuration Salesforce Developers",
-      "published_at": "2026-11-20T15:53:39Z",
+      "published_at": "2026-11-20T15:53:20Z",
       "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -860,6 +836,30 @@
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQc0llcTRPenhkSk5RbE9HVF92bVdFU3FlUUhlbF82SzZwWmlHVE1IVWRORjJBLTMtRXlhaDBWYVZGUHEySEV4T3M3Nzl3eVNuX3dUYndDZHV6aE85cU9IaWVhQlpyc2lMakZIWUtRUEgycnJMdEtUYkdQWEsxclRlSi1GLVFqUW51WXhqUFEwN3MwM2dIdVFKUDhrbw?oc=5",
       "summary": "Salesforce Connect Developer Guide Salesforce Developers",
       "published_at": "2026-11-20T15:50:43Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
+    },
+    {
+      "category": "Salesforce",
+      "source": "Google News · developer.salesforce.com",
+      "title": "Get Started with the Salesforce Connect Cross-Org Adapter - Salesforce Developers",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdFd6czNrXzB5enpseXVkMEVCMHU0WElNVEtjenNRQWM3eHdsMG5XU3VyYTlCTzJXTTBkdUdYbDgtTk1mODZUaUhaV3RkYTlKM2h5b1FLNWRFTDdjQngzNlVXODR1aUd2bWh2RGZQSFloYVJlanhaODEyeDIxdXU3RTJiTkZQbFpJeVQ1YjI2NF9oS250VHl1VDRoanJwMko5NkhESHRwWDlydw?oc=5",
+      "summary": "Get Started with the Salesforce Connect Cross-Org Adapter Salesforce Developers",
+      "published_at": "2026-11-20T15:15:37Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
+    },
+    {
+      "category": "Salesforce",
+      "source": "Google News · developer.salesforce.com",
+      "title": "CaseTeamTemplate - Salesforce Developers",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQM0ROMXoyeWZNSTQ1c2NxNGxhT090b1FlVXBBSzg2Tkt4NG5keVR5Z3dvdEJRYXF2THd6dEdXTVdiNVRXb2hLT3NxTHlzOEhYbXJiemlxSkRBNHh1RDFsSzBsU0pQeTM2ZnFkRDJ4Vi1XU1Z1enBVS08zSFZiWVlZNXcxeUJkMlR6QmdKUGZZellhTEdCNmxvMDN6MHVsV2syLWgybUhqUjZFaVZHOXIzd0RfeXBzSEhkd1ZIRA?oc=5",
+      "summary": "CaseTeamTemplate Salesforce Developers",
+      "published_at": "2026-11-19T22:19:34Z",
       "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
       "video_url": "",
       "image_kind": "publisher_logo",
