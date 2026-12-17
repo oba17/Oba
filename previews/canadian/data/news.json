@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-17T00:16:50Z",
+  "updated_at": "2026-12-17T06:12:26Z",
   "articles": [
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Bringing Chat and Work together in ChatGPT | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYzBXNXM5OXgycHIwQ3oxeTZJckZmOWRkYjlrb1ZZbDZ3QXJHUkdBbnNyZnVMZXB1WWQwSmdBZEZoMi1IR2lVaHI2TG1oQVFuOV9JTFpJZFlZN2dTcTlFbDJjcnFhU1RBQ3g3LVJIMTM4cjlCRHI1Z1BmX1BnckFiSGV4T0tFNElFaU96T0xLZkE?oc=5",
+      "summary": "Bringing Chat and Work together in ChatGPT | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-12-17T01:33:22Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
+    {
+      "category": "Microsoft",
+      "source": "Google News · techcommunity.microsoft.com",
+      "title": "Reminder: SMTP AUTH Basic Authentication Will Be Disabled by Default Soon - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSnkzTVlJNUc2VkdoR2picXY2NnMwQXYyeWVTSnJMRjJHeWJDUWF1TXJfM0xfaWRIWDZUX216aGNYMjlpczVaUnBodXNQcE5YYUJsM08zd2cxbGRmSUpuUjBkZjBSSVFqcGdINWk4UjUwekJpUlJhRzdMbUdrUnByaU5vVl9pdDFuNkotbml6d2RkWGZmYkt4QnkwRXM2TWkxLTc5Q1hIQXlZQkpWT09aMDNQX2h1TmNNUTctZ2lIS3A1TWlJNDRQRC1n?oc=5",
+      "summary": "Reminder: SMTP AUTH Basic Authentication Will Be Disabled by Default Soon Microsoft Community Hub",
+      "published_at": "2026-12-16T21:25:09Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Paid weekly ChatGPT and Codex rate limit resets - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZFF0bldlNEt6R1ZaeVVvUDUyZ1NxOXV2THlHc19DcU5KWDVoZFQ1dC1USDlsTGRfWGhHS1JxeWlBU09IQW50cTFDOHZoNmxieklsREJ3dThjUDhTNC1hLTNKYWwwZXBhMEVEcnYxUHFsT0hzc2xibTZRMkMxSkxycGNud0xlWlpId0U2clA3Qm5pcWVGd1lB?oc=5",
+      "summary": "Paid weekly ChatGPT and Codex rate limit resets OpenAI Help Center",
+      "published_at": "2026-12-16T20:48:19Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
+    {
+      "category": "Zoom",
+      "source": "Google News · zoom.com",
+      "title": "🏥 Day in the Life: Hospital Department Communication with Zoom Phone - Zoom Community",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNY3g5RklrRXpiWUxDYjVzeXR0SG1tbzNqSkdOMHFRb2g1dTA3akdFWkRFdHlzZHpxbEs0cVR0aEp1ME1Vbm1LODBISG5OMUhYZ0lyR2xobzlYdGtJbFh4NkpwMVcyOUc0YzBiUWc2OWd4WGJOVDRDTXl2UDRYdmdzeFZrbERiOXltYlIwR3U2X2hCOWFaeFZqY3NjSmkwSzRnUkRoa0N1el9FOXVMVXJfVkZtTzZQakV4cmMzLTIzVQ?oc=5",
+      "summary": "🏥 Day in the Life: Hospital Department Communication with Zoom Phone Zoom Community",
+      "published_at": "2026-12-16T20:08:00Z",
+      "image_url": "https://zoom.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
+    },
     {
       "category": "Tech",
       "source": "Ars Technica",
@@ -24,6 +72,18 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
+    },
+    {
+      "category": "Business Analysis",
+      "source": "Google News · iiba.org",
+      "title": "Events In Florida - IIBA",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE83WU0za21LYWoxM3JGTFEtZmlRMlNSZjBuSmhINW9RdHZLWGh5a0lsMGNxY0Y0SzROd1B5UDE2eGlpR0ZuQjRmeGRkYW5rX201V0tGMGpOSTNtYVU?oc=5",
+      "summary": "Events In Florida IIBA",
+      "published_at": "2026-12-16T17:58:26Z",
+      "image_url": "https://iiba.org/favicon.ico",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
     },
     {
       "category": "Tech",
@@ -120,30 +180,6 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Using Skydive on your Mac | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9OclVTVFk2YzlCODNnVGxKMmctQzNlUlZ0bHRzVVRBNzJyazdwbEVTVi14UGo1aFUwS1B6X3NyWGNnSENoZXgtU3k2cWpmT3VZQnR2LXhUdWJCbnpzTm5rbFlTa3QtZWp2SXBNQXNrc2d0ZmhwSGhWYUFn?oc=5",
-      "summary": "Using Skydive on your Mac | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-16T02:07:45Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Bringing Chat and Work together in ChatGPT | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYzBXNXM5OXgycHIwQ3oxeTZJckZmOWRkYjlrb1ZZbDZ3QXJHUkdBbnNyZnVMZXB1WWQwSmdBZEZoMi1IR2lVaHI2TG1oQVFuOV9JTFpJZFlZN2dTcTlFbDJjcnFhU1RBQ3g3LVJIMTM4cjlCRHI1Z1BmX1BnckFiSGV4T0tFNElFaU96T0xLZkE?oc=5",
-      "summary": "Bringing Chat and Work together in ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-16T01:31:13Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
       "category": "Salesforce",
@@ -458,6 +494,18 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/f1bba39b99612435.jpg"
     },
     {
+      "category": "Microsoft",
+      "source": "Google News · techcommunity.microsoft.com",
+      "title": "What’s new in Microsoft Intune – December - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdmt4bTNNT1o3QXg1Q0VRUU90YmlzWkI3R19FaHdHa0R0RFZYLXRZQnhhVG5IN19iOXFhTVoyZEtQOGpBX1NaQ0MtWi1fT0NtcllhT3VVY1g5LUc3blZyLU4wN0RSR052NFJuRG5yczhtdWN3QWNmeXNoSHZrczFPcXMwSHEyQ2QyeUVHUGpNSGpKRm9oUnAwamxJNXBnSWFXa1hvTUd3WGxnc3lFRW5ESlFTSFZ2Ry1yQm5JdlJKcHFLeHRK?oc=5",
+      "summary": "What’s new in Microsoft Intune – December Microsoft Community Hub",
+      "published_at": "2026-12-15T08:00:00Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
+    },
+    {
       "category": "Zoom",
       "source": "Google News · zoom.com",
       "title": "Bug Report: Virtual Background resets daily and PNG screenshots fail with \"Unable to analyze\" even after renaming - Zoom Community",
@@ -590,18 +638,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
     },
     {
-      "category": "Microsoft",
-      "source": "Google News · techcommunity.microsoft.com",
-      "title": "No system left behind: bring your on-premises knowledge into Microsoft Copilot - Microsoft Community Hub",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQaFFRVmswZ2huSEVWTTU1Y1ZCZWYwWWpmdXFydm1hRlZ2UzdsLTkxUG5JR0JvYmw3cXgycXpwa1BZcGt2aHR4dzc2QWg4bk9wTGhRemYzd2stVVEwUEtLRFU4YS1IZGpQQ1NHOUpfREd4a0Rhb0NKOFNCLUI0Y01JUWNUcjFDY185NVpKNXc2OVVVa3gtNU9YQ19xQ1NocDZFRXlVWWJmQlg5S2Nmb21vRTNITHdCWnJ2TnM4ZldRZk1qMldHeG8xazJyV2xIQjJiX2hZNkVNcDJ4QVVSQk5BQ1ItTQ?oc=5",
-      "summary": "No system left behind: bring your on-premises knowledge into Microsoft Copilot Microsoft Community Hub",
-      "published_at": "2026-12-11T16:32:28Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
-    },
-    {
       "category": "Zoom",
       "source": "Zoom Blog",
       "title": "Contact center evaluation: a practical framework",
@@ -624,18 +660,6 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
-    },
-    {
-      "category": "Microsoft",
-      "source": "Google News · techcommunity.microsoft.com",
-      "title": "Enhanced data sanitization in Windows - Windows IT Pro Blog - Microsoft Community Hub",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRmNjMnhyM2hkWDBXb0twaHR4NGJvcmlCeXoxdmlUMVRKRG85anpfbTMtaU95aFpYanNUU3AxblpUQTBsOUNnNDdkaW4wdkdkeXFrX2JhUEJVbVF1dk44Y2hpbmY4VWhxZ3Y1d09UNUR3YVdpd1FhaXczTElqcWlGVzhPWjRYMFFfS2I4Y2FYZ05HRFJYZ0pSLTdIYkFsdkQ1T3M0eEJnNkU?oc=5",
-      "summary": "Enhanced data sanitization in Windows - Windows IT Pro Blog Microsoft Community Hub",
-      "published_at": "2026-12-11T08:00:00Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
     },
     {
       "category": "Business Analysis",
@@ -672,18 +696,6 @@
       "video_url": "",
       "image_kind": "article",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/28847752bcac0952.jpg"
-    },
-    {
-      "category": "Zoom",
-      "source": "Zoom Blog",
-      "title": "Webinar program 2027: 11 things marketers should know",
-      "url": "https://www.zoom.com/en/blog/webinar-program-planning-tips/",
-      "summary": "Explore 11 webinar program 2027 tips for promotion, attendance, engagement, and follow-up, with source-attributed data and practical examples.",
-      "published_at": "2026-12-10T22:07:47Z",
-      "image_url": "https://media.zoom.com/images/assets/Dec+9+webinar+title+image/Zz00YzhmZWQ0MGY1NmMxMWYxYjE0NzQyOWM5OWNiNzEwOQ==",
-      "video_url": "",
-      "image_kind": "article",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/eb08409e0fac0f10.jpg"
     },
     {
       "category": "Business Analysis",
@@ -746,6 +758,18 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/31b07726c4c74d72.jpg"
     },
     {
+      "category": "Business Analysis",
+      "source": "Google News · iiba.org",
+      "title": "Holiday Networking Event - Board Games with the Board and PMI! - Portland Metro IIBA",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE91dWlvNnNTUFdWbXJYNk5FT2VJMjNCQ29lNVV0ZG9TVnBQa0tVcUY2dzItaHpJblc3WlROcHdySXRVVlFuMlA0Nmt1X3VwZkMtTzZpckthX3FvdWl1VE5LZDIxdW52RUg5aGc?oc=5",
+      "summary": "Holiday Networking Event - Board Games with the Board and PMI! Portland Metro IIBA",
+      "published_at": "2026-12-05T07:46:44Z",
+      "image_url": "https://iiba.org/favicon.ico",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
+    },
+    {
       "category": "Salesforce",
       "source": "Google News · developer.salesforce.com",
       "title": "Build and Extend with AIforce Workshop - Salesforce Developers",
@@ -760,22 +784,10 @@
     {
       "category": "Business Analysis",
       "source": "Google News · iiba.org",
-      "title": "Cybersecurity Analysis - IIBA",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPU3BhdGxkOVd4c001SXZPRHByWDJjcVAtNDNITTJJVEhrYm5uNU5Oc09nTlQwdG5EMldJY0NvbDRZQnU4elZPYXFUNExpcEhLdUR4UF9RN2IyWGd3MVdlVEVvdzBZaXBObVlJWFBseExiSDVtY0t5NE1HclZoSDhRcm43amJZWnZWaDVGY081V2ZsN3ljY2NQcjc4YnQtR1BoSy1ELUlEcWxsYmFISnFFZDVGbjZHSW55TVVaYllpQ3d5X3lG?oc=5",
-      "summary": "Cybersecurity Analysis IIBA",
-      "published_at": "2026-12-04T01:48:03Z",
-      "image_url": "https://iiba.org/favicon.ico",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
-    },
-    {
-      "category": "Business Analysis",
-      "source": "Google News · iiba.org",
-      "title": "How to Show Your Business Analysis Skills Before You Have the Experience - IIBA",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOY0k4bEduSW5nbWdxTF9MUGl3ejFlRWV3VXVVa3hvVEp6anZ2azVib3FKRWhqZTlKWHg3SUhhWjBlbTlTa1F0SDNRS0NRWV9ZZHlLVTkxb29lWDNLYkNNcFdla0t6V08yS2lFZ0VxcUZ1ZUlYYU4tNE5uV20xY2UtQUw1OWRIOGdUMVBoUTZzUTA2ZkpZMndSN3d5Yk1jd09OSEMxQ2U5eWUtME5mdWdXbERSNV9nUDNOMFE?oc=5",
-      "summary": "How to Show Your Business Analysis Skills Before You Have the Experience IIBA",
-      "published_at": "2026-12-03T23:34:32Z",
+      "title": "Celebrating Certifications - Tampa IIBA",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Fd1d5TVBMOUVweU14TDdJUmU4TlFrZS1tazdBX1RBRjZWNXA5R25EWXdDb2lYbXBYMGxGd2sxaU9sMkVFSU16YWJ5WHpXek96MnEwRW5sWXpYbk53aXc2V3RWYjF2NGNr?oc=5",
+      "summary": "Celebrating Certifications Tampa IIBA",
+      "published_at": "2026-12-04T15:15:11Z",
       "image_url": "https://iiba.org/favicon.ico",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -794,18 +806,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/20e40b3b1ce53347.jpg"
     },
     {
-      "category": "Business Analysis",
-      "source": "Adaptive US",
-      "title": "Generative AI: Where It Helps and Where It Doesn't",
-      "url": "https://www.adaptiveus.com/blog/generative-ai-use-cases-limitations-and-risks/",
-      "summary": "Recently, the hype surrounding AI has been growing rapidly, and the technology is advancing, offering users more and more possibilities. For example, “chain-of-thought” reasoning has emerged, in which artificia…",
-      "published_at": "2026-12-02T10:22:28Z",
-      "image_url": "https://7768311.fs1.hubspotusercontent-na1.net/hubfs/7768311/chub_backup/Blog%20Hero%20Header.webp",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/31b07726c4c74d72.jpg"
-    },
-    {
       "category": "Salesforce",
       "source": "Salesforce Developers",
       "title": "Bring Salesforce Developer Docs into Your AI Tools - Salesforce Developers",
@@ -816,18 +816,6 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/e3b68edb7f9c182c.jpg"
-    },
-    {
-      "category": "Salesforce",
-      "source": "Google News · developer.salesforce.com",
-      "title": "Understanding the Cross-Org Adapter Org Configuration - Salesforce Developers",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWFdIOU9DRDZqdDktcDI3Uk1WVUJqT2N1aWhKU01LbFVXUUNLUEI1ZVlWZzYyTGVrZXJrY2JTbWdNT3ZXLWE2cGdsT3dFa19KSzFjN19fLUlnMzlWX1U5Y2tvTWFNZEtFM1lLN3paU0djWC1VUk9tXzVGLUtPM2JmYjVhdVZ4aEhZQW1QOUhidEt6b1pDWnFSdUtyWWFLN0FuQ19ta3lMc2Y?oc=5",
-      "summary": "Understanding the Cross-Org Adapter Org Configuration Salesforce Developers",
-      "published_at": "2026-11-20T15:53:20Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
     },
     {
       "category": "Salesforce",
@@ -864,6 +852,18 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
+    },
+    {
+      "category": "Salesforce",
+      "source": "Salesforce Developers",
+      "title": "Headless Development with Metadata Visualizer and Live Preview",
+      "url": "https://developer.salesforce.com/blogs/2026/11/headless-development-with-metadata-visualizer-and-live-preview",
+      "summary": "Learn how to combine the Headless Toolkit with Metadata Visualizer and Live Preview in VS Code. Explore how to visualize Salesforce metadata, preview UI changes, and streamline agent-driven development. The pos…",
+      "published_at": "2026-11-19T16:30:22Z",
+      "image_url": "https://d259t2jj6zp7qm.cloudfront.net/images/20261118075858/SingleHeadshot-16-e1795017556230.png?w=1000",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/541e6255fb68b4d7.jpg"
     }
   ],
   "sources_ok": [
@@ -872,6 +872,7 @@
     "AI",
     "Zoom",
     "Tech",
+    "Business Analysis",
     "Business Analysis",
     "Business Analysis",
     "Salesforce",
