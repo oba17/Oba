@@ -1,17 +1,53 @@
 {
-  "updated_at": "2026-12-17T06:12:26Z",
+  "updated_at": "2026-12-17T13:21:50Z",
   "articles": [
     {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Bringing Chat and Work together in ChatGPT | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYzBXNXM5OXgycHIwQ3oxeTZJckZmOWRkYjlrb1ZZbDZ3QXJHUkdBbnNyZnVMZXB1WWQwSmdBZEZoMi1IR2lVaHI2TG1oQVFuOV9JTFpJZFlZN2dTcTlFbDJjcnFhU1RBQ3g3LVJIMTM4cjlCRHI1Z1BmX1BnckFiSGV4T0tFNElFaU96T0xLZkE?oc=5",
-      "summary": "Bringing Chat and Work together in ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-17T01:33:22Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
+      "category": "Tech",
+      "source": "Ars Technica",
+      "title": "Science Corp. is making a \"living\" brain implant",
+      "url": "https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/",
+      "summary": "Company is working on device to treat Parkinson’s with living brain cells, electronic components.",
+      "published_at": "2026-12-17T13:00:01Z",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2266497868-1152x648.jpg",
       "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/af0ef3913d2359a2.jpg"
+    },
+    {
+      "category": "Tech",
+      "source": "Ars Technica",
+      "title": "ESA member states approve 1% of funding required for human spaceflight program",
+      "url": "https://arstechnica.com/space/2026/12/esa-member-states-approve-1-of-funding-required-for-human-spaceflight-program/",
+      "summary": "The real decision on whether Europe will pursue its own human spaceflight program will come in 2028.",
+      "published_at": "2026-12-17T12:15:24Z",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/More_power_first_Ariane_6_with_four_boosters_launched-2-1152x648-1797461382.jpg",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/86a728d1a448014f.jpg"
+    },
+    {
+      "category": "Tech",
+      "source": "Ars Technica",
+      "title": "Open models had a moment this year: Here's what you need to know about them.",
+      "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
+      "summary": "Experts explain why open models don’t work quite like open source software.",
+      "published_at": "2026-12-17T12:00:05Z",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/open-models-year-2026-1152x648.jpg",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/a4be4d9d638db1d4.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "OpenAI News",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "published_at": "2026-12-17T00:00:00Z",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/3kRSpMssDsj2roQwcMpnCp/6398dae8b98033ed84cfaf6a7ec747de/PerfectTed-SEO.png?w=1600&h=900&fit=fill",
+      "video_url": "",
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/2c95716fb0382a8d.jpg"
     },
     {
       "category": "Microsoft",
@@ -24,18 +60,6 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Paid weekly ChatGPT and Codex rate limit resets - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZFF0bldlNEt6R1ZaeVVvUDUyZ1NxOXV2THlHc19DcU5KWDVoZFQ1dC1USDlsTGRfWGhHS1JxeWlBU09IQW50cTFDOHZoNmxieklsREJ3dThjUDhTNC1hLTNKYWwwZXBhMEVEcnYxUHFsT0hzc2xibTZRMkMxSkxycGNud0xlWlpId0U2clA3Qm5pcWVGd1lB?oc=5",
-      "summary": "Paid weekly ChatGPT and Codex rate limit resets OpenAI Help Center",
-      "published_at": "2026-12-16T20:48:19Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
       "category": "Zoom",
@@ -74,6 +98,18 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
     },
     {
+      "category": "Microsoft",
+      "source": "Microsoft Tech Community",
+      "title": "How to Build the Enterprise Learning Loop",
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-365-blog/how-to-build-the-enterprise-learning-loop/ba-p/4582543",
+      "summary": "Executive summary: the learning loop is the advantage Most enterprises still build agents as isolated applications. They choose a model, write instructions, connect data and tools, launch, and then patch the vi…",
+      "published_at": "2026-12-16T18:16:28Z",
+      "image_url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS00NTgyNTQzLWFMNDNoVw?revision=4",
+      "video_url": "",
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/0dcd5cf9aaceba85.jpg"
+    },
+    {
       "category": "Business Analysis",
       "source": "Google News · iiba.org",
       "title": "Events In Florida - IIBA",
@@ -96,18 +132,6 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/1bd8989a3785962f.jpg"
-    },
-    {
-      "category": "Microsoft",
-      "source": "Google News · techcommunity.microsoft.com",
-      "title": "Ask Microsoft Security: Defending against ARTEX and AI-powered attacks - Microsoft Community Hub",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbERHRUk5ZkxGTC1tN3dkZUgtTmNOUmdzYjNpQ05iYWs1TXFRcGlmbVFLdERqTHBkS19fa1NwT3RHUTZ0ckFLZzBDcWRrMHc5d1M0NHJLRzYzVFBvSzc0Nk9HaVRRQlJ3X01LbEhDMnhTNjdEc0tuMHI5cFdjc2MxakxrcFNZNHFDUzBJYjVaSHFpVzY3Vlg4V0szcktpSEk2a2xWck1aY3Q0OHVmbmZhaWJkX2hvaXFPRm41WEgtLUdINF9DWEhLVjhJTVBKMXNxUXBEcmxULWlyM08xZ3c?oc=5",
-      "summary": "Ask Microsoft Security: Defending against ARTEX and AI-powered attacks Microsoft Community Hub",
-      "published_at": "2026-12-16T16:00:00Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
     },
     {
       "category": "Tech",
@@ -156,18 +180,6 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/04da939fd5e3e329.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Possible unverbalized collusion in confession monitors - OpenAI",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTVVvTkVlZlhwaF9JTl9Wc3JyaXJxRUk1RU5tMzFCNjJUbUJoMV9zQS15dUw0cC1reHExS2YwNUladHpyVG9PZWs0ZWhQZG94Z05HdkNGZzduelB2a2M2V09WMHVaOFRXbXM3OWNSOFNxNHBZdy1yY2c1T3Jfb1pQdzBLY1FoQk1tdkhpMjZiTkY1dklZdUxhVDFNRHFYYmRaaVFyTThwb0YzakNBTUdiRWln?oc=5",
-      "summary": "Possible unverbalized collusion in confession monitors OpenAI",
-      "published_at": "2026-12-16T04:09:05Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
       "category": "Microsoft",
@@ -220,9 +232,9 @@
     {
       "category": "Tech",
       "source": "Ars Technica",
-      "title": "FDA approves unproven blood test for multiple cancers; experts wary",
+      "title": "FDA approves unproven blood test for multiple cancers; experts wary - Ars Technica",
       "url": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
-      "summary": "The $800 test raises concerns about scary false positives and dangerous false negatives.",
+      "summary": "FDA approves unproven blood test for multiple cancers; experts wary Ars Technica",
       "published_at": "2026-12-15T23:33:33Z",
       "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2019/08/GettyImages-129376388-1152x648.jpg",
       "video_url": "",
@@ -240,18 +252,6 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Please preserve legacy Read Aloud as a permanent option - OpenAI Developer Community",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTzNYRlIxYVNvTXVJc0Z1V3RZZ1pIanN5aFVaMmc3ZEpQMmlCbHV0b2NFWmQtMTVnNFFDS3lMVVZaUmVWNzVWUHlaVV9SUXlNUmhIdjhwa0lhcXBVU3N4M0VFeS1KaV8xQXFEMEh1dVlOOWJuS293QW5FbVNFdXNWR05VWS1Udkt5OGFMQ0lnOERGU1pRWFVfcEVB?oc=5",
-      "summary": "Please preserve legacy Read Aloud as a permanent option OpenAI Developer Community",
-      "published_at": "2026-12-15T22:01:04Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
       "category": "Microsoft",
@@ -276,18 +276,6 @@
       "video_url": "",
       "image_kind": "article",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/89c9fe8ca31beb5d.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Some private plugin skills may not load in ChatGPT - OpenAI",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBzWlhsT2l0TnJSZV9UczZHdjVFRUdwTlBLYnFZckhvaTZfSzhRUy1uOHVESnJaQVdpcldlcmFWVjA1bWhzd2J6SEVVZjdIZXpWZi1ITFNBNA?oc=5",
-      "summary": "Some private plugin skills may not load in ChatGPT OpenAI",
-      "published_at": "2026-12-15T20:25:28Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
       "category": "Tech",
@@ -326,42 +314,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/e39a4073b1158e77.jpg"
     },
     {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Support for ChatGPT Work and Codex usage on personal plans - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZTRBRHkybTc5NEJFWUo0YVc0MjQwWEN2MGFiajdBZER3SGRjM0JVdzZFVlJxempXOGZCZklqNE11TnVNMWhsSmlrVmNYVTVQRTNmampXN0lmd19xTmtvY1VtV0gyS0wwajNPLUtlclcxdERJZ2E3bk5TSGlPVmNUNVdfXy1vdnV1cWV0dUpweVFyU1p3V2xwaWdRQW9fbmZPYmRQLTBn?oc=5",
-      "summary": "Support for ChatGPT Work and Codex usage on personal plans OpenAI Help Center",
-      "published_at": "2026-12-15T18:25:04Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "OpenAI News",
-      "title": "The judgement bubble - OpenAI",
-      "url": "https://openai.com/index/the-judgement-bubble",
-      "summary": "The judgement bubble OpenAI",
-      "published_at": "2026-12-15T18:15:25Z",
-      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/rQkvxp3xCHgrPE6rHmw1t/b87ef2638b8f0555ae8b85c12577f2ca/judgement-bubble-01.png?w=1600&h=900&fit=fill",
-      "video_url": "",
-      "image_kind": "article",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/8faeea7aaa7c02b9.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "OpenAI News",
-      "title": "Dynamic Weird Machine Programming - OpenAI",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "summary": "Dynamic Weird Machine Programming OpenAI",
-      "published_at": "2026-12-15T18:13:21Z",
-      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/6d9tdxmDBdbL2DutOYBSfU/3283c238f891d74f56a0124f12097157/dynamic-weird-machine-programming-social.png?w=1600&h=900&fit=fill",
-      "video_url": "",
-      "image_kind": "article",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/7abaa33b9fa06886.jpg"
-    },
-    {
       "category": "Microsoft",
       "source": "Google News · techcommunity.microsoft.com",
       "title": "sqlsimtools 1.1.0 Public Preview: More platforms, live comparisons, and bigger replays - Microsoft Community Hub",
@@ -398,28 +350,28 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/45ffafd10d61f0c3.jpg"
     },
     {
-      "category": "Tech",
-      "source": "Ars Technica",
-      "title": "24 states challenge Trump admin's \"unlawful power grab\" over sports gambling",
-      "url": "https://arstechnica.com/tech-policy/2026/12/24-states-sue-trump-admin-to-stop-sports-gambling-on-prediction-markets/",
-      "summary": "AG: Prediction market regulator \"cannot rewrite law to take control of sports betting.\"",
-      "published_at": "2026-12-15T17:39:31Z",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/06/polymarket-1152x648.jpg",
+      "category": "AI",
+      "source": "OpenAI News",
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "published_at": "2026-12-15T18:00:00Z",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/rQkvxp3xCHgrPE6rHmw1t/b87ef2638b8f0555ae8b85c12577f2ca/judgement-bubble-01.png?w=1600&h=900&fit=fill",
       "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/0a79b6604df1554a.jpg"
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/8faeea7aaa7c02b9.jpg"
     },
     {
-      "category": "Tech",
-      "source": "Ars Technica",
-      "title": "Neanderthals used ocher to work reindeer hides during the last Ice Age",
-      "url": "https://arstechnica.com/science/2026/12/neanderthals-used-ocher-to-work-reindeer-hides-during-the-last-ice-age/",
-      "summary": "Neanderthal hunters wanted reindeer not just for meat, but for warm hides.",
-      "published_at": "2026-12-15T17:03:32Z",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/sciadv.aej0132-f2-1152x648.jpg",
+      "category": "AI",
+      "source": "OpenAI News",
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "published_at": "2026-12-15T18:00:00Z",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/6d9tdxmDBdbL2DutOYBSfU/3283c238f891d74f56a0124f12097157/dynamic-weird-machine-programming-social.png?w=1600&h=900&fit=fill",
       "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/9dd5166242c8b483.jpg"
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/7abaa33b9fa06886.jpg"
     },
     {
       "category": "Salesforce",
@@ -432,42 +384,6 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/38a8e881355e3d86.jpg"
-    },
-    {
-      "category": "Tech",
-      "source": "Ars Technica",
-      "title": "Arctic saw record greening, worsening ocean acidification in 2026",
-      "url": "https://arstechnica.com/science/2026/12/arctic-saw-record-greening-worsening-ocean-acidification-in-2026/",
-      "summary": "Arctic’s Pacific Basin is now the first ocean basin with extensive corrosive conditions.",
-      "published_at": "2026-12-15T15:33:28Z",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2193468432-1152x648.jpg",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/60611a0c8096adf6.jpg"
-    },
-    {
-      "category": "Salesforce",
-      "source": "Google News · developer.salesforce.com",
-      "title": "Salesforce Headless 360 MCP Server (Beta) - Salesforce Developers",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVThjSmpkeXlWU0xKRTNJRFM1bFJRVWtfek93bndFNVVyV2xGam5tZXc5ZVpnWEM2XzVEVzAwSTZSMVJWS3FqczBtV05IQUZfM1pzbHlfWjIwOGZ2MGswbkpvWTVtYk5MRXhSc2hFVmYzUVhxWWF5U2hVd0l2cTRtZUYyQ25aX0h6MHdFVXlZOGgza1U?oc=5",
-      "summary": "Salesforce Headless 360 MCP Server (Beta) Salesforce Developers",
-      "published_at": "2026-12-15T14:26:01Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "OpenAI News",
-      "title": "AI use is accelerating. So is the gap between companies. - OpenAI",
-      "url": "https://openai.com/index/enterprise-ai-in-2027",
-      "summary": "AI use is accelerating. So is the gap between companies. OpenAI",
-      "published_at": "2026-12-15T14:03:53Z",
-      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/6fxNSk4ecVDGBNzgE87Q96/c93ce5d7c13c3070617e7dd4626da8c6/ai-use-is-accelerating-social-violet.png?w=1600&h=900&fit=fill",
-      "video_url": "",
-      "image_kind": "article",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/d360dad91ae4829a.jpg"
     },
     {
       "category": "Business Analysis",
@@ -506,6 +422,30 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
     },
     {
+      "category": "Microsoft",
+      "source": "Google News · techcommunity.microsoft.com",
+      "title": "Extend agentic security into your workflows with the new Microsoft Perception MCP server - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQblFzdGFfR2hQbDdRVHN2Vjk4c25wVk9lcVh3MnFhZEhaUUtwVThaY0k1bTBWc3dENlNZMno4bWRFTFE5LXVPZENqX0NITkQwaFNMZEpuRVB0d19Id0ZjSlM5VTgzWF9XMm54TTZ4aWVqMzdBSk8tTmhuQ2x5UFlndXF4TnNvSVlYcnlHQVZONk9HdDBMVmRaTEpvMEZpT2xOSF9fcnM4YXFWelFMd1FmVW9XMXZpc0dUbm10VzNkYm5UQWdGUEtzMVVkTlZqM09VRm5oS090amlmNnA5OGc?oc=5",
+      "summary": "Extend agentic security into your workflows with the new Microsoft Perception MCP server Microsoft Community Hub",
+      "published_at": "2026-12-15T08:00:00Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
+    },
+    {
+      "category": "Microsoft",
+      "source": "Google News · techcommunity.microsoft.com",
+      "title": "Ask Microsoft Security: Defending against ARTEX and AI-powered attacks - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbERHRUk5ZkxGTC1tN3dkZUgtTmNOUmdzYjNpQ05iYWs1TXFRcGlmbVFLdERqTHBkS19fa1NwT3RHUTZ0ckFLZzBDcWRrMHc5d1M0NHJLRzYzVFBvSzc0Nk9HaVRRQlJ3X01LbEhDMnhTNjdEc0tuMHI5cFdjc2MxakxrcFNZNHFDUzBJYjVaSHFpVzY3Vlg4V0szcktpSEk2a2xWck1aY3Q0OHVmbmZhaWJkX2hvaXFPRm41WEgtLUdINF9DWEhLVjhJTVBKMXNxUXBEcmxULWlyM08xZ3c?oc=5",
+      "summary": "Ask Microsoft Security: Defending against ARTEX and AI-powered attacks Microsoft Community Hub",
+      "published_at": "2026-12-15T08:00:00Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
+    },
+    {
       "category": "Zoom",
       "source": "Google News · zoom.com",
       "title": "Bug Report: Virtual Background resets daily and PNG screenshots fail with \"Unable to analyze\" even after renaming - Zoom Community",
@@ -516,6 +456,18 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "OpenAI News",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+      "published_at": "2026-12-15T06:00:00Z",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/6fxNSk4ecVDGBNzgE87Q96/c93ce5d7c13c3070617e7dd4626da8c6/ai-use-is-accelerating-social-violet.png?w=1600&h=900&fit=fill",
+      "video_url": "",
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/d360dad91ae4829a.jpg"
     },
     {
       "category": "Zoom",
@@ -554,6 +506,42 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/1f392682c2a9534c.jpg"
     },
     {
+      "category": "AI",
+      "source": "OpenAI News",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+      "published_at": "2026-12-14T20:00:00Z",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/3qAK7ydYzWLqLz2V7SA735/25c75cfd76c2c2ea4ace4556296e4e97/norad-tracks-santa-2026-social.jpg?w=1600&h=900&fit=fill",
+      "video_url": "",
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/35dc4b786b294da2.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "OpenAI News",
+      "title": "Meet Skydive",
+      "url": "https://openai.com/index/meet-skydive",
+      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+      "published_at": "2026-12-14T18:00:00Z",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/6y5aYY5EyCijGgcWMLBTyH/741474c664d176a852c575a1244b08ef/meet-skydive-open-graph.png?w=1600&h=900&fit=fill",
+      "video_url": "",
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/183a8bff16b2ca31.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "OpenAI News",
+      "title": "Is insurance the answer?",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+      "published_at": "2026-12-14T18:00:00Z",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/2Mgkb9Q7cC8HCLQEnRuBu4/65a5d38010ff739865088900e33b24dc/is-insurance-the-answer-social.png?w=1600&h=900&fit=fill",
+      "video_url": "",
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/01877f2ef3cf962a.jpg"
+    },
+    {
       "category": "Zoom",
       "source": "Zoom Blog",
       "title": "Personal AI agents in customer service: what CX leaders need to plan for in 2027",
@@ -568,14 +556,26 @@
     {
       "category": "Zoom",
       "source": "Google News · zoom.com",
-      "title": "Solution - Zoom Community",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5CWlpBZUF1dGN6UWNIaDhuNGpiMlJ4dDd4cFgxcnFmaUM3QS13dGxvZTByR0dHMi1FamZrWW1WeERWWjBkV1c4SFFmZ3lLTXJYM1NPb3BOdENPMHIwcmcyV2NLcVN2U3Q3QUZIWnBRaWNWM0d1?oc=5",
-      "summary": "Solution Zoom Community",
-      "published_at": "2026-12-14T13:03:21Z",
+      "title": "Inbound call routing with Zoom Virtual Agent - Zoom",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE94RlhUZkR2cUFERm4yeHV3b21wQUQtOG5YbUc1bkFqZWFtbVVsV1k3YVJwZHN0bms2elg2UVBxVll5T01INlQwUGJ0NGVwYTh5dThKbnZrbmt0eFM4N0JheDZkOXZqMWFwYlhSRldmc1g4aG90?oc=5",
+      "summary": "Inbound call routing with Zoom Virtual Agent Zoom",
+      "published_at": "2026-12-14T15:40:44Z",
       "image_url": "https://zoom.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "OpenAI News",
+      "title": "Preserving human understanding in the age of superintelligence",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+      "published_at": "2026-12-14T12:00:00Z",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/5hNEV9qo2B6yt59RS3AYGq/1d0ce408f0ac9c8bab9de60362c1344b/preserving-human-understanding-social.png?w=1600&h=900&fit=fill",
+      "video_url": "",
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/bc211c9f757b2757.jpg"
     },
     {
       "category": "Zoom",
@@ -590,16 +590,16 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
     },
     {
-      "category": "Microsoft",
-      "source": "Google News · techcommunity.microsoft.com",
-      "title": "Microsoft Cybersecurity Reference Architectures (MCRA) - Microsoft Community Hub",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWi1oRGd6RHotTkt0UEtvRXRmLXdLTTJEZXVuQmdZck83Y3pYcm4xeEdKazJuWUU1V2V1Ym9EeDJ0a1lmYTVoQ3ZGOG0tMTV5eEpsNnB3dWdJdGZpNEFIYk1SR1Zad3ptTzFhTXVNUGRibWRJM0NBU0xfa0drRkQ1RDFHY2FpVmJtUnRtT25sc0pSakt5WnlraE90blpIcFJSTFRTdlZoN3hvQXNJUGxHdnFDc3p6em5SVzZIeWduMV85NlU?oc=5",
-      "summary": "Microsoft Cybersecurity Reference Architectures (MCRA) Microsoft Community Hub",
-      "published_at": "2026-12-12T08:00:00Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
+      "category": "AI",
+      "source": "OpenAI News",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+      "published_at": "2026-12-14T00:00:00Z",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/5D7ibX3F3SfydZv2nlxRtG/bfeb6bcb73c0e33a5b644601e5bb025a/CodeRabbit-Apricot-SEO.png?w=1600&h=900&fit=fill",
       "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/0f022fe757580aa5.jpg"
     },
     {
       "category": "Zoom",
@@ -624,18 +624,6 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
-    },
-    {
-      "category": "Microsoft",
-      "source": "Google News · techcommunity.microsoft.com",
-      "title": "VBScript deprecation: Frequently asked questions - Windows IT Pro Blog - Microsoft Community Hub",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQU3JkdWtDamtYQmYzVF9HYS0wdnlNcHhiaUJoMFdYMndlaE53Mm92VWQyYU9URDd5azFHaWtyZ2tyZVlqNWpIREJuQ3FfSUdPanQtWjVpTmRlbG9iTFdtbm8zZlhqWmk1S3RfVFYtMXpmT3doRVlZY0RtemhkbG5xZDgyZXpGQmd6TTRnOGpqVjVMajZnWVo0U0lIeW5naERkU0FPb0Y1UFdmUE9nYzBMLVNud2ZvQQ?oc=5",
-      "summary": "VBScript deprecation: Frequently asked questions - Windows IT Pro Blog Microsoft Community Hub",
-      "published_at": "2026-12-11T20:34:01Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
     },
     {
       "category": "Zoom",
@@ -760,10 +748,10 @@
     {
       "category": "Business Analysis",
       "source": "Google News · iiba.org",
-      "title": "Holiday Networking Event - Board Games with the Board and PMI! - Portland Metro IIBA",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE91dWlvNnNTUFdWbXJYNk5FT2VJMjNCQ29lNVV0ZG9TVnBQa0tVcUY2dzItaHpJblc3WlROcHdySXRVVlFuMlA0Nmt1X3VwZkMtTzZpckthX3FvdWl1VE5LZDIxdW52RUg5aGc?oc=5",
-      "summary": "Holiday Networking Event - Board Games with the Board and PMI! Portland Metro IIBA",
-      "published_at": "2026-12-05T07:46:44Z",
+      "title": "IIBA Ottawa-Outaouais Chapter 20th Anniversary Celebration - IIBA",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcXBEN3YtSG1GNnFLZFROOHZNUExFX25zd2JpeF9UOEx5S3VIMW1GVC1rNDhsX0ZMZVBPWXIxS21acUVkNF85OVBrNW0zU25DXzJxVGx0bzVoQ3hVLTh1Q2dFRVNFRGQ1U1hSWkFaN0Y0VjJtSlNoY2ttOC1oVzdaUldJYUxacFJsV05GbFU0RXZ6ZUhCYjJhZUI3S0ZDNGRW?oc=5",
+      "summary": "IIBA Ottawa-Outaouais Chapter 20th Anniversary Celebration IIBA",
+      "published_at": "2026-12-05T08:00:00Z",
       "image_url": "https://iiba.org/favicon.ico",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -784,10 +772,10 @@
     {
       "category": "Business Analysis",
       "source": "Google News · iiba.org",
-      "title": "Celebrating Certifications - Tampa IIBA",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Fd1d5TVBMOUVweU14TDdJUmU4TlFrZS1tazdBX1RBRjZWNXA5R25EWXdDb2lYbXBYMGxGd2sxaU9sMkVFSU16YWJ5WHpXek96MnEwRW5sWXpYbk53aXc2V3RWYjF2NGNr?oc=5",
-      "summary": "Celebrating Certifications Tampa IIBA",
-      "published_at": "2026-12-04T15:15:11Z",
+      "title": "Cybersecurity Analysis - IIBA",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPU3BhdGxkOVd4c001SXZPRHByWDJjcVAtNDNITTJJVEhrYm5uNU5Oc09nTlQwdG5EMldJY0NvbDRZQnU4elZPYXFUNExpcEhLdUR4UF9RN2IyWGd3MVdlVEVvdzBZaXBObVlJWFBseExiSDVtY0t5NE1HclZoSDhRcm43amJZWnZWaDVGY081V2ZsN3ljY2NQcjc4YnQtR1BoSy1ELUlEcWxsYmFISnFFZDVGbjZHSW55TVVaYllpQ3d5X3lG?oc=5",
+      "summary": "Cybersecurity Analysis IIBA",
+      "published_at": "2026-12-04T01:48:03Z",
       "image_url": "https://iiba.org/favicon.ico",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -864,6 +852,18 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/541e6255fb68b4d7.jpg"
+    },
+    {
+      "category": "Salesforce",
+      "source": "Salesforce Developers",
+      "title": "Expose HXL Widgets to Slackbot with a Custom MCP Server",
+      "url": "https://developer.salesforce.com/blogs/2026/11/expose-hxl-widgets-slackbot-custom-mcp-server",
+      "summary": "Configure Slackbot to render Headless Experience Layer (HXL) widgets from a custom Salesforce MCP server. Org connection setup, tool permissions, and fixes. The post Expose HXL Widgets to Slackbot with a Custom…",
+      "published_at": "2026-11-17T16:00:14Z",
+      "image_url": "https://d259t2jj6zp7qm.cloudfront.net/images/20261111122654/SingleHeadshot-15-e1794428825146.png?w=1000",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/ea6f6eb684a47961.jpg"
     }
   ],
   "sources_ok": [
@@ -874,10 +874,8 @@
     "Tech",
     "Business Analysis",
     "Business Analysis",
-    "Business Analysis",
     "Salesforce",
     "Microsoft",
-    "AI",
     "Zoom",
     "Tech",
     "Business Analysis"
