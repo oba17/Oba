@@ -1,24 +1,240 @@
 {
-  "updated_at": "2026-12-18T16:21:29Z",
+  "updated_at": "2026-12-18T21:13:14Z",
   "articles": [
+    {
+      "category": "Tech",
+      "source": "Ars Technica",
+      "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
+      "url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
+      "summary": "Fueling tests, engine integration, static fires, and another transoceanic shipment await.",
+      "published_at": "2026-12-18T21:06:44Z",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/booster_ksc_gigabay-1152x648.jpg",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/f2bd581b858dfcee.jpg"
+    },
+    {
+      "category": "Tech",
+      "source": "Ars Technica",
+      "title": "State Department takes systems offline amid cybersecurity investigation",
+      "url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
+      "summary": "The shutdown comes amid active exploitation of a critical Windows flaw.",
+      "published_at": "2026-12-18T20:48:59Z",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Exterior_of_the_United_States_Department_of_State_Harry_S_Truman_Building-1152x648.jpg",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c148a044ece36c27.jpg"
+    },
     {
       "category": "AI",
       "source": "OpenAI News",
       "title": "Introducing GPT-Live-1.2 with full-duplex video - OpenAI",
       "url": "https://openai.com/index/introducing-gpt-live-1-2",
       "summary": "Introducing GPT-Live-1.2 with full-duplex video OpenAI",
-      "published_at": "2026-12-18T16:08:32Z",
+      "published_at": "2026-12-18T20:10:59Z",
       "image_url": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill",
       "video_url": "",
       "image_kind": "article",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/0316d1946bf255e7.jpg"
     },
     {
+      "category": "AI",
+      "source": "OpenAI News",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research - OpenAI",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "summary": "Staying in the loop: Measuring human oversight of agent-mediated AI research OpenAI",
+      "published_at": "2026-12-18T20:09:31Z",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&h=900&fit=fill",
+      "video_url": "",
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/1b7a614ec85be10a.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Using Skydive on Mac and Windows | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9OclVTVFk2YzlCODNnVGxKMmctQzNlUlZ0bHRzVVRBNzJyazdwbEVTVi14UGo1aFUwS1B6X3NyWGNnSENoZXgtU3k2cWpmT3VZQnR2LXhUdWJCbnpzTm5rbFlTa3QtZWp2SXBNQXNrc2d0ZmhwSGhWYUFn?oc=5",
+      "summary": "Using Skydive on Mac and Windows | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-12-18T20:03:16Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
+    {
       "category": "Tech",
       "source": "Ars Technica",
-      "title": "Smartphones have been two-handed devices for years—wide foldables make it official",
+      "title": "Foxfire is the key to this wooden necklace's green glow",
+      "url": "https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/",
+      "summary": "Fungi feed on decaying wood and generate chemical reactions that emit a green glow.",
+      "published_at": "2026-12-18T19:40:03Z",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/bioluminwood-1152x648.jpg",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/407d511edab06a3e.jpg"
+    },
+    {
+      "category": "Tech",
+      "source": "Ars Technica",
+      "title": "Dozens of ICE critics may be unmasked as judge declines to block data demands",
+      "url": "https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/",
+      "summary": "DHS will get names of anonymous ICE critics but can’t look until a judge okays it.",
+      "published_at": "2026-12-18T18:41:54Z",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2298642711-1024x648.jpg",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/143d03ade319f189.jpg"
+    },
+    {
+      "category": "Zoom",
+      "source": "Zoom Blog",
+      "title": "From call to conversation: Why your phone should do more than just ring",
+      "url": "https://www.zoom.com/en/blog/ai-phone-answering-services-for-small-businesses/",
+      "summary": "Zoom Virtual Agent Receptionist can answer questions, book appointments, and pass callers to the right person with context, so your team can spend its time on the calls that need them.",
+      "published_at": "2026-12-18T18:00:00Z",
+      "image_url": "https://media.zoom.com/images/assets/OlderladyContactCenter.jpg/Zz1lZDUwY2UwYzg5MjUxMWYwOWE5NDc2ODdiOTZiYjJlYQ==",
+      "video_url": "",
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/8dca361108c95155.jpg"
+    },
+    {
+      "category": "Tech",
+      "source": "Ars Technica",
+      "title": "Drone swarm talks like dolphins to hide military comms while hunting subs - Ars Technica",
+      "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+      "summary": "Drone swarm talks like dolphins to hide military comms while hunting subs Ars Technica",
+      "published_at": "2026-12-18T17:59:32Z",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GREYSHARK-with-dolphins-1152x648.jpg",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/3bb51b028c488f3e.jpg"
+    },
+    {
+      "category": "Tech",
+      "source": "Ars Technica",
+      "title": "Reminder: Donate to win swag in our annual Charity Drive sweepstakes",
+      "url": "https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-20/",
+      "summary": "Help raise a charity haul that's already near $9,000 in just a few days.",
+      "published_at": "2026-12-18T17:45:32Z",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2017/01/charity.jpg",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/07d07448eea2b00a.jpg"
+    },
+    {
+      "category": "Tech",
+      "source": "Ars Technica",
+      "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+      "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+      "summary": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
+      "published_at": "2026-12-18T17:23:52Z",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/data-theft-online-1152x648.jpg",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/844885ea29c9c5b8.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "OpenAI News",
+      "title": "How we built Intelligent UI in ChatGPT - OpenAI",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "summary": "How we built Intelligent UI in ChatGPT OpenAI",
+      "published_at": "2026-12-18T17:09:14Z",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/6bhvTXKW1JPm2mO2KzI88c/44a3409e56c69f6f31ed69781b376c3c/how-we-built-intelligent-ui-social.png?w=1600&h=900&fit=fill",
+      "video_url": "",
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/cfcd0aca70611e3d.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "OpenAI News",
+      "title": "Market beyond your means - OpenAI",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "summary": "Market beyond your means OpenAI",
+      "published_at": "2026-12-18T17:09:14Z",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/3WH0xhxTLHe9R5qTr13FMG/66c303f19f922b7b237923a75b5a2fe0/market-beyond-your-means-social.png?w=1600&h=900&fit=fill",
+      "video_url": "",
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/21f753171df31ecf.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Using your dot on Apple Watch | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1UR21NMlVfZ2VLQl9DM2FnRDNHWFlRT1FsSVg0QklfSEFOVWhGczBfVWhDLVF2YjNkTDd2SVFLWVdrMUNzRWc2WnYwNTRXeVpuaUUwdi1oMjdycUZSYmdJQ1JMU2VDLVNlNE5kVUNvWHNpWFA2TXlLRjZ0NTJuSEU?oc=5",
+      "summary": "Using your dot on Apple Watch | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-12-18T17:07:36Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
+    {
+      "category": "Tech",
+      "source": "Ars Technica",
+      "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+      "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+      "summary": "A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
+      "published_at": "2026-12-18T17:00:22Z",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2284782020-1152x648.jpg",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/1a644726ff00aa3e.jpg"
+    },
+    {
+      "category": "Tech",
+      "source": "Ars Technica",
+      "title": "Edible \"battery noodles\" used to power implants",
+      "url": "https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants/",
+      "summary": "A biodegradable battery noodle can link up with devices in the digestive tract.",
+      "published_at": "2026-12-18T17:00:17Z",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2237484756-1152x648.jpg",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/89fcf39e276634bd.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Elevated errors across ChatGPT plans (Plus, Pro, Business, Team) - OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA5eG91YzIxbE5sRWtXQmgzaVVGMlZUV0EyRHZtYzJTWU41ZHJiRUtsSVN4Mk01TUotcV9fbUQ0cUh4MnhKZjBUaVV1elpSMFpCN3RacDItS0xETS1SMWd1bHVSWmNkUVcySDNQbFMxbw?oc=5",
+      "summary": "Elevated errors across ChatGPT plans (Plus, Pro, Business, Team) OpenAI",
+      "published_at": "2026-12-18T16:41:27Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
+    {
+      "category": "Tech",
+      "source": "Ars Technica",
+      "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+      "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+      "summary": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
+      "published_at": "2026-12-18T16:33:45Z",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c31d38b722fe688e.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "GPT-Live-1.2 system card - OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zbDJUQ01qVE5xTzVHN05xNEFEWnI1a29WY0R6b3V2MHlVTm1WdndtX0RRUHdTYU9TMTdfMU00WVJjVmZzTHloY0N4a2tDVnlIQmhyUDROdU0zWFF0?oc=5",
+      "summary": "GPT-Live-1.2 system card OpenAI",
+      "published_at": "2026-12-18T16:11:12Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
+    {
+      "category": "Tech",
+      "source": "Ars Technica",
+      "title": "Smartphones have been two-handed devices for years—wide foldables make it official - Ars Technica",
       "url": "https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official/",
-      "summary": "Is one-handed use obsolete?",
+      "summary": "Smartphones have been two-handed devices for years—wide foldables make it official Ars Technica",
       "published_at": "2026-12-18T15:47:52Z",
       "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/Galaxy-Z8-1-1152x648.jpg",
       "video_url": "",
@@ -28,10 +244,10 @@
     {
       "category": "AI",
       "source": "Google News · openai.com",
-      "title": "Using Skydive on your Mac | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9OclVTVFk2YzlCODNnVGxKMmctQzNlUlZ0bHRzVVRBNzJyazdwbEVTVi14UGo1aFUwS1B6X3NyWGNnSENoZXgtU3k2cWpmT3VZQnR2LXhUdWJCbnpzTm5rbFlTa3QtZWp2SXBNQXNrc2d0ZmhwSGhWYUFn?oc=5",
-      "summary": "Using Skydive on your Mac | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-18T12:38:21Z",
+      "title": "Bringing Chat and Work together in ChatGPT | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYzBXNXM5OXgycHIwQ3oxeTZJckZmOWRkYjlrb1ZZbDZ3QXJHUkdBbnNyZnVMZXB1WWQwSmdBZEZoMi1IR2lVaHI2TG1oQVFuOV9JTFpJZFlZN2dTcTlFbDJjcnFhU1RBQ3g3LVJIMTM4cjlCRHI1Z1BmX1BnckFiSGV4T0tFNElFaU96T0xLZkE?oc=5",
+      "summary": "Bringing Chat and Work together in ChatGPT | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-12-18T15:47:51Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -40,26 +256,14 @@
     {
       "category": "Tech",
       "source": "Ars Technica",
-      "title": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis? - Ars Technica",
+      "title": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?",
       "url": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/",
-      "summary": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis? Ars Technica",
+      "summary": "\"Could there be a spot that could do that without putting the population at risk?\"",
       "published_at": "2026-12-18T12:00:01Z",
       "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/NHQ20261217_admin_0003large-1152x648.jpg",
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/a1a52266e1407268.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Using your dot on Apple Watch | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1UR21NMlVfZ2VLQl9DM2FnRDNHWFlRT1FsSVg0QklfSEFOVWhGczBfVWhDLVF2YjNkTDd2SVFLWVdrMUNzRWc2WnYwNTRXeVpuaUUwdi1oMjdycUZSYmdJQ1JMU2VDLVNlNE5kVUNvWHNpWFA2TXlLRjZ0NTJuSEU?oc=5",
-      "summary": "Using your dot on Apple Watch | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-18T11:44:38Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
       "category": "AI",
@@ -86,18 +290,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/05c0a6ed5fba1126.jpg"
     },
     {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Bringing Chat and Work together in ChatGPT | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYzBXNXM5OXgycHIwQ3oxeTZJckZmOWRkYjlrb1ZZbDZ3QXJHUkdBbnNyZnVMZXB1WWQwSmdBZEZoMi1IR2lVaHI2TG1oQVFuOV9JTFpJZFlZN2dTcTlFbDJjcnFhU1RBQ3g3LVJIMTM4cjlCRHI1Z1BmX1BnckFiSGV4T0tFNElFaU96T0xLZkE?oc=5",
-      "summary": "Bringing Chat and Work together in ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-18T02:44:19Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
-    },
-    {
       "category": "Zoom",
       "source": "Google News · zoom.com",
       "title": "Daily Plan - Zoom",
@@ -108,6 +300,18 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "How Many Paying Subscribers Are Cancelling Following the December 2026 Changes? - OpenAI Developer Community",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWk4wQlNGOVl1MlE5RFhLSnhMUTRjZXlqbmlRSjVJQUFmcTJjWnJHaVV0OFhQN2IwN1dKN0YxY3JXLS1oM0NBdGlMeEhQZVhzY05vb1FfTEo2Y0IzbXJOSlh3UEZCbHhRM0FtWkFCWTNza1JoLXpuN0pJdGtKZ0xadlZhSlVDX21kODBkVU0wdS1UOXZMMWVvMDl1eC1ONnV5RzZSckRrOXo0ckxSSW1nUnZqUjljNTdG?oc=5",
+      "summary": "How Many Paying Subscribers Are Cancelling Following the December 2026 Changes? OpenAI Developer Community",
+      "published_at": "2026-12-18T00:53:04Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
       "category": "AI",
@@ -134,18 +338,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
     },
     {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "2026 PBC Impact Report - OpenAI",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZy1jQ1NQLTBDZEdpdW1ZRkV2ZU0zVVJieWQxWllObHAyZmlpSWJadjJXS1drNTUtaV85TmVmcXVtWkIxTGcxZ0d4dTFGeVVuS1M0Tm9qZzhiSjZPaUhhSEVQZk9JOVNJV25wRFR0NE0xUmgxbzFrM3NTU09famlqcm0tMzJoRFlEUGVXWUJqMGRFemtaWHh1azNWcm85RGUxYUFCVlhzUENvaUFqbVJTRkRrYkJBdw?oc=5",
-      "summary": "2026 PBC Impact Report OpenAI",
-      "published_at": "2026-12-17T23:33:58Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
-    },
-    {
       "category": "Business Analysis",
       "source": "Google News · iiba.org",
       "title": "2026 in Review: Enabling Confidence - IIBA",
@@ -156,30 +348,6 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
-    },
-    {
-      "category": "Tech",
-      "source": "Ars Technica",
-      "title": "OpenAI reportedly delays smart speaker as it mulls potential business use - Ars Technica",
-      "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
-      "summary": "OpenAI reportedly delays smart speaker as it mulls potential business use Ars Technica",
-      "published_at": "2026-12-17T21:45:45Z",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2309291557-1024x648.jpg",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c606361492cde406.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "OpenAI Public Benefit Impact Report 2026 - OpenAI",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9wcWFaWHhZcW56Vkl6cFNfZzg5YmRMTXdmQnNZUzdtN0txM3JIR2dyNFVhNUdLdmFHVVJUV3AxNWJ0TkljQU5kU0RxdmpBNU1sdDVDdGJKelRSQ1Q3?oc=5",
-      "summary": "OpenAI Public Benefit Impact Report 2026 OpenAI",
-      "published_at": "2026-12-17T21:44:25Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
       "category": "Zoom",
@@ -194,114 +362,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
     },
     {
-      "category": "Tech",
-      "source": "Ars Technica",
-      "title": "Celebrate the holidays with this nanoscale Christmas tree - Ars Technica",
-      "url": "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/",
-      "summary": "Celebrate the holidays with this nanoscale Christmas tree Ars Technica",
-      "published_at": "2026-12-17T20:51:14Z",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/nanotree-1152x648-1797519408.jpg",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/1f9bcbfbae6a5c9c.jpg"
-    },
-    {
-      "category": "Tech",
-      "source": "Ars Technica",
-      "title": "Apple and Micron announce $8.5 billion deal for American-made memory",
-      "url": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/",
-      "summary": "Memory production for Apple's in-house modems is expected to begin in 2028.",
-      "published_at": "2026-12-17T19:51:27Z",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Micron_RAM_Facility_Manassas_Virginia-1152x648.jpg",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/f8f67cc42ee4119a.jpg"
-    },
-    {
-      "category": "Microsoft",
-      "source": "Google News · techcommunity.microsoft.com",
-      "title": "Protect against Agentic Offensive Frameworks with Microsoft Defender and Microsoft Perception - Microsoft Community Hub",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOMFRSYUZYNzZuNWxVTU9NZ2tqV01xZ3VzaGRCaDhaNnU4ZTYwd0EwRlZZUnpkRFdTeG1DSGNCQkVTYkZjX1RseUV3ZnVNWkRrYUZnVHdRWnlsSmUzOTdFY3Nja2FMLXBWVHEwLXp3Um9PNGxMRlNiVERVVUN6SWtFalBGMXBTVjgyZEc3TkdGVmoxVFpqSms1LTJxaWZhNEJmWlhUSTFITkVjVFhyMzJ0NDBtWUloUXA4U3p5WlBEWVgxejRRTFNZZG5nRFdUd1FRRVhtR1hVM2ZiWEhqVnRFNmxwLUpTTEFnaWlybk16LXg?oc=5",
-      "summary": "Protect against Agentic Offensive Frameworks with Microsoft Defender and Microsoft Perception Microsoft Community Hub",
-      "published_at": "2026-12-17T19:25:37Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
-    },
-    {
-      "category": "Tech",
-      "source": "Ars Technica",
-      "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
-      "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
-      "summary": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
-      "published_at": "2026-12-17T19:18:22Z",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/assets_MS2055650_000001_261216_45GX950C_Key-Visual-ID-ce462727d38b-1152x648-1797533680.jpg",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b572e44d57c522ed.jpg"
-    },
-    {
-      "category": "Tech",
-      "source": "Ars Technica",
-      "title": "TikTok fined $2 billion—largest yet under strict EU tech law - Ars Technica",
-      "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/",
-      "summary": "TikTok fined $2 billion—largest yet under strict EU tech law Ars Technica",
-      "published_at": "2026-12-17T18:46:25Z",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308285376-1024x648.jpg",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/715f8c7f7610f0bb.jpg"
-    },
-    {
-      "category": "Tech",
-      "source": "Ars Technica",
-      "title": "Gazelle's Ultimate C380+: A eurobike meets Class 3",
-      "url": "https://arstechnica.com/gadgets/2026/12/gazelles-ultimate-c380-a-eurobike-meets-class-3/",
-      "summary": "Is it worth putting some extra power into a standard commuter bike package?",
-      "published_at": "2026-12-17T17:57:09Z",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/IMG_2111-1152x648.jpeg",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/df7793d0393b49aa.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "OpenAI News",
-      "title": "Global post-election report - OpenAI",
-      "url": "https://openai.com/index/global-post-election-report",
-      "summary": "Global post-election report OpenAI",
-      "published_at": "2026-12-17T17:29:29Z",
-      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/74vlTnjmA6cU4vDZbt1CYN/4008eb2179983156071aa79a59e80706/global-post-election-report-social.png?w=1600&h=900&fit=fill",
-      "video_url": "",
-      "image_kind": "article",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/0cd1d9c45a01b0bc.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Elevated errors with ChatGPT conversations - OpenAI",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZQlF0NDBHbDBydzdmZXpBams1REh6aTZscElfVS1uOHZEbFVFcXk4VVhlY0dyLW9FSFQ0U29WRERGejE0NnBoNEpiWkVyaVJyS09MVzVCTmRMS2piLThodmNuUkJWVURubmdrNjVObw?oc=5",
-      "summary": "Elevated errors with ChatGPT conversations OpenAI",
-      "published_at": "2026-12-17T17:08:10Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
-    },
-    {
-      "category": "Tech",
-      "source": "Ars Technica",
-      "title": "Caution: That typeface could be hazardous to your driving - Ars Technica",
-      "url": "https://arstechnica.com/cars/2026/12/caution-that-typeface-could-be-hazardous-to-your-driving/",
-      "summary": "Caution: That typeface could be hazardous to your driving Ars Technica",
-      "published_at": "2026-12-17T17:03:13Z",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2246847846-1152x648.jpg",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/3edaf4ed544055fd.jpg"
-    },
-    {
       "category": "Zoom",
       "source": "Zoom Blog",
       "title": "Zoom Scheduler for WordPress.com: add booking and AI support to your website",
@@ -314,18 +374,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/41cb578a668d2d88.jpg"
     },
     {
-      "category": "Tech",
-      "source": "Ars Technica",
-      "title": "California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M",
-      "url": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/",
-      "summary": "Nvidia got the chips back, but the US smuggling probe comes amid intense scrutiny.",
-      "published_at": "2026-12-17T16:51:38Z",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/via-Fontana-PD-Nvidia-cargo-theft.jpeg",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/fe6795530c860414.jpg"
-    },
-    {
       "category": "Salesforce",
       "source": "Salesforce Developers",
       "title": "Build Complex Apps Faster with Orchestrate (Beta) in Agentforce Vibes",
@@ -336,54 +384,6 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/12e572d91f90787c.jpg"
-    },
-    {
-      "category": "Tech",
-      "source": "Ars Technica",
-      "title": "Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app - Ars Technica",
-      "url": "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/",
-      "summary": "Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app Ars Technica",
-      "published_at": "2026-12-17T14:10:45Z",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ASUS_ROG_Xbox_Ally_New_Rust_Client-1152x648.jpg",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/45870ac325bba697.jpg"
-    },
-    {
-      "category": "Tech",
-      "source": "Ars Technica",
-      "title": "Science Corp. is making a \"living\" brain implant",
-      "url": "https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/",
-      "summary": "Company is working on device to treat Parkinson’s with living brain cells, electronic components.",
-      "published_at": "2026-12-17T13:00:01Z",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2266497868-1152x648.jpg",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/af0ef3913d2359a2.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "OpenAI Human Rights Commitment - OpenAI",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8xWUgyMEUyMlc3Z09CeGJVYkhxZTNSQ0g2VlRUM1V6T084djBySDVRQmhUSEs5d2lXT1pzWXJ5d29Bd3BuZ0pWd1dSZzhEQTd0WUdVUEFNRnF4UWFvUk0tU2x3?oc=5",
-      "summary": "OpenAI Human Rights Commitment OpenAI",
-      "published_at": "2026-12-17T02:49:02Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Has anyone seen this shark? - OpenAI Academy",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTEw4MXZiNW1xM1dFSEZZci1PblNOeHduUjhGN3pXOHpGb3dhdzRfbHZIbVIyR2tSMGlMX2Q3NE90OUM3cFhaa2RfWEQ5V2t5eXdHQ2ptN1J0cFR6ZlozRGZ5dW02dkRmYjBPN0ZaTkd3ejBXc2k5LVRhT2VZRy1YSHRLbw?oc=5",
-      "summary": "Has anyone seen this shark? OpenAI Academy",
-      "published_at": "2026-12-17T00:05:04Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
       "category": "Microsoft",
@@ -542,6 +542,18 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/89c9fe8ca31beb5d.jpg"
     },
     {
+      "category": "Microsoft",
+      "source": "Google News · techcommunity.microsoft.com",
+      "title": "Your plugins, available across all apps - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYlZEQzNXUklSZWZJXzRTaHZDNTYzOHM3ZVRtam5wbWZoTHE3V1hveURTd3Qzd3UtUmdpak5uSUlGdW10MXQ2QXVpWFktNk9EdHUzYVpIbEszZm1FaU9ZaHFmejJxMzBoSlRkb0NyMzRGenRORTRhM0pQNVQyMi1oTnVVaWk0STZ4b05pVkQ5a0tHbHdYbUh1S1NjaWlQV0hfSi05dERoWXRuNDc3OXRF?oc=5",
+      "summary": "Your plugins, available across all apps Microsoft Community Hub",
+      "published_at": "2026-12-15T20:06:28Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
+    },
+    {
       "category": "Business Analysis",
       "source": "Google News · iiba.org",
       "title": "Using AI to Turn Meetings into Living BA Knowledge | Analyst Catalyst Blog - IIBA",
@@ -616,6 +628,18 @@
     {
       "category": "Microsoft",
       "source": "Google News · techcommunity.microsoft.com",
+      "title": "Azure AI Gateway for Foundry Models with AzAPI - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORnZ6SUVHbTdQQkdpLW1reE5iWVBCVEI5RTEwYjNkNnZTZDBmeUVwUkNZbDBYMHExcDVrS1d6MEFOd3MwamVKQTdYV3VXYjZ0TGRYYzNEaFBFdU5UTXhFczZBRFVpYTY0TGNMUWhmVzhyaXlVSHdaenlYZ1oxcDNvNXhwWnJwWlVFamlkTVVSZ2VSQTBXbFFmLUxMZVRSZ0l4bjlPUngtbVozQi1Pc2tZeHdUaDVxbGNi?oc=5",
+      "summary": "Azure AI Gateway for Foundry Models with AzAPI Microsoft Community Hub",
+      "published_at": "2026-12-15T08:00:00Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
+    },
+    {
+      "category": "Microsoft",
+      "source": "Google News · techcommunity.microsoft.com",
       "title": "Ask Microsoft Security: Defending against ARTEX and AI-powered attacks - Microsoft Community Hub",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbERHRUk5ZkxGTC1tN3dkZUgtTmNOUmdzYjNpQ05iYWs1TXFRcGlmbVFLdERqTHBkS19fa1NwT3RHUTZ0ckFLZzBDcWRrMHc5d1M0NHJLRzYzVFBvSzc0Nk9HaVRRQlJ3X01LbEhDMnhTNjdEc0tuMHI5cFdjc2MxakxrcFNZNHFDUzBJYjVaSHFpVzY3Vlg4V0szcktpSEk2a2xWck1aY3Q0OHVmbmZhaWJkX2hvaXFPRm41WEgtLUdINF9DWEhLVjhJTVBKMXNxUXBEcmxULWlyM08xZ3c?oc=5",
       "summary": "Ask Microsoft Security: Defending against ARTEX and AI-powered attacks Microsoft Community Hub",
@@ -628,26 +652,14 @@
     {
       "category": "Zoom",
       "source": "Zoom Blog",
-      "title": "The hidden cost of juggling multiple collaboration vendors - Zoom",
+      "title": "The hidden cost of juggling multiple collaboration vendors",
       "url": "https://www.zoom.com/en/blog/hidden-cost-multiple-collaboration-vendors/",
-      "summary": "The hidden cost of juggling multiple collaboration vendors Zoom",
-      "published_at": "2026-12-15T04:54:34Z",
+      "summary": "Fragmentation is getting expensive",
+      "published_at": "2026-12-14T21:32:24Z",
       "image_url": "https://media.zoom.com/images/assets/The+hidden+cost+of+juggling+multiple+collaboration+vendors/Zz02NDg2ODFlY2Y4MDYxMWYxYWZhNDZlZTdiNjZjNTgwNQ==",
       "video_url": "",
       "image_kind": "article",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/efcdaa9736ba73e9.jpg"
-    },
-    {
-      "category": "Microsoft",
-      "source": "Google News · techcommunity.microsoft.com",
-      "title": "Containment and Recovery Operation Guidance in the Fight Against Agentic Intrusions - Microsoft Community Hub",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQdHNSX2JfMFhpU1BPSDAyQXl5VDdCeTIwcTJjLXF5UUlQWVBtMWRGUUo3eV9vNEFGUUducnlzdU1yMHhrTzJDWV9LVVBoUmNKcU1DUlV6UHJ1d2UtYzdfakVhZzZYUEdQbVRYNVp5bE9HQzFmYW53U3hjYlpLdkExNk9mTjEzN1pSU3VZcDdnVHliU2RZUms2dFRhbHFaOGh5LTczblNOaVd3aFh4VmpWV0EyVzRjdlBvbUdOT2V0T1Z2MUczbzZWUlBaaFFaZVJ4bm9HWkpiVHEzRTJTYVo2N3NoTHY0OWh2bHVkbA?oc=5",
-      "summary": "Containment and Recovery Operation Guidance in the Fight Against Agentic Intrusions Microsoft Community Hub",
-      "published_at": "2026-12-14T22:06:26Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
     },
     {
       "category": "Zoom",
@@ -672,18 +684,6 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
-    },
-    {
-      "category": "Zoom",
-      "source": "Google News · zoom.com",
-      "title": "Community - Zoom Community",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRUlqZThxU1EwU2ZvcndwNTY4RmZoVDV0elhVdkRWUHp0SVZKYW50c2pUZi1hZkhUSzByS3V4MXZYclVRUnZqMGlTM1Y4S2NNNVNMUHcxVzg0SmQ2c002RGh5UFN3a052YjBuWElvZnAzQ0lKQURqT2t2ano4bXhJTUJmUjItdkFaTmJzYm1TcFpQS3UtclFMd0ZmU1FKaWpqLWE2UUJn?oc=5",
-      "summary": "Community Zoom Community",
-      "published_at": "2026-12-14T02:13:01Z",
-      "image_url": "https://zoom.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
     },
     {
       "category": "Business Analysis",
@@ -748,6 +748,18 @@
     {
       "category": "Business Analysis",
       "source": "Google News · iiba.org",
+      "title": "Full! IIBA UK Birmingham; Reflect, Connect and Look Ahead - IIBA UK",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Sa3BYb3BhRndsX2VwUHRZY2ZNeGZWcmJ2R25rSkwxenB4VGZ0Y1BnQkdKTEdHQk5OUFc5UXdabUN0TWpEYUhPUTVqbDhncmF4T1NralFNLXY5Tmg2SXRTVktGZl9xZU0?oc=5",
+      "summary": "Full! IIBA UK Birmingham; Reflect, Connect and Look Ahead IIBA UK",
+      "published_at": "2026-12-09T15:16:33Z",
+      "image_url": "https://iiba.org/favicon.ico",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
+    },
+    {
+      "category": "Business Analysis",
+      "source": "Google News · iiba.org",
       "title": "The Dashboard Was Right. The Decision Was Wrong. - IIBA",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPb09ENTJqLXA1QXNjSUVUelhNTThfMEFQYjhrZjlMeVpNcFU1X3VydG1PS3BrbEFXSTNQOFZhZV9VRlNZWWxRZVJ3TlFQMHdYRTVldnh6UmZmbTl1R2NLMUZyUURZR253VUdQXzRKTmYtVXhPWmFRbWFlakVaMnRuUzRuQWk0d2Fabm1BR0c0a2M1UjhPcXpN?oc=5",
       "summary": "The Dashboard Was Right. The Decision Was Wrong. IIBA",
@@ -770,23 +782,23 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/1d7b8bf5c4c043d9.jpg"
     },
     {
-      "category": "Business Analysis",
-      "source": "Adaptive US",
-      "title": "Business Model Canvas Explained with Worked Out Example",
-      "url": "https://www.adaptiveus.com/blog/business-model-canvas/",
-      "summary": "Introduction How does an organization create, deliver and earn from value? Most business analysts can answer that for one project. Answering it for a whole enterprise on a single page is harder. The Business Mo…",
-      "published_at": "2026-12-07T03:59:42Z",
-      "image_url": "https://7768311.fs1.hubspotusercontent-na1.net/hubfs/7768311/chub_backup/Blog%20Hero%20Header.webp",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/31b07726c4c74d72.jpg"
-    },
-    {
       "category": "Salesforce",
       "source": "Google News · developer.salesforce.com",
       "title": "Introduction to AIforce Workshop - Salesforce Developers",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBEeXBTVTV3RlhCSTlSMTlkWXFwMTBhcTNqTlN6TktyVHhMcXkwalV5OC1VWDF4SmJVTW5FQWFScWZ0N1NMU2FfZTZRaVNEZHVKcFdDbWE0MU5KUFFaMWVseHh4QzdON1FjM2JfUWo3Yjd0SzQ?oc=5",
       "summary": "Introduction to AIforce Workshop Salesforce Developers",
+      "published_at": "2026-12-04T22:37:49Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
+    },
+    {
+      "category": "Salesforce",
+      "source": "Google News · developer.salesforce.com",
+      "title": "Build and Extend with AIforce Workshop - Salesforce Developers",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRlR0ODlvYXU3eGNzTzlsQ0dqQlVkdVlQM29FUlJQbTF1M0xGQ3F1eDV3VEdBU194MlRpQnVJYUJZcHBYa3RHa2J5QnJXcVBOb1F4QnNBMnljSVhQelN2M1JoQTM4akpteEhJNzNtd2Q4YmlfRlVJZ2dpNXU1VUNsMlNONFN1WC05ZUFFYWExaFBUeWRQVjBEY05JYU9GZEE?oc=5",
+      "summary": "Build and Extend with AIforce Workshop Salesforce Developers",
       "published_at": "2026-12-04T22:37:49Z",
       "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
       "video_url": "",
@@ -852,18 +864,6 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
-    },
-    {
-      "category": "Salesforce",
-      "source": "Google News · developer.salesforce.com",
-      "title": "CaseTeamTemplate - Salesforce Developers",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQM0ROMXoyeWZNSTQ1c2NxNGxhT090b1FlVXBBSzg2Tkt4NG5keVR5Z3dvdEJRYXF2THd6dEdXTVdiNVRXb2hLT3NxTHlzOEhYbXJiemlxSkRBNHh1RDFsSzBsU0pQeTM2ZnFkRDJ4Vi1XU1Z1enBVS08zSFZiWVlZNXcxeUJkMlR6QmdKUGZZellhTEdCNmxvMDN6MHVsV2syLWgybUhqUjZFaVZHOXIzd0RfeXBzSEhkd1ZIRA?oc=5",
-      "summary": "CaseTeamTemplate Salesforce Developers",
-      "published_at": "2026-11-19T22:19:34Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
     }
   ],
   "sources_ok": [
@@ -872,7 +872,6 @@
     "AI",
     "Zoom",
     "Tech",
-    "Business Analysis",
     "Business Analysis",
     "Business Analysis",
     "Salesforce",
