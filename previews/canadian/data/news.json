@@ -1,6 +1,42 @@
 {
-  "updated_at": "2026-12-19T18:32:17Z",
+  "updated_at": "2026-12-19T22:16:21Z",
   "articles": [
+    {
+      "category": "Tech",
+      "source": "Ars Technica",
+      "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+      "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+      "summary": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc",
+      "published_at": "2026-12-19T21:46:30Z",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dune6-1152x648-1797341751.jpg",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/bbb471a28e39cacc.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Using Skydive on Mac and Windows | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUUVQMGZXQWFfbnRvalV3NFdudG5wcnd5S0xqcUFRcmZ4OWd6Z2ZSUHVoV3RuZnlHOTJNOXFjYW9BN3dabHJsRldQQzRXd1JKS3dzeGhhLXB4Tm5LZjZRaUI2bnl3bk9qR0U0Y1FaY1hfMlN3dTJkdVQ0LUdPc0ZjbzlaZw?oc=5",
+      "summary": "Using Skydive on Mac and Windows | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-12-19T21:06:05Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Getting started with ChatGPT for Marketing | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOX3JDSHZQVHB2aHRXOUVrVU94NWpmTmRRU1AyazJNbDc2LVRuWU9maVIzeEZRMjN1THJvQklmc1pBZUIyLTh2Y3lJYzlZMjRwSmFRbkdodmx0RHliUWMtVmdzS0pxcThKbC1lM2FpRkFWM2NfSkgxcnVfZ2diWXAyTUJJY2JSZk1jZE94SmREZnk?oc=5",
+      "summary": "Getting started with ChatGPT for Marketing | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-12-19T20:59:57Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
     {
       "category": "Business Analysis",
       "source": "Google News · iiba.org",
@@ -50,18 +86,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/4718655ff9328fc2.jpg"
     },
     {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Using Skydive on Mac and Windows | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUUVQMGZXQWFfbnRvalV3NFdudG5wcnd5S0xqcUFRcmZ4OWd6Z2ZSUHVoV3RuZnlHOTJNOXFjYW9BN3dabHJsRldQQzRXd1JKS3dzeGhhLXB4Tm5LZjZRaUI2bnl3bk9qR0U0Y1FaY1hfMlN3dTJkdVQ0LUdPc0ZjbzlaZw?oc=5",
-      "summary": "Using Skydive on Mac and Windows | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-19T10:15:49Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
-    },
-    {
       "category": "Zoom",
       "source": "Google News · zoom.com",
       "title": "Support - Zoom",
@@ -75,18 +99,6 @@
     },
     {
       "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Using your dot on Apple Watch | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1UR21NMlVfZ2VLQl9DM2FnRDNHWFlRT1FsSVg0QklfSEFOVWhGczBfVWhDLVF2YjNkTDd2SVFLWVdrMUNzRWc2WnYwNTRXeVpuaUUwdi1oMjdycUZSYmdJQ1JMU2VDLVNlNE5kVUNvWHNpWFA2TXlLRjZ0NTJuSEU?oc=5",
-      "summary": "Using your dot on Apple Watch | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-19T08:20:40Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
-    },
-    {
-      "category": "AI",
       "source": "OpenAI News",
       "title": "Introducing GPT-Live-1.2 with full-duplex video - OpenAI",
       "url": "https://openai.com/index/introducing-gpt-live-1-2",
@@ -96,6 +108,18 @@
       "video_url": "",
       "image_kind": "article",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/0316d1946bf255e7.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Using your dot on Apple Watch | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1UR21NMlVfZ2VLQl9DM2FnRDNHWFlRT1FsSVg0QklfSEFOVWhGczBfVWhDLVF2YjNkTDd2SVFLWVdrMUNzRWc2WnYwNTRXeVpuaUUwdi1oMjdycUZSYmdJQ1JMU2VDLVNlNE5kVUNvWHNpWFA2TXlLRjZ0NTJuSEU?oc=5",
+      "summary": "Using your dot on Apple Watch | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-12-19T06:20:40Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
       "category": "Salesforce",
@@ -111,11 +135,23 @@
     },
     {
       "category": "AI",
+      "source": "OpenAI News",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work - OpenAI",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "summary": "How a small wealth firm puts ChatGPT, Codex, and dots to work OpenAI",
+      "published_at": "2026-12-19T00:17:12Z",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/1U7bMVn916hsPSjDZG1Ia7/60d0ebcd583362b6212ce63671e5729d/abundance-wealth-counselors-social.png?w=1600&h=900&fit=fill",
+      "video_url": "",
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/a0913dfd5c3a24cd.jpg"
+    },
+    {
+      "category": "AI",
       "source": "Google News · openai.com",
-      "title": "Skydive holiday promo - OpenAI Help Center",
+      "title": "Skydive holiday promo | OpenAI Help Center - OpenAI Help Center",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE05d25JTHNjbUtoLXllQ0ZON0lJQjMwdGsxbE1CeXJ6TnpKTVRKWlc5aE54QW5ybXlzWGpKcnFzWUdUeVhGakl3ZzY2bGFwTlYwTVpQVkVJT2dReFlXSFR3YlFXTHRkVzdTQ1VGQTNxM2kwei03?oc=5",
-      "summary": "Skydive holiday promo OpenAI Help Center",
-      "published_at": "2026-12-19T01:15:43Z",
+      "summary": "Skydive holiday promo | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-12-18T23:48:15Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -207,18 +243,6 @@
     },
     {
       "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Bringing Chat and Work together in ChatGPT | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYzBXNXM5OXgycHIwQ3oxeTZJckZmOWRkYjlrb1ZZbDZ3QXJHUkdBbnNyZnVMZXB1WWQwSmdBZEZoMi1IR2lVaHI2TG1oQVFuOV9JTFpJZFlZN2dTcTlFbDJjcnFhU1RBQ3g3LVJIMTM4cjlCRHI1Z1BmX1BnckFiSGV4T0tFNElFaU96T0xLZkE?oc=5",
-      "summary": "Bringing Chat and Work together in ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-18T20:13:55Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
-    },
-    {
-      "category": "AI",
       "source": "OpenAI News",
       "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research - OpenAI",
       "url": "https://openai.com/index/human-oversight-of-ai-research",
@@ -228,6 +252,18 @@
       "video_url": "",
       "image_kind": "article",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/1b7a614ec85be10a.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Issues with Codex reviews, ChatGPT Automations, and API webhooks - OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5CNlBmTW5ENGJaWkZVS0w4cXVYYXlEZXpJekRETUo5NFdRQ0hlemJzckFqeFEyUFJaNXhVMy1TVkZMVnlPOGQ1b084OGNsWFc5bXZ4aE5fbw?oc=5",
+      "summary": "Issues with Codex reviews, ChatGPT Automations, and API webhooks OpenAI",
+      "published_at": "2026-12-18T19:57:15Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
       "category": "Tech",
@@ -242,23 +278,11 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/407d511edab06a3e.jpg"
     },
     {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Getting started with ChatGPT for Marketing | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOX3JDSHZQVHB2aHRXOUVrVU94NWpmTmRRU1AyazJNbDc2LVRuWU9maVIzeEZRMjN1THJvQklmc1pBZUIyLTh2Y3lJYzlZMjRwSmFRbkdodmx0RHliUWMtVmdzS0pxcThKbC1lM2FpRkFWM2NfSkgxcnVfZ2diWXAyTUJJY2JSZk1jZE94SmREZnk?oc=5",
-      "summary": "Getting started with ChatGPT for Marketing | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-18T18:57:22Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
-    },
-    {
       "category": "Tech",
       "source": "Ars Technica",
-      "title": "Dozens of ICE critics may be unmasked as judge declines to block data demands",
+      "title": "Dozens of ICE critics may be unmasked as judge declines to block data demands - Ars Technica",
       "url": "https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/",
-      "summary": "DHS will get names of anonymous ICE critics but can’t look until a judge okays it.",
+      "summary": "Dozens of ICE critics may be unmasked as judge declines to block data demands Ars Technica",
       "published_at": "2026-12-18T18:41:54Z",
       "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2298642711-1024x648.jpg",
       "video_url": "",
@@ -338,30 +362,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/21f753171df31ecf.jpg"
     },
     {
-      "category": "Tech",
-      "source": "Ars Technica",
-      "title": "Anthropic wants to solve biology. It needs scientists’ help.",
-      "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-      "summary": "A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
-      "published_at": "2026-12-18T17:00:22Z",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2284782020-1152x648.jpg",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/1a644726ff00aa3e.jpg"
-    },
-    {
-      "category": "Salesforce",
-      "source": "Google News · developer.salesforce.com",
-      "title": "Standard Objects | Object Reference for the Salesforce Platform - Salesforce Developers",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQb2tBMllwR294X01rMk1teEU1bFB4SHpnM2x3Zk9XdmdqYzBIdGxURXJFQUQ1eVluQTFKTEZlY2lKcHVMak94Skptckd4S0RIbF93RmhueFZqcm4zb2V1UXdtSmp6eVNmcXQ4ZC1GOFZvd3N3UXk3Y1VMcmJUMDhZdnVXZkRBSU9MczEwaTltWEp2MDlUSkk2VG00U3NyYkJKdHM0X1FkdUxqRXI0b3dBTEdhZUg4eW5sQTIwam0ybWRZQ2l5MllIbmdjMHpXdw?oc=5",
-      "summary": "Standard Objects | Object Reference for the Salesforce Platform Salesforce Developers",
-      "published_at": "2026-12-18T09:18:54Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
-    },
-    {
       "category": "Zoom",
       "source": "Zoom Blog",
       "title": "AI quality assurance vs manual QA: Which one do you need?",
@@ -408,18 +408,6 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "OpenAI News",
-      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-      "published_at": "2026-12-18T00:00:00Z",
-      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/1U7bMVn916hsPSjDZG1Ia7/60d0ebcd583362b6212ce63671e5729d/abundance-wealth-counselors-social.png?w=1600&h=900&fit=fill",
-      "video_url": "",
-      "image_kind": "article",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/a0913dfd5c3a24cd.jpg"
     },
     {
       "category": "Zoom",
@@ -626,6 +614,18 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
     },
     {
+      "category": "Microsoft",
+      "source": "Google News · techcommunity.microsoft.com",
+      "title": "Resetting ASP.NET keys on Exchange servers - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNW83S3dlNHZRZ3pSSU5ISm9sVUkzQURoZ3Zqb2d3cklaX1RsR0hfZ04zUGRFZUh2aFdkT0lIZHZ3MVEtb195ajVadEpEVUVLbW9HMGlxRWJlSVRZMFE4Z1R5cmllQXBZSlgybnBXT0tIS2hJcTQ2ZGs0bl9jY1o1Mkk2R0hQamRCUGZGX1hDMnBVRkZWbHljQkU0cnB0cnR3Z1E?oc=5",
+      "summary": "Resetting ASP.NET keys on Exchange servers Microsoft Community Hub",
+      "published_at": "2026-12-15T20:37:25Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
+    },
+    {
       "category": "Business Analysis",
       "source": "Google News · iiba.org",
       "title": "Using AI to Turn Meetings into Living BA Knowledge | Analyst Catalyst Blog - IIBA",
@@ -686,36 +686,12 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
     },
     {
-      "category": "Microsoft",
-      "source": "Google News · techcommunity.microsoft.com",
-      "title": "What’s new in Microsoft Intune – December - Microsoft Community Hub",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdmt4bTNNT1o3QXg1Q0VRUU90YmlzWkI3R19FaHdHa0R0RFZYLXRZQnhhVG5IN19iOXFhTVoyZEtQOGpBX1NaQ0MtWi1fT0NtcllhT3VVY1g5LUc3blZyLU4wN0RSR052NFJuRG5yczhtdWN3QWNmeXNoSHZrczFPcXMwSHEyQ2QyeUVHUGpNSGpKRm9oUnAwamxJNXBnSWFXa1hvTUd3WGxnc3lFRW5ESlFTSFZ2Ry1yQm5JdlJKcHFLeHRK?oc=5",
-      "summary": "What’s new in Microsoft Intune – December Microsoft Community Hub",
-      "published_at": "2026-12-15T08:00:00Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
-    },
-    {
       "category": "Business Analysis",
       "source": "Google News · iiba.org",
       "title": "Megha Brahmbhatt's Credentials wallet • International Institute of Business Analysis™ | IIBA® - Emeritus",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE03Nl81aHJCOEZySW5LWmUyTHRpQ3lNRWprc21SLWZMVjZmYkpsclN1b1VqVzFROHZqa2taaHZMeGJGU3ZQT3EzS0hDNXBSQXBqa1BTMjlGQjJ2ZGhjaGpEQVZJVVA?oc=5",
       "summary": "Megha Brahmbhatt's Credentials wallet • International Institute of Business Analysis™ | IIBA® Emeritus",
       "published_at": "2026-12-14T08:00:00Z",
-      "image_url": "https://iiba.org/favicon.ico",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
-    },
-    {
-      "category": "Business Analysis",
-      "source": "Google News · iiba.org",
-      "title": "Bill Jones's Credentials wallet • International Institute of Business Analysis™ | IIBA® - Emeritus",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ES3h3bUZtbWZrYUxoRWNmS192Smo1SjFqUGkzaGp0TVNfSEJvNk1xUEJJZDkyVEZPaFI3YW9pQXRTdzVqSWw0a2JaSWFwUm5LdkNOT1lSajN4NHBDeFA2RXp1Zm4?oc=5",
-      "summary": "Bill Jones's Credentials wallet • International Institute of Business Analysis™ | IIBA® Emeritus",
-      "published_at": "2026-12-12T00:59:52Z",
       "image_url": "https://iiba.org/favicon.ico",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -806,6 +782,18 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/1d7b8bf5c4c043d9.jpg"
     },
     {
+      "category": "Business Analysis",
+      "source": "Google News · iiba.org",
+      "title": "Holiday Networking Event - Board Games with the Board and PMI! - Portland Metro IIBA",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE91dWlvNnNTUFdWbXJYNk5FT2VJMjNCQ29lNVV0ZG9TVnBQa0tVcUY2dzItaHpJblc3WlROcHdySXRVVlFuMlA0Nmt1X3VwZkMtTzZpckthX3FvdWl1VE5LZDIxdW52RUg5aGc?oc=5",
+      "summary": "Holiday Networking Event - Board Games with the Board and PMI! Portland Metro IIBA",
+      "published_at": "2026-12-07T08:00:00Z",
+      "image_url": "https://iiba.org/favicon.ico",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
+    },
+    {
       "category": "Salesforce",
       "source": "Google News · developer.salesforce.com",
       "title": "Introduction to AIforce Workshop - Salesforce Developers",
@@ -864,6 +852,18 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
+    },
+    {
+      "category": "Salesforce",
+      "source": "Salesforce Developers",
+      "title": "Bring Salesforce Developer Docs into Your AI Tools - Salesforce Developers",
+      "url": "https://developer.salesforce.com/blogs/2026/11/bring-salesforce-developer-docs-into-your-ai-tools",
+      "summary": "Bring Salesforce Developer Docs into Your AI Tools Salesforce Developers",
+      "published_at": "2026-11-24T08:00:00Z",
+      "image_url": "https://d259t2jj6zp7qm.cloudfront.net/images/20261119121043/Generic-B-9-e1795119054922.png?w=1000",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e3b68edb7f9c182c.jpg"
     }
   ],
   "sources_ok": [
