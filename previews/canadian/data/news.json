@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T00:40:05Z",
+  "updated_at": "2026-12-19T06:25:21Z",
   "articles": [
     {
       "category": "AI",
@@ -7,7 +7,43 @@
       "title": "Using Skydive on Mac and Windows | OpenAI Help Center - OpenAI Help Center",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUUVQMGZXQWFfbnRvalV3NFdudG5wcnd5S0xqcUFRcmZ4OWd6Z2ZSUHVoV3RuZnlHOTJNOXFjYW9BN3dabHJsRldQQzRXd1JKS3dzeGhhLXB4Tm5LZjZRaUI2bnl3bk9qR0U0Y1FaY1hfMlN3dTJkdVQ0LUdPc0ZjbzlaZw?oc=5",
       "summary": "Using Skydive on Mac and Windows | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-19T00:02:36Z",
+      "published_at": "2026-12-19T06:09:21Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
+    {
+      "category": "Salesforce",
+      "source": "Salesforce Developers",
+      "title": "Builder Central を Developer Edition で試す：日本語のプロンプトからアプリを作る流れ",
+      "url": "https://developer.salesforce.com/blogs/2026/12/builder-central-developer-edition-jp",
+      "summary": "Builder Central を Developer Edition で試しました。日本語のプロンプトから、カスタムオブジェクト・フロー・権限セットまでを組み立てて組織に公開し、アプリとして使うまでを画面付きで紹介します。 The post Builder Central を Developer Edition で試す：日本語のプロンプトからアプリを作る流れ appeared first on Salesforce…",
+      "published_at": "2026-12-19T05:13:30Z",
+      "image_url": "https://d259t2jj6zp7qm.cloudfront.net/images/20261218211759/thumbnail-1280x720-1.png?w=1280",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/ced2794d5473ad3e.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Skydive holiday promo - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE05d25JTHNjbUtoLXllQ0ZON0lJQjMwdGsxbE1CeXJ6TnpKTVRKWlc5aE54QW5ybXlzWGpKcnFzWUdUeVhGakl3ZzY2bGFwTlYwTVpQVkVJT2dReFlXSFR3YlFXTHRkVzdTQ1VGQTNxM2kwei03?oc=5",
+      "summary": "Skydive holiday promo OpenAI Help Center",
+      "published_at": "2026-12-19T01:24:03Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Using your dot on Apple Watch | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1UR21NMlVfZ2VLQl9DM2FnRDNHWFlRT1FsSVg0QklfSEFOVWhGczBfVWhDLVF2YjNkTDd2SVFLWVdrMUNzRWc2WnYwNTRXeVpuaUUwdi1oMjdycUZSYmdJQ1JMU2VDLVNlNE5kVUNvWHNpWFA2TXlLRjZ0NTJuSEU?oc=5",
+      "summary": "Using your dot on Apple Watch | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-12-19T00:16:33Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -76,26 +112,14 @@
     {
       "category": "Tech",
       "source": "Ars Technica",
-      "title": "State Department takes systems offline amid cybersecurity investigation",
+      "title": "State Department takes systems offline amid cybersecurity investigation - Ars Technica",
       "url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
-      "summary": "The shutdown comes amid active exploitation of a critical Windows flaw.",
+      "summary": "State Department takes systems offline amid cybersecurity investigation Ars Technica",
       "published_at": "2026-12-18T20:48:59Z",
       "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Exterior_of_the_United_States_Department_of_State_Harry_S_Truman_Building-1152x648.jpg",
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c148a044ece36c27.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "OpenAI News",
-      "title": "Introducing GPT-Live-1.2 with full-duplex video - OpenAI",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "summary": "Introducing GPT-Live-1.2 with full-duplex video OpenAI",
-      "published_at": "2026-12-18T20:10:59Z",
-      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill",
-      "video_url": "",
-      "image_kind": "article",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/0316d1946bf255e7.jpg"
     },
     {
       "category": "AI",
@@ -108,18 +132,6 @@
       "video_url": "",
       "image_kind": "article",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/1b7a614ec85be10a.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Issues with Codex reviews, ChatGPT Automations, and API webhooks - OpenAI",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE93aVVKLVhXMjZnQXEzeTEzd1U3a0FHbXg3TGs2blpqUVJManBjcF9kNzNRbkRWN1lFNEdZZmU1Vi1PaVg0dTVCa0RCRHpxQm81NV84blFoaE5idVNQN3l4Ynp6bEYyS0ktRm8tSFR0SQ?oc=5",
-      "summary": "Issues with Codex reviews, ChatGPT Automations, and API webhooks OpenAI",
-      "published_at": "2026-12-18T19:57:15Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
       "category": "Tech",
@@ -243,6 +255,18 @@
     },
     {
       "category": "AI",
+      "source": "OpenAI News",
+      "title": "Introducing GPT‑Live‑1.2 with full-duplex video - OpenAI Developer Community",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "summary": "Introducing GPT‑Live‑1.2 with full-duplex video OpenAI Developer Community",
+      "published_at": "2026-12-18T16:44:26Z",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill",
+      "video_url": "",
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/0316d1946bf255e7.jpg"
+    },
+    {
+      "category": "AI",
       "source": "Google News · openai.com",
       "title": "Elevated errors across ChatGPT plans (Plus, Pro, Business, Team) - OpenAI",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA5eG91YzIxbE5sRWtXQmgzaVVGMlZUV0EyRHZtYzJTWU41ZHJiRUtsSVN4Mk01TUotcV9fbUQ0cUh4MnhKZjBUaVV1elpSMFpCN3RacDItS0xETS1SMWd1bHVSWmNkUVcySDNQbFMxbw?oc=5",
@@ -266,16 +290,16 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Elevated errors with ChatGPT Work conversations - OpenAI",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1TMFNnaWR4Q05pZE9DcHhUWDhTLVlXbUlKd0h0WHVlT1lzNWtXZF9OdEJqYU1ETG9SbDVzWkc2c3Z3MTd1MDB3Wi1hZzdjV0hUcHRKeXhQQ2xDMkp4eGdJN2l1cHhtUHVsbW9NZGJaSQ?oc=5",
-      "summary": "Elevated errors with ChatGPT Work conversations OpenAI",
-      "published_at": "2026-12-18T03:26:40Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
+      "category": "Salesforce",
+      "source": "Google News · developer.salesforce.com",
+      "title": "Standard Objects | Object Reference for the Salesforce Platform - Salesforce Developers",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQb2tBMllwR294X01rMk1teEU1bFB4SHpnM2x3Zk9XdmdqYzBIdGxURXJFQUQ1eVluQTFKTEZlY2lKcHVMak94Skptckd4S0RIbF93RmhueFZqcm4zb2V1UXdtSmp6eVNmcXQ4ZC1GOFZvd3N3UXk3Y1VMcmJUMDhZdnVXZkRBSU9MczEwaTltWEp2MDlUSkk2VG00U3NyYkJKdHM0X1FkdUxqRXI0b3dBTEdhZUg4eW5sQTIwam0ybWRZQ2l5MllIbmdjMHpXdw?oc=5",
+      "summary": "Standard Objects | Object Reference for the Salesforce Platform Salesforce Developers",
+      "published_at": "2026-12-18T09:18:54Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
       "video_url": "",
       "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
     },
     {
       "category": "Zoom",
@@ -304,10 +328,10 @@
     {
       "category": "AI",
       "source": "Google News · openai.com",
-      "title": "Skydive holiday promo - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE05d25JTHNjbUtoLXllQ0ZON0lJQjMwdGsxbE1CeXJ6TnpKTVRKWlc5aE54QW5ybXlzWGpKcnFzWUdUeVhGakl3ZzY2bGFwTlYwTVpQVkVJT2dReFlXSFR3YlFXTHRkVzdTQ1VGQTNxM2kwei03?oc=5",
-      "summary": "Skydive holiday promo OpenAI Help Center",
-      "published_at": "2026-12-18T01:10:42Z",
+      "title": "How Many Paying Subscribers Are Cancelling Following the December 2026 Changes? - OpenAI Developer Community",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWk4wQlNGOVl1MlE5RFhLSnhMUTRjZXlqbmlRSjVJQUFmcTJjWnJHaVV0OFhQN2IwN1dKN0YxY3JXLS1oM0NBdGlMeEhQZVhzY05vb1FfTEo2Y0IzbXJOSlh3UEZCbHhRM0FtWkFCWTNza1JoLXpuN0pJdGtKZ0xadlZhSlVDX21kODBkVU0wdS1UOXZMMWVvMDl1eC1ONnV5RzZSckRrOXo0ckxSSW1nUnZqUjljNTdG?oc=5",
+      "summary": "How Many Paying Subscribers Are Cancelling Following the December 2026 Changes? OpenAI Developer Community",
+      "published_at": "2026-12-18T00:53:04Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -316,10 +340,10 @@
     {
       "category": "AI",
       "source": "Google News · openai.com",
-      "title": "How Many Paying Subscribers Are Cancelling Following the December 2026 Changes? - OpenAI Developer Community",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWk4wQlNGOVl1MlE5RFhLSnhMUTRjZXlqbmlRSjVJQUFmcTJjWnJHaVV0OFhQN2IwN1dKN0YxY3JXLS1oM0NBdGlMeEhQZVhzY05vb1FfTEo2Y0IzbXJOSlh3UEZCbHhRM0FtWkFCWTNza1JoLXpuN0pJdGtKZ0xadlZhSlVDX21kODBkVU0wdS1UOXZMMWVvMDl1eC1ONnV5RzZSckRrOXo0ckxSSW1nUnZqUjljNTdG?oc=5",
-      "summary": "How Many Paying Subscribers Are Cancelling Following the December 2026 Changes? OpenAI Developer Community",
-      "published_at": "2026-12-18T00:53:04Z",
+      "title": "Issue creating new support requests - OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9kUGY3dW9wUk44WGtkN3JGYTJtbVVfRkM1NDA3N1I5aUxvVTdjVGtGeDhsMFNhb0hwY2ZYclZTNDRRd0RRUHMtVUhQY1g5Wm5EeDdqVHl3MlFMSGU4a2Q5T0hhNlZUM3dHNzBNd2R4dw?oc=5",
+      "summary": "Issue creating new support requests OpenAI",
+      "published_at": "2026-12-18T00:45:25Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -338,18 +362,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
     },
     {
-      "category": "Business Analysis",
-      "source": "Google News · iiba.org",
-      "title": "2026 in Review: Enabling Confidence - IIBA",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYzFXRTBkSVFXNE5ScGRDZUpQOHNIWEpkaUdoaVJKWWRNWFZwTXIwX2g0WnUxenJOeE5LMzE3c2hrSXc5ZE1Jb0N4enR3Wlp0Y1hXTF91WENoWHpVdFpsQ1pCZVBGX0hrT0xOMnNMOE1rVFdKNkdDTVFaaWpQZWZ4dEtUTkNOTEU?oc=5",
-      "summary": "2026 in Review: Enabling Confidence IIBA",
-      "published_at": "2026-12-17T22:43:54Z",
-      "image_url": "https://iiba.org/favicon.ico",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
-    },
-    {
       "category": "Zoom",
       "source": "Google News · zoom.com",
       "title": "Zoom Scheduler for WordPress and WooCommerce - Zoom",
@@ -360,6 +372,18 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
+    },
+    {
+      "category": "Microsoft",
+      "source": "Google News · techcommunity.microsoft.com",
+      "title": "Protect against Agentic Offensive Frameworks with Microsoft Defender and Microsoft Perception - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOMFRSYUZYNzZuNWxVTU9NZ2tqV01xZ3VzaGRCaDhaNnU4ZTYwd0EwRlZZUnpkRFdTeG1DSGNCQkVTYkZjX1RseUV3ZnVNWkRrYUZnVHdRWnlsSmUzOTdFY3Nja2FMLXBWVHEwLXp3Um9PNGxMRlNiVERVVUN6SWtFalBGMXBTVjgyZEc3TkdGVmoxVFpqSms1LTJxaWZhNEJmWlhUSTFITkVjVFhyMzJ0NDBtWUloUXA4U3p5WlBEWVgxejRRTFNZZG5nRFdUd1FRRVhtR1hVM2ZiWEhqVnRFNmxwLUpTTEFnaWlybk16LXg?oc=5",
+      "summary": "Protect against Agentic Offensive Frameworks with Microsoft Defender and Microsoft Perception Microsoft Community Hub",
+      "published_at": "2026-12-17T19:25:37Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
     },
     {
       "category": "Microsoft",
@@ -554,18 +578,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/89c9fe8ca31beb5d.jpg"
     },
     {
-      "category": "Microsoft",
-      "source": "Google News · techcommunity.microsoft.com",
-      "title": "Your plugins, available across all apps - Microsoft Community Hub",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYlZEQzNXUklSZWZJXzRTaHZDNTYzOHM3ZVRtam5wbWZoTHE3V1hveURTd3Qzd3UtUmdpak5uSUlGdW10MXQ2QXVpWFktNk9EdHUzYVpIbEszZm1FaU9ZaHFmejJxMzBoSlRkb0NyMzRGenRORTRhM0pQNVQyMi1oTnVVaWk0STZ4b05pVkQ5a0tHbHdYbUh1S1NjaWlQV0hfSi05dERoWXRuNDc3OXRF?oc=5",
-      "summary": "Your plugins, available across all apps Microsoft Community Hub",
-      "published_at": "2026-12-15T20:06:28Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
-    },
-    {
       "category": "Business Analysis",
       "source": "Google News · iiba.org",
       "title": "Using AI to Turn Meetings into Living BA Knowledge | Analyst Catalyst Blog - IIBA",
@@ -576,18 +588,6 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
-    },
-    {
-      "category": "Microsoft",
-      "source": "Google News · techcommunity.microsoft.com",
-      "title": "What's new in Microsoft Entra PIM: just-in-time access for the teams around you - Microsoft Community Hub",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPSmFuU1lVQ05SNUxTSEs3dDl5ajFMOFJsUWgxTURjcGk1U21sLWc3bEFGTjVzWmNHaXdJZGNDZVRIMUpabmhQZ0w1Z3pSN29IQ241cmpxZ3E2ZHFiS29Gb2pIOTBlVFRGVU0yZFdLMDN2TkV4OUxKZEVXZElhRTFOckJ2azI5Z3owaXNBSEpYYWU2OW92T3BiNXpFZEJVLUlFUVJnYjdxSkJCZzVoQmRMNktMejBZb3ZzcGRCTzhtMWtkUmoxaVh3SmY2N2hZb0FTWk9xWkp1NWt0dG1GeTFqbw?oc=5",
-      "summary": "What's new in Microsoft Entra PIM: just-in-time access for the teams around you Microsoft Community Hub",
-      "published_at": "2026-12-15T18:01:53Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
     },
     {
       "category": "Salesforce",
@@ -643,6 +643,18 @@
       "title": "Azure AI Gateway for Foundry Models with AzAPI - Microsoft Community Hub",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORnZ6SUVHbTdQQkdpLW1reE5iWVBCVEI5RTEwYjNkNnZTZDBmeUVwUkNZbDBYMHExcDVrS1d6MEFOd3MwamVKQTdYV3VXYjZ0TGRYYzNEaFBFdU5UTXhFczZBRFVpYTY0TGNMUWhmVzhyaXlVSHdaenlYZ1oxcDNvNXhwWnJwWlVFamlkTVVSZ2VSQTBXbFFmLUxMZVRSZ0l4bjlPUngtbVozQi1Pc2tZeHdUaDVxbGNi?oc=5",
       "summary": "Azure AI Gateway for Foundry Models with AzAPI Microsoft Community Hub",
+      "published_at": "2026-12-15T08:00:00Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
+    },
+    {
+      "category": "Microsoft",
+      "source": "Google News · techcommunity.microsoft.com",
+      "title": "Ask Microsoft Security: Defending against ARTEX and AI-powered attacks - Microsoft Security Community - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbERHRUk5ZkxGTC1tN3dkZUgtTmNOUmdzYjNpQ05iYWs1TXFRcGlmbVFLdERqTHBkS19fa1NwT3RHUTZ0ckFLZzBDcWRrMHc5d1M0NHJLRzYzVFBvSzc0Nk9HaVRRQlJ3X01LbEhDMnhTNjdEc0tuMHI5cFdjc2MxakxrcFNZNHFDUzBJYjVaSHFpVzY3Vlg4V0szcktpSEk2a2xWck1aY3Q0OHVmbmZhaWJkX2hvaXFPRm41WEgtLUdINF9DWEhLVjhJTVBKMXNxUXBEcmxULWlyM08xZ3c?oc=5",
+      "summary": "Ask Microsoft Security: Defending against ARTEX and AI-powered attacks - Microsoft Security Community Microsoft Community Hub",
       "published_at": "2026-12-15T08:00:00Z",
       "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
       "video_url": "",
@@ -748,18 +760,6 @@
     {
       "category": "Business Analysis",
       "source": "Google News · iiba.org",
-      "title": "Full! IIBA UK Birmingham; Reflect, Connect and Look Ahead - IIBA UK",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Sa3BYb3BhRndsX2VwUHRZY2ZNeGZWcmJ2R25rSkwxenB4VGZ0Y1BnQkdKTEdHQk5OUFc5UXdabUN0TWpEYUhPUTVqbDhncmF4T1NralFNLXY5Tmg2SXRTVktGZl9xZU0?oc=5",
-      "summary": "Full! IIBA UK Birmingham; Reflect, Connect and Look Ahead IIBA UK",
-      "published_at": "2026-12-09T15:16:33Z",
-      "image_url": "https://iiba.org/favicon.ico",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
-    },
-    {
-      "category": "Business Analysis",
-      "source": "Google News · iiba.org",
       "title": "The Dashboard Was Right. The Decision Was Wrong. - IIBA",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPb09ENTJqLXA1QXNjSUVUelhNTThfMEFQYjhrZjlMeVpNcFU1X3VydG1PS3BrbEFXSTNQOFZhZV9VRlNZWWxRZVJ3TlFQMHdYRTVldnh6UmZmbTl1R2NLMUZyUURZR253VUdQXzRKTmYtVXhPWmFRbWFlakVaMnRuUzRuQWk0d2Fabm1BR0c0a2M1UjhPcXpN?oc=5",
       "summary": "The Dashboard Was Right. The Decision Was Wrong. IIBA",
@@ -780,6 +780,30 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/1d7b8bf5c4c043d9.jpg"
+    },
+    {
+      "category": "Business Analysis",
+      "source": "Adaptive US",
+      "title": "Business Model Canvas Explained with Worked Out Example",
+      "url": "https://www.adaptiveus.com/blog/business-model-canvas/",
+      "summary": "Introduction How does an organization create, deliver and earn from value? Most business analysts can answer that for one project. Answering it for a whole enterprise on a single page is harder. The Business Mo…",
+      "published_at": "2026-12-07T03:59:42Z",
+      "image_url": "https://7768311.fs1.hubspotusercontent-na1.net/hubfs/7768311/chub_backup/Blog%20Hero%20Header.webp",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/31b07726c4c74d72.jpg"
+    },
+    {
+      "category": "Business Analysis",
+      "source": "Google News · iiba.org",
+      "title": "IIBA-Phoenix Chapter 20th Anniversary Gala - IIBA-Phoenix",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZ3JfeWVTX1k3UW85MFgwZGJGRzdxeGlFUmlkcGlwY1JDd0NxbHB4Wm5MeXRWazdDd3U3SWxjLVFJb0JaZnlua0YycmRzNFlfS3BGYjNQdjJpbVNva3pwNjBhMU1DYkd1dW1BalBTbjhGMVdJdFc5ZUNjX2NIcEZPMg?oc=5",
+      "summary": "IIBA-Phoenix Chapter 20th Anniversary Gala IIBA-Phoenix",
+      "published_at": "2026-12-06T18:14:56Z",
+      "image_url": "https://iiba.org/favicon.ico",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
     },
     {
       "category": "Salesforce",
@@ -820,26 +844,14 @@
     {
       "category": "Salesforce",
       "source": "Salesforce Developers",
-      "title": "Code Extensions: Call Generative Models from Scripts and Functions - Salesforce Developers",
+      "title": "Code Extensions: Call Generative Models from Scripts and Functions",
       "url": "https://developer.salesforce.com/blogs/2026/12/code-extensions-call-generative-models-from-scripts-and-functions",
-      "summary": "Code Extensions: Call Generative Models from Scripts and Functions Salesforce Developers",
-      "published_at": "2026-12-03T08:00:00Z",
+      "summary": "Learn how to use generative model callouts in Data 360 code extension scripts and functions to enrich data, summarize support cases, and customize search index chunking. The post Code Extensions: Call Generativ…",
+      "published_at": "2026-12-03T16:00:41Z",
       "image_url": "https://d259t2jj6zp7qm.cloudfront.net/images/20261203070559/Generic-C-10-e1796310371501.png?w=1000",
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/20e40b3b1ce53347.jpg"
-    },
-    {
-      "category": "Salesforce",
-      "source": "Google News · developer.salesforce.com",
-      "title": "DepreciationPlan - Salesforce Developers",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVXJQQlpxM2w3TE5pTzJReGI3Vlh0RkpVcGd3VWl2bXVOUUhvNmQ5V0JVbU1HVjhDeTYtaWEyOFdnZXVNMmFiRU5fNnAwMWRQZ1d6QUEyRTJjMWFkWHlXS3FGYVpHOHlTNmFOd0Vta2h5aVpoRjVlMElyaFNUUGJoT1FfSzJVUHhkOXFuTm1SNC1lN0xEUVVwRFZ4dkpjUHR6dlQ1N1ktR2pnRmdqX1RYYjVCRDVLTGRTYnhzZg?oc=5",
-      "summary": "DepreciationPlan Salesforce Developers",
-      "published_at": "2026-11-27T10:27:02Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
     },
     {
       "category": "Salesforce",
@@ -852,18 +864,6 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/e3b68edb7f9c182c.jpg"
-    },
-    {
-      "category": "Salesforce",
-      "source": "Google News · developer.salesforce.com",
-      "title": "Salesforce Connect Developer Guide - Salesforce Developers",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQc0llcTRPenhkSk5RbE9HVF92bVdFU3FlUUhlbF82SzZwWmlHVE1IVWRORjJBLTMtRXlhaDBWYVZGUHEySEV4T3M3Nzl3eVNuX3dUYndDZHV6aE85cU9IaWVhQlpyc2lMakZIWUtRUEgycnJMdEtUYkdQWEsxclRlSi1GLVFqUW51WXhqUFEwN3MwM2dIdVFKUDhrbw?oc=5",
-      "summary": "Salesforce Connect Developer Guide Salesforce Developers",
-      "published_at": "2026-11-20T15:50:43Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
     }
   ],
   "sources_ok": [
