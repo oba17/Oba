@@ -1,12 +1,72 @@
 {
-  "updated_at": "2026-12-18T21:13:14Z",
+  "updated_at": "2026-12-19T00:40:05Z",
   "articles": [
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Using Skydive on Mac and Windows | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUUVQMGZXQWFfbnRvalV3NFdudG5wcnd5S0xqcUFRcmZ4OWd6Z2ZSUHVoV3RuZnlHOTJNOXFjYW9BN3dabHJsRldQQzRXd1JKS3dzeGhhLXB4Tm5LZjZRaUI2bnl3bk9qR0U0Y1FaY1hfMlN3dTJkdVQ0LUdPc0ZjbzlaZw?oc=5",
+      "summary": "Using Skydive on Mac and Windows | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-12-19T00:02:36Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
     {
       "category": "Tech",
       "source": "Ars Technica",
-      "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
+      "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
+      "url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
+      "summary": "During recycling, the carbon dioxide gets captured into a mineral.",
+      "published_at": "2026-12-18T23:23:02Z",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Guanidine-3D-balls-1100x648.jpg",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/06831d18256cf321.jpg"
+    },
+    {
+      "category": "Tech",
+      "source": "Ars Technica",
+      "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+      "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+      "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
+      "published_at": "2026-12-18T22:55:08Z",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2269291981-1024x648.jpg",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/6bd9fd02f2e55a1a.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "OpenAI News",
+      "title": "From better models to faster inference with Etched - OpenAI",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "summary": "From better models to faster inference with Etched OpenAI",
+      "published_at": "2026-12-18T22:28:49Z",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&h=900&fit=fill",
+      "video_url": "",
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/380db10229804c0b.jpg"
+    },
+    {
+      "category": "Tech",
+      "source": "Ars Technica",
+      "title": "Mom sues Google, says Gemini urged teen daughter to run away - Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+      "summary": "Mom sues Google, says Gemini urged teen daughter to run away Ars Technica",
+      "published_at": "2026-12-18T21:59:31Z",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2200734588-1152x648-1797630075.jpg",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/4a1e796a27e8cee6.jpg"
+    },
+    {
+      "category": "Tech",
+      "source": "Ars Technica",
+      "title": "Here’s the roadmap for Starship’s first flight from Florida’s Space Coast - Ars Technica",
       "url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
-      "summary": "Fueling tests, engine integration, static fires, and another transoceanic shipment await.",
+      "summary": "Here’s the roadmap for Starship’s first flight from Florida’s Space Coast Ars Technica",
       "published_at": "2026-12-18T21:06:44Z",
       "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/booster_ksc_gigabay-1152x648.jpg",
       "video_url": "",
@@ -52,10 +112,10 @@
     {
       "category": "AI",
       "source": "Google News · openai.com",
-      "title": "Using Skydive on Mac and Windows | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9OclVTVFk2YzlCODNnVGxKMmctQzNlUlZ0bHRzVVRBNzJyazdwbEVTVi14UGo1aFUwS1B6X3NyWGNnSENoZXgtU3k2cWpmT3VZQnR2LXhUdWJCbnpzTm5rbFlTa3QtZWp2SXBNQXNrc2d0ZmhwSGhWYUFn?oc=5",
-      "summary": "Using Skydive on Mac and Windows | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-18T20:03:16Z",
+      "title": "Issues with Codex reviews, ChatGPT Automations, and API webhooks - OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE93aVVKLVhXMjZnQXEzeTEzd1U3a0FHbXg3TGs2blpqUVJManBjcF9kNzNRbkRWN1lFNEdZZmU1Vi1PaVg0dTVCa0RCRHpxQm81NV84blFoaE5idVNQN3l4Ynp6bEYyS0ktRm8tSFR0SQ?oc=5",
+      "summary": "Issues with Codex reviews, ChatGPT Automations, and API webhooks OpenAI",
+      "published_at": "2026-12-18T19:57:15Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -158,18 +218,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/21f753171df31ecf.jpg"
     },
     {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Using your dot on Apple Watch | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1UR21NMlVfZ2VLQl9DM2FnRDNHWFlRT1FsSVg0QklfSEFOVWhGczBfVWhDLVF2YjNkTDd2SVFLWVdrMUNzRWc2WnYwNTRXeVpuaUUwdi1oMjdycUZSYmdJQ1JMU2VDLVNlNE5kVUNvWHNpWFA2TXlLRjZ0NTJuSEU?oc=5",
-      "summary": "Using your dot on Apple Watch | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-18T17:07:36Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
-    },
-    {
       "category": "Tech",
       "source": "Ars Technica",
       "title": "Anthropic wants to solve biology. It needs scientists’ help.",
@@ -206,18 +254,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
-      "category": "Tech",
-      "source": "Ars Technica",
-      "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
-      "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
-      "summary": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
-      "published_at": "2026-12-18T16:33:45Z",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c31d38b722fe688e.jpg"
-    },
-    {
       "category": "AI",
       "source": "Google News · openai.com",
       "title": "GPT-Live-1.2 system card - OpenAI",
@@ -228,42 +264,6 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
-    },
-    {
-      "category": "Tech",
-      "source": "Ars Technica",
-      "title": "Smartphones have been two-handed devices for years—wide foldables make it official - Ars Technica",
-      "url": "https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official/",
-      "summary": "Smartphones have been two-handed devices for years—wide foldables make it official Ars Technica",
-      "published_at": "2026-12-18T15:47:52Z",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/Galaxy-Z8-1-1152x648.jpg",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/d0a3a233c87ae0ff.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Bringing Chat and Work together in ChatGPT | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYzBXNXM5OXgycHIwQ3oxeTZJckZmOWRkYjlrb1ZZbDZ3QXJHUkdBbnNyZnVMZXB1WWQwSmdBZEZoMi1IR2lVaHI2TG1oQVFuOV9JTFpJZFlZN2dTcTlFbDJjcnFhU1RBQ3g3LVJIMTM4cjlCRHI1Z1BmX1BnckFiSGV4T0tFNElFaU96T0xLZkE?oc=5",
-      "summary": "Bringing Chat and Work together in ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-18T15:47:51Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
-    },
-    {
-      "category": "Tech",
-      "source": "Ars Technica",
-      "title": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?",
-      "url": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/",
-      "summary": "\"Could there be a spot that could do that without putting the population at risk?\"",
-      "published_at": "2026-12-18T12:00:01Z",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/NHQ20261217_admin_0003large-1152x648.jpg",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/a1a52266e1407268.jpg"
     },
     {
       "category": "AI",
@@ -304,10 +304,10 @@
     {
       "category": "AI",
       "source": "Google News · openai.com",
-      "title": "How Many Paying Subscribers Are Cancelling Following the December 2026 Changes? - OpenAI Developer Community",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWk4wQlNGOVl1MlE5RFhLSnhMUTRjZXlqbmlRSjVJQUFmcTJjWnJHaVV0OFhQN2IwN1dKN0YxY3JXLS1oM0NBdGlMeEhQZVhzY05vb1FfTEo2Y0IzbXJOSlh3UEZCbHhRM0FtWkFCWTNza1JoLXpuN0pJdGtKZ0xadlZhSlVDX21kODBkVU0wdS1UOXZMMWVvMDl1eC1ONnV5RzZSckRrOXo0ckxSSW1nUnZqUjljNTdG?oc=5",
-      "summary": "How Many Paying Subscribers Are Cancelling Following the December 2026 Changes? OpenAI Developer Community",
-      "published_at": "2026-12-18T00:53:04Z",
+      "title": "Skydive holiday promo - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE05d25JTHNjbUtoLXllQ0ZON0lJQjMwdGsxbE1CeXJ6TnpKTVRKWlc5aE54QW5ybXlzWGpKcnFzWUdUeVhGakl3ZzY2bGFwTlYwTVpQVkVJT2dReFlXSFR3YlFXTHRkVzdTQ1VGQTNxM2kwei03?oc=5",
+      "summary": "Skydive holiday promo OpenAI Help Center",
+      "published_at": "2026-12-18T01:10:42Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -316,10 +316,10 @@
     {
       "category": "AI",
       "source": "Google News · openai.com",
-      "title": "Issue creating new support requests - OpenAI",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9kUGY3dW9wUk44WGtkN3JGYTJtbVVfRkM1NDA3N1I5aUxvVTdjVGtGeDhsMFNhb0hwY2ZYclZTNDRRd0RRUHMtVUhQY1g5Wm5EeDdqVHl3MlFMSGU4a2Q5T0hhNlZUM3dHNzBNd2R4dw?oc=5",
-      "summary": "Issue creating new support requests OpenAI",
-      "published_at": "2026-12-18T00:45:25Z",
+      "title": "How Many Paying Subscribers Are Cancelling Following the December 2026 Changes? - OpenAI Developer Community",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWk4wQlNGOVl1MlE5RFhLSnhMUTRjZXlqbmlRSjVJQUFmcTJjWnJHaVV0OFhQN2IwN1dKN0YxY3JXLS1oM0NBdGlMeEhQZVhzY05vb1FfTEo2Y0IzbXJOSlh3UEZCbHhRM0FtWkFCWTNza1JoLXpuN0pJdGtKZ0xadlZhSlVDX21kODBkVU0wdS1UOXZMMWVvMDl1eC1ONnV5RzZSckRrOXo0ckxSSW1nUnZqUjljNTdG?oc=5",
+      "summary": "How Many Paying Subscribers Are Cancelling Following the December 2026 Changes? OpenAI Developer Community",
+      "published_at": "2026-12-18T00:53:04Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -360,6 +360,18 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
+    },
+    {
+      "category": "Microsoft",
+      "source": "Google News · techcommunity.microsoft.com",
+      "title": "Microsoft Credentials Roundup: December 2026 - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOVAtS3ZVMTlwZTZROHVCcWFFT1VybWFES2pmV3RXYi11VU5UdW5ud0xibHpRREFQSzlVSkF4di02TVRyejVwekRaSnpMTmRja0M4RHFTNk1ZX3JEY01NcVg0eFFrRDBjUW83YWw3dnRxY3pNT1pxUEhCci1pbjBmR0wzdTZkamJsMHZDeklhMFlmZVN6akt0R2VsNV83WndqenpVZ3RneFdybjVx?oc=5",
+      "summary": "Microsoft Credentials Roundup: December 2026 Microsoft Community Hub",
+      "published_at": "2026-12-17T17:46:32Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
     },
     {
       "category": "Zoom",
@@ -638,18 +650,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
     },
     {
-      "category": "Microsoft",
-      "source": "Google News · techcommunity.microsoft.com",
-      "title": "Ask Microsoft Security: Defending against ARTEX and AI-powered attacks - Microsoft Community Hub",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbERHRUk5ZkxGTC1tN3dkZUgtTmNOUmdzYjNpQ05iYWs1TXFRcGlmbVFLdERqTHBkS19fa1NwT3RHUTZ0ckFLZzBDcWRrMHc5d1M0NHJLRzYzVFBvSzc0Nk9HaVRRQlJ3X01LbEhDMnhTNjdEc0tuMHI5cFdjc2MxakxrcFNZNHFDUzBJYjVaSHFpVzY3Vlg4V0szcktpSEk2a2xWck1aY3Q0OHVmbmZhaWJkX2hvaXFPRm41WEgtLUdINF9DWEhLVjhJTVBKMXNxUXBEcmxULWlyM08xZ3c?oc=5",
-      "summary": "Ask Microsoft Security: Defending against ARTEX and AI-powered attacks Microsoft Community Hub",
-      "published_at": "2026-12-15T08:00:00Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
-    },
-    {
       "category": "Zoom",
       "source": "Zoom Blog",
       "title": "The hidden cost of juggling multiple collaboration vendors",
@@ -831,6 +831,18 @@
     },
     {
       "category": "Salesforce",
+      "source": "Google News · developer.salesforce.com",
+      "title": "DepreciationPlan - Salesforce Developers",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVXJQQlpxM2w3TE5pTzJReGI3Vlh0RkpVcGd3VWl2bXVOUUhvNmQ5V0JVbU1HVjhDeTYtaWEyOFdnZXVNMmFiRU5fNnAwMWRQZ1d6QUEyRTJjMWFkWHlXS3FGYVpHOHlTNmFOd0Vta2h5aVpoRjVlMElyaFNUUGJoT1FfSzJVUHhkOXFuTm1SNC1lN0xEUVVwRFZ4dkpjUHR6dlQ1N1ktR2pnRmdqX1RYYjVCRDVLTGRTYnhzZg?oc=5",
+      "summary": "DepreciationPlan Salesforce Developers",
+      "published_at": "2026-11-27T10:27:02Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
+    },
+    {
+      "category": "Salesforce",
       "source": "Salesforce Developers",
       "title": "Bring Salesforce Developer Docs into Your AI Tools - Salesforce Developers",
       "url": "https://developer.salesforce.com/blogs/2026/11/bring-salesforce-developer-docs-into-your-ai-tools",
@@ -848,18 +860,6 @@
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQc0llcTRPenhkSk5RbE9HVF92bVdFU3FlUUhlbF82SzZwWmlHVE1IVWRORjJBLTMtRXlhaDBWYVZGUHEySEV4T3M3Nzl3eVNuX3dUYndDZHV6aE85cU9IaWVhQlpyc2lMakZIWUtRUEgycnJMdEtUYkdQWEsxclRlSi1GLVFqUW51WXhqUFEwN3MwM2dIdVFKUDhrbw?oc=5",
       "summary": "Salesforce Connect Developer Guide Salesforce Developers",
       "published_at": "2026-11-20T15:50:43Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
-    },
-    {
-      "category": "Salesforce",
-      "source": "Google News · developer.salesforce.com",
-      "title": "Get Started with the Salesforce Connect Cross-Org Adapter - Salesforce Developers",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdFd6czNrXzB5enpseXVkMEVCMHU0WElNVEtjenNRQWM3eHdsMG5XU3VyYTlCTzJXTTBkdUdYbDgtTk1mODZUaUhaV3RkYTlKM2h5b1FLNWRFTDdjQngzNlVXODR1aUd2bWh2RGZQSFloYVJlanhaODEyeDIxdXU3RTJiTkZQbFpJeVQ1YjI2NF9oS250VHl1VDRoanJwMko5NkhESHRwWDlydw?oc=5",
-      "summary": "Get Started with the Salesforce Connect Cross-Org Adapter Salesforce Developers",
-      "published_at": "2026-11-20T15:15:37Z",
       "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
       "video_url": "",
       "image_kind": "publisher_logo",
