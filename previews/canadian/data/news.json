@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-19T06:25:21Z",
+  "updated_at": "2026-12-19T13:21:25Z",
   "articles": [
     {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Using Skydive on Mac and Windows | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUUVQMGZXQWFfbnRvalV3NFdudG5wcnd5S0xqcUFRcmZ4OWd6Z2ZSUHVoV3RuZnlHOTJNOXFjYW9BN3dabHJsRldQQzRXd1JKS3dzeGhhLXB4Tm5LZjZRaUI2bnl3bk9qR0U0Y1FaY1hfMlN3dTJkdVQ0LUdPc0ZjbzlaZw?oc=5",
-      "summary": "Using Skydive on Mac and Windows | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-19T06:09:21Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
+      "category": "Tech",
+      "source": "Ars Technica",
+      "title": "Trump aims to cement lax methane rules for oil and gas",
+      "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
+      "summary": "The administration hopes to end a long battle over emissions from oilfield infrastructure.",
+      "published_at": "2026-12-19T12:15:32Z",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2017/10/GettyImages-506079846-1152x648.jpg",
       "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/4718655ff9328fc2.jpg"
     },
     {
       "category": "Salesforce",
@@ -24,30 +24,6 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/ced2794d5473ad3e.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Skydive holiday promo - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE05d25JTHNjbUtoLXllQ0ZON0lJQjMwdGsxbE1CeXJ6TnpKTVRKWlc5aE54QW5ybXlzWGpKcnFzWUdUeVhGakl3ZzY2bGFwTlYwTVpQVkVJT2dReFlXSFR3YlFXTHRkVzdTQ1VGQTNxM2kwei03?oc=5",
-      "summary": "Skydive holiday promo OpenAI Help Center",
-      "published_at": "2026-12-19T01:24:03Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Using your dot on Apple Watch | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1UR21NMlVfZ2VLQl9DM2FnRDNHWFlRT1FsSVg0QklfSEFOVWhGczBfVWhDLVF2YjNkTDd2SVFLWVdrMUNzRWc2WnYwNTRXeVpuaUUwdi1oMjdycUZSYmdJQ1JMU2VDLVNlNE5kVUNvWHNpWFA2TXlLRjZ0NTJuSEU?oc=5",
-      "summary": "Using your dot on Apple Watch | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-19T00:16:33Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
       "category": "Tech",
@@ -64,26 +40,14 @@
     {
       "category": "Tech",
       "source": "Ars Technica",
-      "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+      "title": "PBS station learned “important lessons” after losing access to 50TB of data - Ars Technica",
       "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
-      "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
+      "summary": "PBS station learned “important lessons” after losing access to 50TB of data Ars Technica",
       "published_at": "2026-12-18T22:55:08Z",
       "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2269291981-1024x648.jpg",
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/6bd9fd02f2e55a1a.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "OpenAI News",
-      "title": "From better models to faster inference with Etched - OpenAI",
-      "url": "https://openai.com/index/faster-inference-with-etched",
-      "summary": "From better models to faster inference with Etched OpenAI",
-      "published_at": "2026-12-18T22:28:49Z",
-      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&h=900&fit=fill",
-      "video_url": "",
-      "image_kind": "article",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/380db10229804c0b.jpg"
     },
     {
       "category": "Tech",
@@ -120,18 +84,6 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c148a044ece36c27.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "OpenAI News",
-      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research - OpenAI",
-      "url": "https://openai.com/index/human-oversight-of-ai-research",
-      "summary": "Staying in the loop: Measuring human oversight of agent-mediated AI research OpenAI",
-      "published_at": "2026-12-18T20:09:31Z",
-      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&h=900&fit=fill",
-      "video_url": "",
-      "image_kind": "article",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/1b7a614ec85be10a.jpg"
     },
     {
       "category": "Tech",
@@ -206,30 +158,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/844885ea29c9c5b8.jpg"
     },
     {
-      "category": "AI",
-      "source": "OpenAI News",
-      "title": "How we built Intelligent UI in ChatGPT - OpenAI",
-      "url": "https://openai.com/index/how-we-built-intelligent-ui",
-      "summary": "How we built Intelligent UI in ChatGPT OpenAI",
-      "published_at": "2026-12-18T17:09:14Z",
-      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/6bhvTXKW1JPm2mO2KzI88c/44a3409e56c69f6f31ed69781b376c3c/how-we-built-intelligent-ui-social.png?w=1600&h=900&fit=fill",
-      "video_url": "",
-      "image_kind": "article",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/cfcd0aca70611e3d.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "OpenAI News",
-      "title": "Market beyond your means - OpenAI",
-      "url": "https://openai.com/index/market-beyond-your-means",
-      "summary": "Market beyond your means OpenAI",
-      "published_at": "2026-12-18T17:09:14Z",
-      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/3WH0xhxTLHe9R5qTr13FMG/66c303f19f922b7b237923a75b5a2fe0/market-beyond-your-means-social.png?w=1600&h=900&fit=fill",
-      "video_url": "",
-      "image_kind": "article",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/21f753171df31ecf.jpg"
-    },
-    {
       "category": "Tech",
       "source": "Ars Technica",
       "title": "Anthropic wants to solve biology. It needs scientists’ help.",
@@ -242,52 +170,16 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/1a644726ff00aa3e.jpg"
     },
     {
-      "category": "Tech",
-      "source": "Ars Technica",
-      "title": "Edible \"battery noodles\" used to power implants",
-      "url": "https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants/",
-      "summary": "A biodegradable battery noodle can link up with devices in the digestive tract.",
-      "published_at": "2026-12-18T17:00:17Z",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2237484756-1152x648.jpg",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/89fcf39e276634bd.jpg"
-    },
-    {
       "category": "AI",
       "source": "OpenAI News",
-      "title": "Introducing GPT‑Live‑1.2 with full-duplex video - OpenAI Developer Community",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "summary": "Introducing GPT‑Live‑1.2 with full-duplex video OpenAI Developer Community",
-      "published_at": "2026-12-18T16:44:26Z",
-      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "published_at": "2026-12-18T11:30:00Z",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&h=900&fit=fill",
       "video_url": "",
       "image_kind": "article",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/0316d1946bf255e7.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Elevated errors across ChatGPT plans (Plus, Pro, Business, Team) - OpenAI",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA5eG91YzIxbE5sRWtXQmgzaVVGMlZUV0EyRHZtYzJTWU41ZHJiRUtsSVN4Mk01TUotcV9fbUQ0cUh4MnhKZjBUaVV1elpSMFpCN3RacDItS0xETS1SMWd1bHVSWmNkUVcySDNQbFMxbw?oc=5",
-      "summary": "Elevated errors across ChatGPT plans (Plus, Pro, Business, Team) OpenAI",
-      "published_at": "2026-12-18T16:41:27Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "GPT-Live-1.2 system card - OpenAI",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zbDJUQ01qVE5xTzVHN05xNEFEWnI1a29WY0R6b3V2MHlVTm1WdndtX0RRUHdTYU9TMTdfMU00WVJjVmZzTHloY0N4a2tDVnlIQmhyUDROdU0zWFF0?oc=5",
-      "summary": "GPT-Live-1.2 system card OpenAI",
-      "published_at": "2026-12-18T16:11:12Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/1b7a614ec85be10a.jpg"
     },
     {
       "category": "Salesforce",
@@ -300,6 +192,30 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "OpenAI News",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "published_at": "2026-12-18T08:00:00Z",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/6bhvTXKW1JPm2mO2KzI88c/44a3409e56c69f6f31ed69781b376c3c/how-we-built-intelligent-ui-social.png?w=1600&h=900&fit=fill",
+      "video_url": "",
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/cfcd0aca70611e3d.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "OpenAI News",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "published_at": "2026-12-18T08:00:00Z",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill",
+      "video_url": "",
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/0316d1946bf255e7.jpg"
     },
     {
       "category": "Zoom",
@@ -327,39 +243,51 @@
     },
     {
       "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "How Many Paying Subscribers Are Cancelling Following the December 2026 Changes? - OpenAI Developer Community",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWk4wQlNGOVl1MlE5RFhLSnhMUTRjZXlqbmlRSjVJQUFmcTJjWnJHaVV0OFhQN2IwN1dKN0YxY3JXLS1oM0NBdGlMeEhQZVhzY05vb1FfTEo2Y0IzbXJOSlh3UEZCbHhRM0FtWkFCWTNza1JoLXpuN0pJdGtKZ0xadlZhSlVDX21kODBkVU0wdS1UOXZMMWVvMDl1eC1ONnV5RzZSckRrOXo0ckxSSW1nUnZqUjljNTdG?oc=5",
-      "summary": "How Many Paying Subscribers Are Cancelling Following the December 2026 Changes? OpenAI Developer Community",
-      "published_at": "2026-12-18T00:53:04Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
+      "source": "OpenAI News",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "published_at": "2026-12-18T00:00:00Z",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/1U7bMVn916hsPSjDZG1Ia7/60d0ebcd583362b6212ce63671e5729d/abundance-wealth-counselors-social.png?w=1600&h=900&fit=fill",
       "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/a0913dfd5c3a24cd.jpg"
     },
     {
       "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Issue creating new support requests - OpenAI",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9kUGY3dW9wUk44WGtkN3JGYTJtbVVfRkM1NDA3N1I5aUxvVTdjVGtGeDhsMFNhb0hwY2ZYclZTNDRRd0RRUHMtVUhQY1g5Wm5EeDdqVHl3MlFMSGU4a2Q5T0hhNlZUM3dHNzBNd2R4dw?oc=5",
-      "summary": "Issue creating new support requests OpenAI",
-      "published_at": "2026-12-18T00:45:25Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
+      "source": "OpenAI News",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "published_at": "2026-12-18T00:00:00Z",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/2Hz4amuk028jg4cnFhNZuP/efe6eeeac598935cbcb1abbf765078bd/Qodo-Halftone-Social.png?w=1600&h=900&fit=fill",
       "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/0d598de1312f6136.jpg"
     },
     {
-      "category": "Microsoft",
-      "source": "Google News · techcommunity.microsoft.com",
-      "title": "Available today: OpenAI's GPT-6.3 Astra in Microsoft Copilot - Microsoft Community Hub",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOck4wa1pMNnFSQnMwdjdpdmxLTzJaX1RqYXBsdzRjV0RZNm40ZjJJdTFqeGRrcXJlMVNmVmlUaFlTbks1a2I2R0VvU1pIWnJndEdkalNpTHBITnhfXzIwS3ZCS29ac3V2VE1udmFzeFJoeGZIUEhTX1RiYTZuQ2pBalFZcy1HUFdYMVZZdUVmYzFPRVM1R2VpOTVhcElIbnJnajRMeEFLaUJIaXQzcmljWXJ0bjlvZFJicWtBdVBrWnZYTG9HUUFDWU93?oc=5",
-      "summary": "Available today: OpenAI's GPT-6.3 Astra in Microsoft Copilot Microsoft Community Hub",
-      "published_at": "2026-12-18T00:18:58Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
+      "category": "AI",
+      "source": "OpenAI News",
+      "title": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "published_at": "2026-12-18T00:00:00Z",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/3WH0xhxTLHe9R5qTr13FMG/66c303f19f922b7b237923a75b5a2fe0/market-beyond-your-means-social.png?w=1600&h=900&fit=fill",
       "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/21f753171df31ecf.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "OpenAI News",
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "published_at": "2026-12-18T00:00:00Z",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&h=900&fit=fill",
+      "video_url": "",
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/380db10229804c0b.jpg"
     },
     {
       "category": "Zoom",
@@ -374,28 +302,16 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
     },
     {
-      "category": "Microsoft",
-      "source": "Google News · techcommunity.microsoft.com",
-      "title": "Protect against Agentic Offensive Frameworks with Microsoft Defender and Microsoft Perception - Microsoft Community Hub",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOMFRSYUZYNzZuNWxVTU9NZ2tqV01xZ3VzaGRCaDhaNnU4ZTYwd0EwRlZZUnpkRFdTeG1DSGNCQkVTYkZjX1RseUV3ZnVNWkRrYUZnVHdRWnlsSmUzOTdFY3Nja2FMLXBWVHEwLXp3Um9PNGxMRlNiVERVVUN6SWtFalBGMXBTVjgyZEc3TkdGVmoxVFpqSms1LTJxaWZhNEJmWlhUSTFITkVjVFhyMzJ0NDBtWUloUXA4U3p5WlBEWVgxejRRTFNZZG5nRFdUd1FRRVhtR1hVM2ZiWEhqVnRFNmxwLUpTTEFnaWlybk16LXg?oc=5",
-      "summary": "Protect against Agentic Offensive Frameworks with Microsoft Defender and Microsoft Perception Microsoft Community Hub",
-      "published_at": "2026-12-17T19:25:37Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
+      "category": "AI",
+      "source": "OpenAI News",
+      "title": "Global post-election report",
+      "url": "https://openai.com/index/global-post-election-report",
+      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "published_at": "2026-12-17T17:00:00Z",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/74vlTnjmA6cU4vDZbt1CYN/4008eb2179983156071aa79a59e80706/global-post-election-report-social.png?w=1600&h=900&fit=fill",
       "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
-    },
-    {
-      "category": "Microsoft",
-      "source": "Google News · techcommunity.microsoft.com",
-      "title": "Microsoft Credentials Roundup: December 2026 - Microsoft Community Hub",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOVAtS3ZVMTlwZTZROHVCcWFFT1VybWFES2pmV3RXYi11VU5UdW5ud0xibHpRREFQSzlVSkF4di02TVRyejVwekRaSnpMTmRja0M4RHFTNk1ZX3JEY01NcVg0eFFrRDBjUW83YWw3dnRxY3pNT1pxUEhCci1pbjBmR0wzdTZkamJsMHZDeklhMFlmZVN6akt0R2VsNV83WndqenpVZ3RneFdybjVx?oc=5",
-      "summary": "Microsoft Credentials Roundup: December 2026 Microsoft Community Hub",
-      "published_at": "2026-12-17T17:46:32Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/0cd1d9c45a01b0bc.jpg"
     },
     {
       "category": "Zoom",
@@ -422,16 +338,16 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/12e572d91f90787c.jpg"
     },
     {
-      "category": "Microsoft",
-      "source": "Google News · techcommunity.microsoft.com",
-      "title": "Reminder: SMTP AUTH Basic Authentication Will Be Disabled by Default Soon - Microsoft Community Hub",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSnkzTVlJNUc2VkdoR2picXY2NnMwQXYyeWVTSnJMRjJHeWJDUWF1TXJfM0xfaWRIWDZUX216aGNYMjlpczVaUnBodXNQcE5YYUJsM08zd2cxbGRmSUpuUjBkZjBSSVFqcGdINWk4UjUwekJpUlJhRzdMbUdrUnByaU5vVl9pdDFuNkotbml6d2RkWGZmYkt4QnkwRXM2TWkxLTc5Q1hIQXlZQkpWT09aMDNQX2h1TmNNUTctZ2lIS3A1TWlJNDRQRC1n?oc=5",
-      "summary": "Reminder: SMTP AUTH Basic Authentication Will Be Disabled by Default Soon Microsoft Community Hub",
-      "published_at": "2026-12-16T21:25:09Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
+      "category": "AI",
+      "source": "OpenAI News",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "published_at": "2026-12-17T00:00:00Z",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/3kRSpMssDsj2roQwcMpnCp/6398dae8b98033ed84cfaf6a7ec747de/PerfectTed-SEO.png?w=1600&h=900&fit=fill",
       "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/2c95716fb0382a8d.jpg"
     },
     {
       "category": "Zoom",
@@ -518,18 +434,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/04da939fd5e3e329.jpg"
     },
     {
-      "category": "Microsoft",
-      "source": "Google News · techcommunity.microsoft.com",
-      "title": "GPT-6.3 Astra is broadly available in Microsoft Foundry - Microsoft Community Hub",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaXNxdnJZbW56SXBzV3Fqc0N4VFBQaS1FYVd2S1g0bVlPaHFneHlXX0pfbEhaSnpBRnc3SWJtdmRfeWxWTkdwYXRoUFZDdzFBQXFyMTFqLUxSdDBCYlZEVF9qbkVyNUVhNU1zWktFQS0wb1NBWWN1aW9oeDZ1MHg0VUdsLTUtaWZwSmt0SG84TVBnOG5rMnVCY1d0ZFl6UlVmdVFqYTdSQ2NWYWg3OFBiR0VpMkJLeDFWNGRXU3pnT3czQkpn?oc=5",
-      "summary": "GPT-6.3 Astra is broadly available in Microsoft Foundry Microsoft Community Hub",
-      "published_at": "2026-12-16T04:04:06Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
-    },
-    {
       "category": "Salesforce",
       "source": "Google News · developer.salesforce.com",
       "title": "Hosted MCP Servers - Salesforce Developers",
@@ -542,28 +446,28 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
     },
     {
-      "category": "Microsoft",
-      "source": "Google News · techcommunity.microsoft.com",
-      "title": "Available today: Mistral Large 4 and more Grok availability in Microsoft Copilot - Microsoft Community Hub",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQeXVCWmlINm1URjhRSlZCMEFUTXB4bXlYU0dIcDN3b2w4Rzl6RkswOGE0T0lZX3Z6UmlrZGtFZTRJNzdKYmhyVHRjdlZSNkowWlhkdGFVWU9UMnlyUEJYQlNNcUxibUJBaDBpNkw3Y3RueE5DeHR2WkZFMndaTzdUTnJrTkR1M0NMSTROVWJtLVRXTU1iXzlma0owLWUxbWxGSmZ5bXU2a052Qkt2TEpnR200QkI5V1FCbVhXQ1R3NXpaaWE4X2xBWVZCRlE3TnNDMkdidl9maTEzOEJJREJxU1JsYjFsQQ?oc=5",
-      "summary": "Available today: Mistral Large 4 and more Grok availability in Microsoft Copilot Microsoft Community Hub",
-      "published_at": "2026-12-15T22:03:41Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
+      "category": "AI",
+      "source": "OpenAI News",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "published_at": "2026-12-16T00:00:00Z",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/7a167cvwcnjPwXHAPjX8h3/8af485d502f7687f26be2e80ff4f416f/Deutsche-Telekom-Option-A-SEO-review-v3.png?w=1600&h=900&fit=fill",
       "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/0b48479032008f8c.jpg"
     },
     {
-      "category": "Microsoft",
-      "source": "Google News · techcommunity.microsoft.com",
-      "title": "Resetting ASP.NET keys on Exchange servers - Microsoft Community Hub",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNW83S3dlNHZRZ3pSSU5ISm9sVUkzQURoZ3Zqb2d3cklaX1RsR0hfZ04zUGRFZUh2aFdkT0lIZHZ3MVEtb195ajVadEpEVUVLbW9HMGlxRWJlSVRZMFE4Z1R5cmllQXBZSlgybnBXT0tIS2hJcTQ2ZGs0bl9jY1o1Mkk2R0hQamRCUGZGX1hDMnBVRkZWbHljQkU0cnB0cnR3Z1E?oc=5",
-      "summary": "Resetting ASP.NET keys on Exchange servers Microsoft Community Hub",
-      "published_at": "2026-12-15T20:37:25Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
+      "category": "AI",
+      "source": "OpenAI News",
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+      "published_at": "2026-12-16T00:00:00Z",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/7omwz5toXEEIoR80XCUdPR/10f86cf2d5f268d2e521761b6064b08b/Brex-Focus-SEO.png?w=1600&h=900&fit=fill",
       "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/d64201fa2993679b.jpg"
     },
     {
       "category": "Zoom",
@@ -590,6 +494,18 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
     },
     {
+      "category": "AI",
+      "source": "OpenAI News",
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "published_at": "2026-12-15T18:00:00Z",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/6d9tdxmDBdbL2DutOYBSfU/3283c238f891d74f56a0124f12097157/dynamic-weird-machine-programming-social.png?w=1600&h=900&fit=fill",
+      "video_url": "",
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/7abaa33b9fa06886.jpg"
+    },
+    {
       "category": "Salesforce",
       "source": "Salesforce Developers",
       "title": "What’s New in Agent Script for Winter ’27",
@@ -614,54 +530,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/31b07726c4c74d72.jpg"
     },
     {
-      "category": "Microsoft",
-      "source": "Google News · techcommunity.microsoft.com",
-      "title": "What’s new in Microsoft Intune – December - Microsoft Community Hub",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdmt4bTNNT1o3QXg1Q0VRUU90YmlzWkI3R19FaHdHa0R0RFZYLXRZQnhhVG5IN19iOXFhTVoyZEtQOGpBX1NaQ0MtWi1fT0NtcllhT3VVY1g5LUc3blZyLU4wN0RSR052NFJuRG5yczhtdWN3QWNmeXNoSHZrczFPcXMwSHEyQ2QyeUVHUGpNSGpKRm9oUnAwamxJNXBnSWFXa1hvTUd3WGxnc3lFRW5ESlFTSFZ2Ry1yQm5JdlJKcHFLeHRK?oc=5",
-      "summary": "What’s new in Microsoft Intune – December Microsoft Community Hub",
-      "published_at": "2026-12-15T08:00:00Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
-    },
-    {
-      "category": "Microsoft",
-      "source": "Google News · techcommunity.microsoft.com",
-      "title": "Extend agentic security into your workflows with the new Microsoft Perception MCP server - Microsoft Community Hub",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQblFzdGFfR2hQbDdRVHN2Vjk4c25wVk9lcVh3MnFhZEhaUUtwVThaY0k1bTBWc3dENlNZMno4bWRFTFE5LXVPZENqX0NITkQwaFNMZEpuRVB0d19Id0ZjSlM5VTgzWF9XMm54TTZ4aWVqMzdBSk8tTmhuQ2x5UFlndXF4TnNvSVlYcnlHQVZONk9HdDBMVmRaTEpvMEZpT2xOSF9fcnM4YXFWelFMd1FmVW9XMXZpc0dUbm10VzNkYm5UQWdGUEtzMVVkTlZqM09VRm5oS090amlmNnA5OGc?oc=5",
-      "summary": "Extend agentic security into your workflows with the new Microsoft Perception MCP server Microsoft Community Hub",
-      "published_at": "2026-12-15T08:00:00Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
-    },
-    {
-      "category": "Microsoft",
-      "source": "Google News · techcommunity.microsoft.com",
-      "title": "Azure AI Gateway for Foundry Models with AzAPI - Microsoft Community Hub",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORnZ6SUVHbTdQQkdpLW1reE5iWVBCVEI5RTEwYjNkNnZTZDBmeUVwUkNZbDBYMHExcDVrS1d6MEFOd3MwamVKQTdYV3VXYjZ0TGRYYzNEaFBFdU5UTXhFczZBRFVpYTY0TGNMUWhmVzhyaXlVSHdaenlYZ1oxcDNvNXhwWnJwWlVFamlkTVVSZ2VSQTBXbFFmLUxMZVRSZ0l4bjlPUngtbVozQi1Pc2tZeHdUaDVxbGNi?oc=5",
-      "summary": "Azure AI Gateway for Foundry Models with AzAPI Microsoft Community Hub",
-      "published_at": "2026-12-15T08:00:00Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
-    },
-    {
-      "category": "Microsoft",
-      "source": "Google News · techcommunity.microsoft.com",
-      "title": "Ask Microsoft Security: Defending against ARTEX and AI-powered attacks - Microsoft Security Community - Microsoft Community Hub",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbERHRUk5ZkxGTC1tN3dkZUgtTmNOUmdzYjNpQ05iYWs1TXFRcGlmbVFLdERqTHBkS19fa1NwT3RHUTZ0ckFLZzBDcWRrMHc5d1M0NHJLRzYzVFBvSzc0Nk9HaVRRQlJ3X01LbEhDMnhTNjdEc0tuMHI5cFdjc2MxakxrcFNZNHFDUzBJYjVaSHFpVzY3Vlg4V0szcktpSEk2a2xWck1aY3Q0OHVmbmZhaWJkX2hvaXFPRm41WEgtLUdINF9DWEhLVjhJTVBKMXNxUXBEcmxULWlyM08xZ3c?oc=5",
-      "summary": "Ask Microsoft Security: Defending against ARTEX and AI-powered attacks - Microsoft Security Community Microsoft Community Hub",
-      "published_at": "2026-12-15T08:00:00Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
-    },
-    {
       "category": "Zoom",
       "source": "Zoom Blog",
       "title": "The hidden cost of juggling multiple collaboration vendors",
@@ -672,6 +540,18 @@
       "video_url": "",
       "image_kind": "article",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/efcdaa9736ba73e9.jpg"
+    },
+    {
+      "category": "Microsoft",
+      "source": "Microsoft Tech Community",
+      "title": "Defined Terms in Microsoft Word",
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-365-blog/defined-terms-in-microsoft-word/ba-p/4581514",
+      "summary": "Defined Terms in Word shows you the definition of a term alongside the text you are reading so you can check exactly what a term means without losing your place, making it easier to navigate long and complex do…",
+      "published_at": "2026-12-14T20:19:46Z",
+      "image_url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS00NTgxNTE0LTg2WFhWMg?revision=3",
+      "video_url": "",
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/1f392682c2a9534c.jpg"
     },
     {
       "category": "Zoom",
@@ -692,18 +572,6 @@
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE03Nl81aHJCOEZySW5LWmUyTHRpQ3lNRWprc21SLWZMVjZmYkpsclN1b1VqVzFROHZqa2taaHZMeGJGU3ZQT3EzS0hDNXBSQXBqa1BTMjlGQjJ2ZGhjaGpEQVZJVVA?oc=5",
       "summary": "Megha Brahmbhatt's Credentials wallet • International Institute of Business Analysis™ | IIBA® Emeritus",
       "published_at": "2026-12-14T08:00:00Z",
-      "image_url": "https://iiba.org/favicon.ico",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
-    },
-    {
-      "category": "Business Analysis",
-      "source": "Google News · iiba.org",
-      "title": "Bill Jones's Credentials wallet • International Institute of Business Analysis™ | IIBA® - Emeritus",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ES3h3bUZtbWZrYUxoRWNmS192Smo1SjFqUGkzaGp0TVNfSEJvNk1xUEJJZDkyVEZPaFI3YW9pQXRTdzVqSWw0a2JaSWFwUm5LdkNOT1lSajN4NHBDeFA2RXp1Zm4?oc=5",
-      "summary": "Bill Jones's Credentials wallet • International Institute of Business Analysis™ | IIBA® Emeritus",
-      "published_at": "2026-12-12T00:59:52Z",
       "image_url": "https://iiba.org/favicon.ico",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -756,6 +624,18 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/31b07726c4c74d72.jpg"
+    },
+    {
+      "category": "Business Analysis",
+      "source": "Google News · iiba.org",
+      "title": "Full! IIBA UK Birmingham; Reflect, Connect and Look Ahead - IIBA UK",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Sa3BYb3BhRndsX2VwUHRZY2ZNeGZWcmJ2R25rSkwxenB4VGZ0Y1BnQkdKTEdHQk5OUFc5UXdabUN0TWpEYUhPUTVqbDhncmF4T1NralFNLXY5Tmg2SXRTVktGZl9xZU0?oc=5",
+      "summary": "Full! IIBA UK Birmingham; Reflect, Connect and Look Ahead IIBA UK",
+      "published_at": "2026-12-09T15:16:33Z",
+      "image_url": "https://iiba.org/favicon.ico",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
     },
     {
       "category": "Business Analysis",
@@ -843,6 +723,18 @@
     },
     {
       "category": "Salesforce",
+      "source": "Google News · developer.salesforce.com",
+      "title": "Build and Extend with AIforce Workshop - Salesforce Developers",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTnFSMEpWWDNRcHpEVGtQbEhYWXRGYlF5WldjYjNrT0hVU0ZMSkxib1RmRlJPVVJqTEJyMmI3bTRsNUJCNUR5a2JzVnhPTE85aTB5STdWaTUzYW5tMnRjSXBsQ0JJdFVmUUtvV1lqZ1dpM2RvUHFkNFlvdDdpWTNNV01YZTRqRS1uLXp3ZFZOMDlPbFZpSVFBZkc3MGVzaURoQlRpSWFWVzB2dVVxeTR5NjlZaw?oc=5",
+      "summary": "Build and Extend with AIforce Workshop Salesforce Developers",
+      "published_at": "2026-12-03T18:19:25Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
+    },
+    {
+      "category": "Salesforce",
       "source": "Salesforce Developers",
       "title": "Code Extensions: Call Generative Models from Scripts and Functions",
       "url": "https://developer.salesforce.com/blogs/2026/12/code-extensions-call-generative-models-from-scripts-and-functions",
@@ -854,16 +746,124 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/20e40b3b1ce53347.jpg"
     },
     {
-      "category": "Salesforce",
-      "source": "Salesforce Developers",
-      "title": "Bring Salesforce Developer Docs into Your AI Tools - Salesforce Developers",
-      "url": "https://developer.salesforce.com/blogs/2026/11/bring-salesforce-developer-docs-into-your-ai-tools",
-      "summary": "Bring Salesforce Developer Docs into Your AI Tools Salesforce Developers",
-      "published_at": "2026-11-24T08:00:00Z",
-      "image_url": "https://d259t2jj6zp7qm.cloudfront.net/images/20261119121043/Generic-B-9-e1795119054922.png?w=1000",
+      "category": "Microsoft",
+      "source": "Microsoft Tech Community",
+      "title": "Create and edit diagrams with Microsoft Visio Desktop MCP (Preview)",
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-365-blog/create-and-edit-diagrams-with-microsoft-visio-desktop-mcp/ba-p/4571756",
+      "summary": "Today we're announcing the preview of Microsoft Visio Desktop MCP . It lets compatible AI clients, such as GitHub Copilot in Visual Studio Code, help create, read, and update diagrams directly in the Visio desk…",
+      "published_at": "2026-12-02T17:21:54Z",
+      "image_url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS00NTcxNzU2LTY2NjBVYQ?revision=10",
       "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e3b68edb7f9c182c.jpg"
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b33cf53986f3051b.jpg"
+    },
+    {
+      "category": "Microsoft",
+      "source": "Microsoft Tech Community",
+      "title": "What's new in Work IQ at Ignite 2026: agents that get work done",
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-365-blog/what-s-new-in-work-iq-at-ignite-2026-agents-that-get-work-done/ba-p/4572219",
+      "summary": "Every team has someone who remembers the backstory. They know why a decision was made, and they know who you should talk to. That knowledge is invaluable. It can also bury them in everyone else’s work. Agents h…",
+      "published_at": "2026-11-30T21:21:30Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
+    },
+    {
+      "category": "Microsoft",
+      "source": "Microsoft Tech Community",
+      "title": "Microsoft Ignite 2026 Recap: Celebrating Community, Connection, and the Power of Learning Together",
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-365-blog/microsoft-ignite-2026-recap-celebrating-community-connection-and/ba-p/4576748",
+      "summary": "From inspiring conversations to practical AI learning, Microsoft Ignite 2026 reminded us that innovation is even more powerful when we build and learn together. Microsoft Ignite brought the global Microsoft com…",
+      "published_at": "2026-11-25T18:57:11Z",
+      "image_url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS00NTc2NzQ4LWVNYmtLYQ?revision=1",
+      "video_url": "",
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/9aaa29f3fbea88e9.jpg"
+    },
+    {
+      "category": "Microsoft",
+      "source": "Microsoft Tech Community",
+      "title": "Multi-tenant management: Tenants, agents, and AI spend in one place",
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-365-blog/multi-tenant-management-tenants-agents-and-ai-spend-in-one-place/ba-p/4573372",
+      "summary": "As AI adoption accelerates, enterprises and managed service providers are managing more Microsoft 365 tenants across subsidiaries, regions, business units, and customers, each with its own configurations, polic…",
+      "published_at": "2026-11-17T18:40:48Z",
+      "image_url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS00NTczMzcyLXBvWkJpQg?revision=17",
+      "video_url": "",
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/91dd9bd3f61e168e.jpg"
+    },
+    {
+      "category": "Microsoft",
+      "source": "Microsoft Tech Community",
+      "title": "Ignite’26 Spotlight: Announcing Microsoft Baseline security mode 2026 General Availability",
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-365-blog/ignite-26-spotlight-announcing-microsoft-baseline-security-mode/ba-p/4572694",
+      "summary": "Security is Microsoft’s top priority At Microsoft, security is our top priority. Through the Secure Future Initiative (SFI) , we're turning lessons learned into stronger security across everything we build and…",
+      "published_at": "2026-11-17T17:00:00Z",
+      "image_url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS00NTcyNjk0LUpYN1dCOA?revision=11",
+      "video_url": "",
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/7b7cee64e21e090c.jpg"
+    },
+    {
+      "category": "Microsoft",
+      "source": "Microsoft Tech Community",
+      "title": "What You’ll Learn, Explore, and Experience at ESPC 2026",
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-365-blog/what-you-ll-learn-explore-and-experience-at-espc-2026/ba-p/4572576",
+      "summary": "AI is changing the way organizations think about productivity, collaboration, knowledge, development, security, and business processes. But keeping up with the pace of change is only part of the challenge. The…",
+      "published_at": "2026-11-11T16:18:37Z",
+      "image_url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS00NTcyNTc2LVkyN3RhTw?revision=1",
+      "video_url": "",
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/6590fbeb50f7ceed.jpg"
+    },
+    {
+      "category": "Microsoft",
+      "source": "Microsoft Tech Community",
+      "title": "More Than a Conference: Connect with the Microsoft Community at ESPC 2026",
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-365-blog/more-than-a-conference-connect-with-the-microsoft-community-at/ba-p/4567771",
+      "summary": "Some of the best moments at a conference happen outside the traditional breakout room. They happen when you meet someone working through the same challenge you are. When a quick conversation with a Microsoft MV…",
+      "published_at": "2026-10-26T20:49:49Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
+    },
+    {
+      "category": "Microsoft",
+      "source": "Microsoft Tech Community",
+      "title": "Office LTSC 2021 support ends today",
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-365-blog/office-ltsc-2021-support-ends-today/ba-p/4562577",
+      "summary": "Continuing to use software after end of support can leave your devices vulnerable to potential security threats and compliance issues. Today, October 13, 2026, support ends for Office LTSC 2021 suites and stand…",
+      "published_at": "2026-10-13T16:00:00Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
+    },
+    {
+      "category": "Microsoft",
+      "source": "Microsoft Tech Community",
+      "title": "Now in public preview: Microsoft 365 SharePoint Storage and OneDrive Storage",
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-365-blog/now-in-public-preview-microsoft-365-sharepoint-storage-and/ba-p/4559758",
+      "summary": "As organizations create, collaborate, and retain more content in Microsoft 365, storage needs rarely grow in a perfectly predictable way. IT leaders and admins need a practical way to respond to demand without…",
+      "published_at": "2026-09-29T16:00:00Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
+    },
+    {
+      "category": "Microsoft",
+      "source": "Microsoft Tech Community",
+      "title": "Discover the Experts Bringing Microsoft 365, AI, and Copilot to Life at ESPC 2026",
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-365-blog/discover-the-experts-bringing-microsoft-365-ai-and-copilot-to/ba-p/4559112",
+      "summary": "ESPC Microsoft 365 and AI conference returns to Amsterdam from November 30 to December 3, 2026, bringing together thousands of IT professionals, business leaders, developers, architects, and consultants for fou…",
+      "published_at": "2026-09-23T16:18:49Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
     }
   ],
   "sources_ok": [
@@ -875,8 +875,6 @@
     "Business Analysis",
     "Business Analysis",
     "Salesforce",
-    "Microsoft",
-    "AI",
     "Zoom",
     "Tech",
     "Business Analysis"
