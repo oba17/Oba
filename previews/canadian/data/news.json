@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-19T22:16:21Z",
+  "updated_at": "2026-12-20T01:09:52Z",
   "articles": [
     {
-      "category": "Tech",
-      "source": "Ars Technica",
-      "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
-      "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
-      "summary": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc",
-      "published_at": "2026-12-19T21:46:30Z",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dune6-1152x648-1797341751.jpg",
+      "category": "Zoom",
+      "source": "Google News · zoom.com",
+      "title": "Official Zoom Support | Help Center - Zoom",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQMURXWkc4YlBXWldRM3pueEVWUHpjdG9xNk5NazZqYXE3eEdDZzNBSDlqRkFpYjFaaXYxWl8wSWNUeThOVXpFdGlnVnBjaVhrUzJEb2k2OGZIcm10cm9LSDVEaWhGd1VNVmpnUnVnaE4xR1JnTzNHUDNIS0N6VUdPQnBqbkJudUJJRW9YY01faWQ0c0IyS05QZWFyZWFLUGUtVzFOSGREWGtWRFdYQjdoLWZDaHFhdS1lblUyaC03bUItSkRhZFJfc2FxZzlCbUFmdW9rQ0s5d0JQYlJUZHhXYmJ0NDVoa1BNVmxCTTJZcTkwZ1hqM1JtNV9CLVk4ak54OFNPU0V3?oc=5",
+      "summary": "Official Zoom Support | Help Center Zoom",
+      "published_at": "2026-12-20T00:08:26Z",
+      "image_url": "https://zoom.com/apple-touch-icon.png",
       "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/bbb471a28e39cacc.jpg"
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
     },
     {
       "category": "AI",
@@ -19,7 +19,7 @@
       "title": "Using Skydive on Mac and Windows | OpenAI Help Center - OpenAI Help Center",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUUVQMGZXQWFfbnRvalV3NFdudG5wcnd5S0xqcUFRcmZ4OWd6Z2ZSUHVoV3RuZnlHOTJNOXFjYW9BN3dabHJsRldQQzRXd1JKS3dzeGhhLXB4Tm5LZjZRaUI2bnl3bk9qR0U0Y1FaY1hfMlN3dTJkdVQ0LUdPc0ZjbzlaZw?oc=5",
       "summary": "Using Skydive on Mac and Windows | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-19T21:06:05Z",
+      "published_at": "2026-12-20T00:04:33Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -31,11 +31,23 @@
       "title": "Getting started with ChatGPT for Marketing | OpenAI Help Center - OpenAI Help Center",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOX3JDSHZQVHB2aHRXOUVrVU94NWpmTmRRU1AyazJNbDc2LVRuWU9maVIzeEZRMjN1THJvQklmc1pBZUIyLTh2Y3lJYzlZMjRwSmFRbkdodmx0RHliUWMtVmdzS0pxcThKbC1lM2FpRkFWM2NfSkgxcnVfZ2diWXAyTUJJY2JSZk1jZE94SmREZnk?oc=5",
       "summary": "Getting started with ChatGPT for Marketing | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-19T20:59:57Z",
+      "published_at": "2026-12-19T23:53:27Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
+    {
+      "category": "Tech",
+      "source": "Ars Technica",
+      "title": "Review: With Dune Part III , we have a sci-fi trilogy for the ages - Ars Technica",
+      "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+      "summary": "Review: With Dune Part III , we have a sci-fi trilogy for the ages Ars Technica",
+      "published_at": "2026-12-19T21:46:30Z",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dune6-1152x648-1797341751.jpg",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/bbb471a28e39cacc.jpg"
     },
     {
       "category": "Business Analysis",
@@ -64,14 +76,26 @@
     {
       "category": "Zoom",
       "source": "Google News · zoom.com",
-      "title": "Official Zoom Support | Help Center - Zoom",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVEFReXJaZ1VuWVczMVdsYTRyczFvZGRwUW15MjJkZDV5ZDlLVzdEQVZab3N0X1lGbHVYeVlEcWpNaExjN0RZMnBkSGlSRTVoYk52dENEZXhsajd6NmtjUWg4bWltWW9PZ243UTRZcGs1ZG9saGFoeGxHcVREcEdCN2pkbUR4VFlsSGpRLW9odjdCM1VDb0wwWm9OTFktQXFBTzlfVWJLWjNKc2hUNksxcE1PSTZtV2QwTXh1X0wtR19TUQ?oc=5",
-      "summary": "Official Zoom Support | Help Center Zoom",
-      "published_at": "2026-12-19T13:07:03Z",
+      "title": "Introducing the new Zoom Phone desktop experience - Zoom",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9sMEdMLWJsVnduOFgzMWtKYU9RanA3ZWE0NTREZTN1dUs1ZnVual9RT21SNXJDSy0wNDV1UXRMVGdhb19JR3hEdHU2enVGeDNSUklKQkNLTXM0Ul9HTi0xYWNSRzdOSk0xdjd5eXMyWFNHY2d3Sk5ZTThGNkU3Zw?oc=5",
+      "summary": "Introducing the new Zoom Phone desktop experience Zoom",
+      "published_at": "2026-12-19T16:28:17Z",
       "image_url": "https://zoom.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Using your dot on Apple Watch | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1UR21NMlVfZ2VLQl9DM2FnRDNHWFlRT1FsSVg0QklfSEFOVWhGczBfVWhDLVF2YjNkTDd2SVFLWVdrMUNzRWc2WnYwNTRXeVpuaUUwdi1oMjdycUZSYmdJQ1JMU2VDLVNlNE5kVUNvWHNpWFA2TXlLRjZ0NTJuSEU?oc=5",
+      "summary": "Using your dot on Apple Watch | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-12-19T14:16:06Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
       "category": "Tech",
@@ -86,18 +110,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/4718655ff9328fc2.jpg"
     },
     {
-      "category": "Zoom",
-      "source": "Google News · zoom.com",
-      "title": "Support - Zoom",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IS2dQaEdXSjhyNjZyVzg0ZzZyWnJmcWxrWTU1UjZEZmh2UUVULXNORUlEN2xYOGJRX0ktUGpTRHltQzNDcjVpMm5WSHdSS3pEbjBadEhHLU04eG80ZFF4VUNWT3pYWnpwMWpQQUlXYk92emYwbDVEVnE2b1VFWW8?oc=5",
-      "summary": "Support Zoom",
-      "published_at": "2026-12-19T08:52:25Z",
-      "image_url": "https://zoom.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
-    },
-    {
       "category": "AI",
       "source": "OpenAI News",
       "title": "Introducing GPT-Live-1.2 with full-duplex video - OpenAI",
@@ -108,18 +120,6 @@
       "video_url": "",
       "image_kind": "article",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/0316d1946bf255e7.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Using your dot on Apple Watch | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1UR21NMlVfZ2VLQl9DM2FnRDNHWFlRT1FsSVg0QklfSEFOVWhGczBfVWhDLVF2YjNkTDd2SVFLWVdrMUNzRWc2WnYwNTRXeVpuaUUwdi1oMjdycUZSYmdJQ1JMU2VDLVNlNE5kVUNvWHNpWFA2TXlLRjZ0NTJuSEU?oc=5",
-      "summary": "Using your dot on Apple Watch | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-19T06:20:40Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
       "category": "Salesforce",
@@ -135,6 +135,18 @@
     },
     {
       "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Skydive holiday promo | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE05d25JTHNjbUtoLXllQ0ZON0lJQjMwdGsxbE1CeXJ6TnpKTVRKWlc5aE54QW5ybXlzWGpKcnFzWUdUeVhGakl3ZzY2bGFwTlYwTVpQVkVJT2dReFlXSFR3YlFXTHRkVzdTQ1VGQTNxM2kwei03?oc=5",
+      "summary": "Skydive holiday promo | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-12-19T01:16:06Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
+    {
+      "category": "AI",
       "source": "OpenAI News",
       "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work - OpenAI",
       "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
@@ -144,18 +156,6 @@
       "video_url": "",
       "image_kind": "article",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/a0913dfd5c3a24cd.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Skydive holiday promo | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE05d25JTHNjbUtoLXllQ0ZON0lJQjMwdGsxbE1CeXJ6TnpKTVRKWlc5aE54QW5ybXlzWGpKcnFzWUdUeVhGakl3ZzY2bGFwTlYwTVpQVkVJT2dReFlXSFR3YlFXTHRkVzdTQ1VGQTNxM2kwei03?oc=5",
-      "summary": "Skydive holiday promo | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-18T23:48:15Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
       "category": "Tech",
@@ -388,10 +388,10 @@
     {
       "category": "AI",
       "source": "Google News · openai.com",
-      "title": "How Many Paying Subscribers Are Cancelling Following the December 2026 Changes? - OpenAI Developer Community",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWk4wQlNGOVl1MlE5RFhLSnhMUTRjZXlqbmlRSjVJQUFmcTJjWnJHaVV0OFhQN2IwN1dKN0YxY3JXLS1oM0NBdGlMeEhQZVhzY05vb1FfTEo2Y0IzbXJOSlh3UEZCbHhRM0FtWkFCWTNza1JoLXpuN0pJdGtKZ0xadlZhSlVDX21kODBkVU0wdS1UOXZMMWVvMDl1eC1ONnV5RzZSckRrOXo0ckxSSW1nUnZqUjljNTdG?oc=5",
-      "summary": "How Many Paying Subscribers Are Cancelling Following the December 2026 Changes? OpenAI Developer Community",
-      "published_at": "2026-12-18T00:53:04Z",
+      "title": "Bringing Chat and Work together in ChatGPT | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYzBXNXM5OXgycHIwQ3oxeTZJckZmOWRkYjlrb1ZZbDZ3QXJHUkdBbnNyZnVMZXB1WWQwSmdBZEZoMi1IR2lVaHI2TG1oQVFuOV9JTFpJZFlZN2dTcTlFbDJjcnFhU1RBQ3g3LVJIMTM4cjlCRHI1Z1BmX1BnckFiSGV4T0tFNElFaU96T0xLZkE?oc=5",
+      "summary": "Bringing Chat and Work together in ChatGPT | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-12-18T01:06:46Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -783,15 +783,15 @@
     },
     {
       "category": "Business Analysis",
-      "source": "Google News · iiba.org",
-      "title": "Holiday Networking Event - Board Games with the Board and PMI! - Portland Metro IIBA",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE91dWlvNnNTUFdWbXJYNk5FT2VJMjNCQ29lNVV0ZG9TVnBQa0tVcUY2dzItaHpJblc3WlROcHdySXRVVlFuMlA0Nmt1X3VwZkMtTzZpckthX3FvdWl1VE5LZDIxdW52RUg5aGc?oc=5",
-      "summary": "Holiday Networking Event - Board Games with the Board and PMI! Portland Metro IIBA",
-      "published_at": "2026-12-07T08:00:00Z",
-      "image_url": "https://iiba.org/favicon.ico",
+      "source": "Adaptive US",
+      "title": "Business Model Canvas Explained with Worked Out Example",
+      "url": "https://www.adaptiveus.com/blog/business-model-canvas/",
+      "summary": "Introduction How does an organization create, deliver and earn from value? Most business analysts can answer that for one project. Answering it for a whole enterprise on a single page is harder. The Business Mo…",
+      "published_at": "2026-12-07T03:59:42Z",
+      "image_url": "https://7768311.fs1.hubspotusercontent-na1.net/hubfs/7768311/chub_backup/Blog%20Hero%20Header.webp",
       "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/31b07726c4c74d72.jpg"
     },
     {
       "category": "Salesforce",
