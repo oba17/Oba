@@ -1,13 +1,73 @@
 {
-  "updated_at": "2026-12-20T06:32:47Z",
+  "updated_at": "2026-12-20T13:29:54Z",
   "articles": [
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Elevated errors and latency across several APIs - OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBtYkRuMHFNZzZPSEd0QmtnNHlyUHZVcldrWHpsZFRWSXBDT204eG1DUWJlSjlfX1p2TEpoQVRHcnRCOXpIUldXNEdUVXRrZEktdDcwVEdlelBLVVhmMXNORTNZTE9ZYWZrcEkycXRTQQ?oc=5",
+      "summary": "Elevated errors and latency across several APIs OpenAI",
+      "published_at": "2026-12-20T13:00:05Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
+    {
+      "category": "Tech",
+      "source": "Ars Technica",
+      "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer. - Ars Technica",
+      "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
+      "summary": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer. Ars Technica",
+      "published_at": "2026-12-20T12:05:36Z",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2299705386-1152x648.jpg",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/3bc2c3e5918c3c69.jpg"
+    },
     {
       "category": "AI",
       "source": "Google News · openai.com",
       "title": "Skydive holiday promo | OpenAI Help Center - OpenAI Help Center",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE05d25JTHNjbUtoLXllQ0ZON0lJQjMwdGsxbE1CeXJ6TnpKTVRKWlc5aE54QW5ybXlzWGpKcnFzWUdUeVhGakl3ZzY2bGFwTlYwTVpQVkVJT2dReFlXSFR3YlFXTHRkVzdTQ1VGQTNxM2kwei03?oc=5",
       "summary": "Skydive holiday promo | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-20T03:25:42Z",
+      "published_at": "2026-12-20T11:18:30Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
+    {
+      "category": "Business Analysis",
+      "source": "Google News · iiba.org",
+      "title": "Michele Verebelyi's Credentials wallet • International Institute of Business Analysis™ | IIBA® - Emeritus",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9NTzR1OUROWXBZQ2RMZGxjNjlkbXZadHQ2T1daUkR5b2Z3VmJuSGJMWm1aMXcxSkJkTTBGNDljUVNnQ21hTllINldXZHVfeTZGSDR5RUpEeUQxaFB2Mnc3UlZtT0V4VmthdHQ3VnJn?oc=5",
+      "summary": "Michele Verebelyi's Credentials wallet • International Institute of Business Analysis™ | IIBA® Emeritus",
+      "published_at": "2026-12-20T09:28:34Z",
+      "image_url": "https://iiba.org/favicon.ico",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
+    },
+    {
+      "category": "Zoom",
+      "source": "Google News · zoom.com",
+      "title": "Using the Tableau for Zoom app with Zoom Digital Signage - Zoom",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9WMmFuVVI2QVltWmlrb0h2SXppTThTWktIeXBKbkFYV0pBWTF6UldZN2V2cWtNNFdJbW9YZjRWOXl3UHQya09vNWxWaURTU3lRMDBBWTFzeVk5YkUyNEpteU82V2FwenRuNUlYV04wSU42Ym51VGt4R1k5QWdYZw?oc=5",
+      "summary": "Using the Tableau for Zoom app with Zoom Digital Signage Zoom",
+      "published_at": "2026-12-20T05:46:56Z",
+      "image_url": "https://zoom.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Using Skydive on Mac and Windows | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUUVQMGZXQWFfbnRvalV3NFdudG5wcnd5S0xqcUFRcmZ4OWd6Z2ZSUHVoV3RuZnlHOTJNOXFjYW9BN3dabHJsRldQQzRXd1JKS3dzeGhhLXB4Tm5LZjZRaUI2bnl3bk9qR0U0Y1FaY1hfMlN3dTJkdVQ0LUdPc0ZjbzlaZw?oc=5",
+      "summary": "Using Skydive on Mac and Windows | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-12-20T04:20:08Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -16,10 +76,10 @@
     {
       "category": "AI",
       "source": "Google News · openai.com",
-      "title": "Using Skydive on Mac and Windows | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUUVQMGZXQWFfbnRvalV3NFdudG5wcnd5S0xqcUFRcmZ4OWd6Z2ZSUHVoV3RuZnlHOTJNOXFjYW9BN3dabHJsRldQQzRXd1JKS3dzeGhhLXB4Tm5LZjZRaUI2bnl3bk9qR0U0Y1FaY1hfMlN3dTJkdVQ0LUdPc0ZjbzlaZw?oc=5",
-      "summary": "Using Skydive on Mac and Windows | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-20T00:19:46Z",
+      "title": "Getting started with ChatGPT for Marketing | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOX3JDSHZQVHB2aHRXOUVrVU94NWpmTmRRU1AyazJNbDc2LVRuWU9maVIzeEZRMjN1THJvQklmc1pBZUIyLTh2Y3lJYzlZMjRwSmFRbkdodmx0RHliUWMtVmdzS0pxcThKbC1lM2FpRkFWM2NfSkgxcnVfZ2diWXAyTUJJY2JSZk1jZE94SmREZnk?oc=5",
+      "summary": "Getting started with ChatGPT for Marketing | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-12-20T01:12:42Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -38,30 +98,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
     },
     {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Elevated errors and latency across several APIs - OpenAI",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBha1VZVHA2QmJqNnZNWThFV0Z5R25uVnotYnZtQVJub3ktMmxBdkY0eUpmYXRtMHg2MXpEN0EtN056TGFOZkgtaFpPcC04U3JOWEtMLUg4aw?oc=5",
-      "summary": "Elevated errors and latency across several APIs OpenAI",
-      "published_at": "2026-12-19T23:55:05Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Getting started with ChatGPT for Marketing | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOX3JDSHZQVHB2aHRXOUVrVU94NWpmTmRRU1AyazJNbDc2LVRuWU9maVIzeEZRMjN1THJvQklmc1pBZUIyLTh2Y3lJYzlZMjRwSmFRbkdodmx0RHliUWMtVmdzS0pxcThKbC1lM2FpRkFWM2NfSkgxcnVfZ2diWXAyTUJJY2JSZk1jZE94SmREZnk?oc=5",
-      "summary": "Getting started with ChatGPT for Marketing | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-19T23:53:27Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
-    },
-    {
       "category": "Tech",
       "source": "Ars Technica",
       "title": "Review: With Dune Part III , we have a sci-fi trilogy for the ages - Ars Technica",
@@ -72,6 +108,18 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/bbb471a28e39cacc.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Your dot is on a break. Congrats, you are in the very top users and have hit our abuse prevention limit. Check back in a bit! - OpenAI…",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPRHpxN1F6aGJGSFl2d1RuTmZWdEdPVGoteExDN1hkNmRCOWJOSXViMXNXNnpEYzZCQ3pkV0FNVVAwVWp3U3NPUlJ3SHRqSXJsX1FqUkJMVGNxM2VKcV9tUU1lRU05S0dWUU9JbDJoWlBkaGRxaDMxdTlzdWJmWWxnQ1hLY2g5Y3pTcGNkWFRwZFpReXVBbnZOZjZ4cnJtZ3ZTWnhMeUlWOElfcTJqZUxQcnhlLTdBR1NpNXhYQnVoWk5pdVZlOF92MFFabmdlalBGLUhTVU5DQV9tSzNPclBiR3VHRExWdzZSQzRhcXdLbTlQdw?oc=5",
+      "summary": "Your dot is on a break. Congrats, you are in the very top users and have hit our abuse prevention limit. Check back in a bit! OpenAI Developer Community",
+      "published_at": "2026-12-19T20:21:43Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
       "category": "Business Analysis",
@@ -100,10 +148,22 @@
     {
       "category": "Zoom",
       "source": "Google News · zoom.com",
-      "title": "Introducing the new Zoom Phone desktop experience - Zoom",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9sMEdMLWJsVnduOFgzMWtKYU9RanA3ZWE0NTREZTN1dUs1ZnVual9RT21SNXJDSy0wNDV1UXRMVGdhb19JR3hEdHU2enVGeDNSUklKQkNLTXM0Ul9HTi0xYWNSRzdOSk0xdjd5eXMyWFNHY2d3Sk5ZTThGNkU3Zw?oc=5",
-      "summary": "Introducing the new Zoom Phone desktop experience Zoom",
-      "published_at": "2026-12-19T16:28:17Z",
+      "title": "Official Zoom Support | Help Center - Zoom",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVEFReXJaZ1VuWVczMVdsYTRyczFvZGRwUW15MjJkZDV5ZDlLVzdEQVZab3N0X1lGbHVYeVlEcWpNaExjN0RZMnBkSGlSRTVoYk52dENEZXhsajd6NmtjUWg4bWltWW9PZ243UTRZcGs1ZG9saGFoeGxHcVREcEdCN2pkbUR4VFlsSGpRLW9odjdCM1VDb0wwWm9OTFktQXFBTzlfVWJLWjNKc2hUNksxcE1PSTZtV2QwTXh1X0wtR19TUQ?oc=5",
+      "summary": "Official Zoom Support | Help Center Zoom",
+      "published_at": "2026-12-19T13:07:03Z",
+      "image_url": "https://zoom.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
+    },
+    {
+      "category": "Zoom",
+      "source": "Google News · zoom.com",
+      "title": "Official Zoom Support | Help Center - Zoom",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWE5pTG9jNXctdkR1SGNYUkY3TTNGaW04cEZVS0g2NVRUamF1YW83YmlrVlhvalppM2dWZDR6dW8ydFBlYTJ4bFNFdWFpM0dvaWJ2cGlvSmlTLWtZYjRRb1hsajhZQUExdGs0bmxWT1h4SWJ4NC00QmxFUUY1NzYxZFNnemY4ZmRiMGJwbXBXV25yY0I5UW5SSHlURDBhTFZZelc2NUtNcXRrR0lVc05zWjRTdERjZng4VkxlWnBmbFh3VHFNcFhV?oc=5",
+      "summary": "Official Zoom Support | Help Center Zoom",
+      "published_at": "2026-12-19T12:50:04Z",
       "image_url": "https://zoom.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -124,10 +184,10 @@
     {
       "category": "Zoom",
       "source": "Google News · zoom.com",
-      "title": "Zoom Contact Center Support - Zoom",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYlNkcmVxUnlOV25SejV5R0FOZ0pHb2Y1TmNOQk5HZ3loMUhnNHgwWjJtQWxjNG1vMWZheDBNenE5dll2S2QtaTB1SmVQbUlmSjE3WGIxQ3p0TENXc3U3Rk9fSmRlRmFsUFN5bDZLcEhid2ZGLW5IVjlXMzNwZkJud0JTVUx1RnRfOThz?oc=5",
-      "summary": "Zoom Contact Center Support Zoom",
-      "published_at": "2026-12-19T10:56:18Z",
+      "title": "Support - Zoom",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IS2dQaEdXSjhyNjZyVzg0ZzZyWnJmcWxrWTU1UjZEZmh2UUVULXNORUlEN2xYOGJRX0ktUGpTRHltQzNDcjVpMm5WSHdSS3pEbjBadEhHLU04eG80ZFF4VUNWT3pYWnpwMWpQQUlXYk92emYwbDVEVnE2b1VFWW8?oc=5",
+      "summary": "Support Zoom",
+      "published_at": "2026-12-19T08:52:25Z",
       "image_url": "https://zoom.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -180,6 +240,18 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/ced2794d5473ad3e.jpg"
+    },
+    {
+      "category": "Microsoft",
+      "source": "Google News · techcommunity.microsoft.com",
+      "title": "Ask your Azure SRE Agent where the money goes: The new FinOps plugin - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdkZtakhBMnljQU5YWTlvdl9oYnNXYk1NZWUxUmI3X2paUTk1dHJIM2pHVTd0ZzRhUXRVcEF6SU9NcGVkQ09jVUNBTE9zY2UtTExXZ1JKNXNSc3pmWXJkVklzZkVybGI3RkFjVUVEOGhfemVwYTlRa0UzbWs0MlVtbVFXaExVbUFUNkdSaUJHMVc0Y0JLWWx6QUY2Y1IyX2RzZm1pU18wSV9yMzc3MDN2Wm9jTTJXUTd1SFJBR1pOUG13NmNqQ3l1T3dWb0M?oc=5",
+      "summary": "Ask your Azure SRE Agent where the money goes: The new FinOps plugin Microsoft Community Hub",
+      "published_at": "2026-12-19T02:17:02Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
     },
     {
       "category": "Tech",
@@ -350,18 +422,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/07d07448eea2b00a.jpg"
     },
     {
-      "category": "Tech",
-      "source": "Ars Technica",
-      "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
-      "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
-      "summary": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
-      "published_at": "2026-12-18T17:23:52Z",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/data-theft-online-1152x648.jpg",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/844885ea29c9c5b8.jpg"
-    },
-    {
       "category": "AI",
       "source": "OpenAI News",
       "title": "How we built Intelligent UI in ChatGPT - OpenAI",
@@ -374,16 +434,16 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/cfcd0aca70611e3d.jpg"
     },
     {
-      "category": "AI",
-      "source": "OpenAI News",
-      "title": "Market beyond your means - OpenAI",
-      "url": "https://openai.com/index/market-beyond-your-means",
-      "summary": "Market beyond your means OpenAI",
-      "published_at": "2026-12-18T17:09:14Z",
-      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/3WH0xhxTLHe9R5qTr13FMG/66c303f19f922b7b237923a75b5a2fe0/market-beyond-your-means-social.png?w=1600&h=900&fit=fill",
+      "category": "Salesforce",
+      "source": "Google News · developer.salesforce.com",
+      "title": "Standard Objects | Object Reference for the Salesforce Platform - Salesforce Developers",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQb2tBMllwR294X01rMk1teEU1bFB4SHpnM2x3Zk9XdmdqYzBIdGxURXJFQUQ1eVluQTFKTEZlY2lKcHVMak94Skptckd4S0RIbF93RmhueFZqcm4zb2V1UXdtSmp6eVNmcXQ4ZC1GOFZvd3N3UXk3Y1VMcmJUMDhZdnVXZkRBSU9MczEwaTltWEp2MDlUSkk2VG00U3NyYkJKdHM0X1FkdUxqRXI0b3dBTEdhZUg4eW5sQTIwam0ybWRZQ2l5MllIbmdjMHpXdw?oc=5",
+      "summary": "Standard Objects | Object Reference for the Salesforce Platform Salesforce Developers",
+      "published_at": "2026-12-18T09:18:54Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
       "video_url": "",
-      "image_kind": "article",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/21f753171df31ecf.jpg"
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
     },
     {
       "category": "Zoom",
@@ -408,6 +468,18 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
+    },
+    {
+      "category": "Microsoft",
+      "source": "Google News · techcommunity.microsoft.com",
+      "title": "Get ready for per-app camera, microphone, and location controls - Windows IT Pro Blog - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObEx2a2RVX3MyV2pOd3ZXeUJwS3hPNmxIZl9ERUtJc0VSLXFzLXZsRUNWSUl3WDhVUnJOX1BsS0w5V05mR0tVUUVlRzVjR1pPNm45bEtOYlYyVTVldzJOeHh6Yk5GYmNlQXJJY3lUdTJuTWRxaTQwZmk0T2pVOTl4WjM0VlVuZnh3NDZGR3RpNGx5SWhwdktBaFl2VTdYNGJkb3hlc0VwZTdCRTlrV29HaElyQUpTX18zOXRQSm1KLTVaS3RfekNSaw?oc=5",
+      "summary": "Get ready for per-app camera, microphone, and location controls - Windows IT Pro Blog Microsoft Community Hub",
+      "published_at": "2026-12-18T01:10:07Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
     },
     {
       "category": "Microsoft",
@@ -518,30 +590,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
     },
     {
-      "category": "Zoom",
-      "source": "Zoom Blog",
-      "title": "How to start a podcast: a step-by-step guide for beginners",
-      "url": "https://www.zoom.com/en/blog/how-to-start-a-podcast/",
-      "summary": "Learn how to start a podcast: pick a niche, choose gear, record, edit, publish and promote. Engage listeners live with Zoom Webinars and Events.",
-      "published_at": "2026-12-16T18:30:00Z",
-      "image_url": "https://media.zoom.com/images/assets/inform-employees.png/Zz1lNjM5MTZiNGYwMTExMWVlYjQwZGFlYTU2MjUyOTE5Yg==",
-      "video_url": "",
-      "image_kind": "article",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/9342214d45bafb14.jpg"
-    },
-    {
-      "category": "Zoom",
-      "source": "Zoom Blog",
-      "title": "How to host a virtual sales kickoff your team will actually remember",
-      "url": "https://www.zoom.com/en/blog/how-to-host-your-sales-kickoff-using-zoom-events/",
-      "summary": "Plan a high-impact virtual sales kickoff with tips on goals, agenda, engagement, and post-event follow-up, powered by Zoom Events.",
-      "published_at": "2026-12-16T18:30:00Z",
-      "image_url": "https://media.zoom.com/images/assets/Getty+image+for+SEO+plan/Zz04ODhlZGM3NGYyNzUxMWYxOTA5NjdhN2VjY2E1YmRmYw==",
-      "video_url": "",
-      "image_kind": "article",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/3710460519b13166.jpg"
-    },
-    {
       "category": "Microsoft",
       "source": "Microsoft Tech Community",
       "title": "How to Build the Enterprise Learning Loop",
@@ -578,18 +626,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/04da939fd5e3e329.jpg"
     },
     {
-      "category": "Microsoft",
-      "source": "Google News · techcommunity.microsoft.com",
-      "title": "GPT-6.3 Astra is broadly available in Microsoft Foundry - Microsoft Community Hub",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaXNxdnJZbW56SXBzV3Fqc0N4VFBQaS1FYVd2S1g0bVlPaHFneHlXX0pfbEhaSnpBRnc3SWJtdmRfeWxWTkdwYXRoUFZDdzFBQXFyMTFqLUxSdDBCYlZEVF9qbkVyNUVhNU1zWktFQS0wb1NBWWN1aW9oeDZ1MHg0VUdsLTUtaWZwSmt0SG84TVBnOG5rMnVCY1d0ZFl6UlVmdVFqYTdSQ2NWYWg3OFBiR0VpMkJLeDFWNGRXU3pnT3czQkpn?oc=5",
-      "summary": "GPT-6.3 Astra is broadly available in Microsoft Foundry Microsoft Community Hub",
-      "published_at": "2026-12-16T04:04:06Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
-    },
-    {
       "category": "Salesforce",
       "source": "Google News · developer.salesforce.com",
       "title": "Hosted MCP Servers - Salesforce Developers",
@@ -600,18 +636,6 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
-    },
-    {
-      "category": "Microsoft",
-      "source": "Google News · techcommunity.microsoft.com",
-      "title": "Available today: Mistral Large 4 and more Grok availability in Microsoft Copilot - Microsoft Community Hub",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQeXVCWmlINm1URjhRSlZCMEFUTXB4bXlYU0dIcDN3b2w4Rzl6RkswOGE0T0lZX3Z6UmlrZGtFZTRJNzdKYmhyVHRjdlZSNkowWlhkdGFVWU9UMnlyUEJYQlNNcUxibUJBaDBpNkw3Y3RueE5DeHR2WkZFMndaTzdUTnJrTkR1M0NMSTROVWJtLVRXTU1iXzlma0owLWUxbWxGSmZ5bXU2a052Qkt2TEpnR200QkI5V1FCbVhXQ1R3NXpaaWE4X2xBWVZCRlE3TnNDMkdidl9maTEzOEJJREJxU1JsYjFsQQ?oc=5",
-      "summary": "Available today: Mistral Large 4 and more Grok availability in Microsoft Copilot Microsoft Community Hub",
-      "published_at": "2026-12-15T22:03:41Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
     },
     {
       "category": "Business Analysis",
@@ -782,18 +806,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/1d7b8bf5c4c043d9.jpg"
     },
     {
-      "category": "Business Analysis",
-      "source": "Google News · iiba.org",
-      "title": "Holiday Networking Event - Board Games with the Board and PMI! - Portland Metro IIBA",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE91dWlvNnNTUFdWbXJYNk5FT2VJMjNCQ29lNVV0ZG9TVnBQa0tVcUY2dzItaHpJblc3WlROcHdySXRVVlFuMlA0Nmt1X3VwZkMtTzZpckthX3FvdWl1VE5LZDIxdW52RUg5aGc?oc=5",
-      "summary": "Holiday Networking Event - Board Games with the Board and PMI! Portland Metro IIBA",
-      "published_at": "2026-12-07T08:00:00Z",
-      "image_url": "https://iiba.org/favicon.ico",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
-    },
-    {
       "category": "Salesforce",
       "source": "Google News · developer.salesforce.com",
       "title": "Introduction to AIforce Workshop - Salesforce Developers",
@@ -852,18 +864,6 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
-    },
-    {
-      "category": "Salesforce",
-      "source": "Google News · developer.salesforce.com",
-      "title": "Get Started with the Salesforce Connect Cross-Org Adapter - Salesforce Developers",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdFd6czNrXzB5enpseXVkMEVCMHU0WElNVEtjenNRQWM3eHdsMG5XU3VyYTlCTzJXTTBkdUdYbDgtTk1mODZUaUhaV3RkYTlKM2h5b1FLNWRFTDdjQngzNlVXODR1aUd2bWh2RGZQSFloYVJlanhaODEyeDIxdXU3RTJiTkZQbFpJeVQ1YjI2NF9oS250VHl1VDRoanJwMko5NkhESHRwWDlydw?oc=5",
-      "summary": "Get Started with the Salesforce Connect Cross-Org Adapter Salesforce Developers",
-      "published_at": "2026-11-20T15:15:37Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
     }
   ],
   "sources_ok": [
@@ -872,7 +872,6 @@
     "AI",
     "Zoom",
     "Tech",
-    "Business Analysis",
     "Business Analysis",
     "Business Analysis",
     "Salesforce",
