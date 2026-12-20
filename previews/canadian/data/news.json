@@ -1,6 +1,30 @@
 {
-  "updated_at": "2026-12-20T18:33:25Z",
+  "updated_at": "2026-12-20T22:31:28Z",
   "articles": [
+    {
+      "category": "Zoom",
+      "source": "Google News · zoom.com",
+      "title": "Using Timeline view in Zoom Whiteboard - Zoom",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5JRW81ckE1a2JiRmtSdDNtM2c0SnJPb2hjcDRRZldxSExiUWkybk12X2NyRjI5eHMzdUhxUmVhYmtKMHR1ZWhra0xQZEVzdWRhWHVoTm1PeFBZMkQ0OE1ORzlRcnB4Uy1UM3VoRXVfWi1ucEMzR1ZmMmRwa2Y4QQ?oc=5",
+      "summary": "Using Timeline view in Zoom Whiteboard Zoom",
+      "published_at": "2026-12-20T20:12:47Z",
+      "image_url": "https://zoom.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "OpenAI Public Benefit Impact Report 2026 - OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9wcWFaWHhZcW56Vkl6cFNfZzg5YmRMTXdmQnNZUzdtN0txM3JIR2dyNFVhNUdLdmFHVVJUV3AxNWJ0TkljQU5kU0RxdmpBNU1sdDVDdGJKelRSQ1Q3?oc=5",
+      "summary": "OpenAI Public Benefit Impact Report 2026 OpenAI",
+      "published_at": "2026-12-20T18:33:46Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
     {
       "category": "Business Analysis",
       "source": "Google News · iiba.org",
@@ -16,14 +40,26 @@
     {
       "category": "Tech",
       "source": "Ars Technica",
-      "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer. - Ars Technica",
+      "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
       "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
-      "summary": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer. Ars Technica",
+      "summary": "Average global surface air temperature for an entire month was more than 2° Celsius warmer than in the preindustrial era.",
       "published_at": "2026-12-20T12:05:36Z",
       "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2299705386-1152x648.jpg",
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/3bc2c3e5918c3c69.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Skydive holiday promo | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE05d25JTHNjbUtoLXllQ0ZON0lJQjMwdGsxbE1CeXJ6TnpKTVRKWlc5aE54QW5ybXlzWGpKcnFzWUdUeVhGakl3ZzY2bGFwTlYwTVpQVkVJT2dReFlXSFR3YlFXTHRkVzdTQ1VGQTNxM2kwei03?oc=5",
+      "summary": "Skydive holiday promo | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-12-20T11:21:45Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
       "category": "Business Analysis",
@@ -43,7 +79,7 @@
       "title": "Using Skydive on Mac and Windows | OpenAI Help Center - OpenAI Help Center",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUUVQMGZXQWFfbnRvalV3NFdudG5wcnd5S0xqcUFRcmZ4OWd6Z2ZSUHVoV3RuZnlHOTJNOXFjYW9BN3dabHJsRldQQzRXd1JKS3dzeGhhLXB4Tm5LZjZRaUI2bnl3bk9qR0U0Y1FaY1hfMlN3dTJkdVQ0LUdPc0ZjbzlaZw?oc=5",
       "summary": "Using Skydive on Mac and Windows | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-20T08:20:01Z",
+      "published_at": "2026-12-20T08:21:18Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -55,11 +91,23 @@
       "title": "Getting started with ChatGPT for Marketing | OpenAI Help Center - OpenAI Help Center",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOX3JDSHZQVHB2aHRXOUVrVU94NWpmTmRRU1AyazJNbDc2LVRuWU9maVIzeEZRMjN1THJvQklmc1pBZUIyLTh2Y3lJYzlZMjRwSmFRbkdodmx0RHliUWMtVmdzS0pxcThKbC1lM2FpRkFWM2NfSkgxcnVfZ2diWXAyTUJJY2JSZk1jZE94SmREZnk?oc=5",
       "summary": "Getting started with ChatGPT for Marketing | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-20T07:16:25Z",
+      "published_at": "2026-12-20T08:16:25Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
+    {
+      "category": "Business Analysis",
+      "source": "Google News · iiba.org",
+      "title": "Entry Certificate in Business Analysis™ - Emeritus",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Zc3JrREk1c25XSXB0eUdxaFJKTHBNNU9EaUw3dTJFRGJ0bXktc1J3bEZOWHNhUFNZeDJTakt6ZW5vcGFnSjJVaDZSRWJNY3M0dHFpWnRhN2tjcktzZkZxT0pFMzljUnY5TWVkYg?oc=5",
+      "summary": "Entry Certificate in Business Analysis™ Emeritus",
+      "published_at": "2026-12-20T07:53:39Z",
+      "image_url": "https://iiba.org/favicon.ico",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
     },
     {
       "category": "Zoom",
@@ -76,18 +124,6 @@
     {
       "category": "AI",
       "source": "Google News · openai.com",
-      "title": "Skydive holiday promo | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE05d25JTHNjbUtoLXllQ0ZON0lJQjMwdGsxbE1CeXJ6TnpKTVRKWlc5aE54QW5ybXlzWGpKcnFzWUdUeVhGakl3ZzY2bGFwTlYwTVpQVkVJT2dReFlXSFR3YlFXTHRkVzdTQ1VGQTNxM2kwei03?oc=5",
-      "summary": "Skydive holiday promo | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-20T05:21:14Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "Google News · openai.com",
       "title": "Elevated errors and latency across several APIs - OpenAI",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBtYkRuMHFNZzZPSEd0QmtnNHlyUHZVcldrWHpsZFRWSXBDT204eG1DUWJlSjlfX1p2TEpoQVRHcnRCOXpIUldXNEdUVXRrZEktdDcwVEdlelBLVVhmMXNORTNZTE9ZYWZrcEkycXRTQQ?oc=5",
       "summary": "Elevated errors and latency across several APIs OpenAI",
@@ -100,9 +136,9 @@
     {
       "category": "Tech",
       "source": "Ars Technica",
-      "title": "Review: With Dune Part III , we have a sci-fi trilogy for the ages - Ars Technica",
+      "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
       "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
-      "summary": "Review: With Dune Part III , we have a sci-fi trilogy for the ages Ars Technica",
+      "summary": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc",
       "published_at": "2026-12-19T21:46:30Z",
       "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dune6-1152x648-1797341751.jpg",
       "video_url": "",
@@ -172,9 +208,9 @@
     {
       "category": "Tech",
       "source": "Ars Technica",
-      "title": "Trump aims to cement lax methane rules for oil and gas - Ars Technica",
+      "title": "Trump aims to cement lax methane rules for oil and gas",
       "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
-      "summary": "Trump aims to cement lax methane rules for oil and gas Ars Technica",
+      "summary": "The administration hopes to end a long battle over emissions from oilfield infrastructure.",
       "published_at": "2026-12-19T12:15:32Z",
       "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2017/10/GettyImages-506079846-1152x648.jpg",
       "video_url": "",
@@ -244,9 +280,9 @@
     {
       "category": "Tech",
       "source": "Ars Technica",
-      "title": "Chemists turn carbon dioxide from the air into recyclable plastic - Ars Technica",
+      "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
       "url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
-      "summary": "Chemists turn carbon dioxide from the air into recyclable plastic Ars Technica",
+      "summary": "During recycling, the carbon dioxide gets captured into a mineral.",
       "published_at": "2026-12-18T23:23:02Z",
       "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Guanidine-3D-balls-1100x648.jpg",
       "video_url": "",
@@ -256,9 +292,9 @@
     {
       "category": "Tech",
       "source": "Ars Technica",
-      "title": "PBS station learned “important lessons” after losing access to 50TB of data - Ars Technica",
+      "title": "PBS station learned “important lessons” after losing access to 50TB of data",
       "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
-      "summary": "PBS station learned “important lessons” after losing access to 50TB of data Ars Technica",
+      "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
       "published_at": "2026-12-18T22:55:08Z",
       "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2269291981-1024x648.jpg",
       "video_url": "",
@@ -278,11 +314,23 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/380db10229804c0b.jpg"
     },
     {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Bringing Chat and Work together in ChatGPT | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYzBXNXM5OXgycHIwQ3oxeTZJckZmOWRkYjlrb1ZZbDZ3QXJHUkdBbnNyZnVMZXB1WWQwSmdBZEZoMi1IR2lVaHI2TG1oQVFuOV9JTFpJZFlZN2dTcTlFbDJjcnFhU1RBQ3g3LVJIMTM4cjlCRHI1Z1BmX1BnckFiSGV4T0tFNElFaU96T0xLZkE?oc=5",
+      "summary": "Bringing Chat and Work together in ChatGPT | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-12-18T22:15:31Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
+    {
       "category": "Tech",
       "source": "Ars Technica",
-      "title": "Mom sues Google, says Gemini urged teen daughter to run away - Ars Technica",
+      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
       "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
-      "summary": "Mom sues Google, says Gemini urged teen daughter to run away Ars Technica",
+      "summary": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
       "published_at": "2026-12-18T21:59:31Z",
       "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2200734588-1152x648-1797630075.jpg",
       "video_url": "",
@@ -292,9 +340,9 @@
     {
       "category": "Tech",
       "source": "Ars Technica",
-      "title": "Here’s the roadmap for Starship’s first flight from Florida’s Space Coast - Ars Technica",
+      "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
       "url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
-      "summary": "Here’s the roadmap for Starship’s first flight from Florida’s Space Coast Ars Technica",
+      "summary": "Fueling tests, engine integration, static fires, and another transoceanic shipment await.",
       "published_at": "2026-12-18T21:06:44Z",
       "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/booster_ksc_gigabay-1152x648.jpg",
       "video_url": "",
@@ -316,9 +364,9 @@
     {
       "category": "Tech",
       "source": "Ars Technica",
-      "title": "State Department takes systems offline amid cybersecurity investigation - Ars Technica",
+      "title": "State Department takes systems offline amid cybersecurity investigation",
       "url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
-      "summary": "State Department takes systems offline amid cybersecurity investigation Ars Technica",
+      "summary": "The shutdown comes amid active exploitation of a critical Windows flaw.",
       "published_at": "2026-12-18T20:48:59Z",
       "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Exterior_of_the_United_States_Department_of_State_Harry_S_Truman_Building-1152x648.jpg",
       "video_url": "",
@@ -338,18 +386,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/1b7a614ec85be10a.jpg"
     },
     {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Issues with Codex reviews, ChatGPT Automations, and API webhooks - OpenAI",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5CNlBmTW5ENGJaWkZVS0w4cXVYYXlEZXpJekRETUo5NFdRQ0hlemJzckFqeFEyUFJaNXhVMy1TVkZMVnlPOGQ1b084OGNsWFc5bXZ4aE5fbw?oc=5",
-      "summary": "Issues with Codex reviews, ChatGPT Automations, and API webhooks OpenAI",
-      "published_at": "2026-12-18T19:57:15Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
-    },
-    {
       "category": "Tech",
       "source": "Ars Technica",
       "title": "Foxfire is the key to this wooden necklace's green glow",
@@ -364,9 +400,9 @@
     {
       "category": "Tech",
       "source": "Ars Technica",
-      "title": "Dozens of ICE critics may be unmasked as judge declines to block data demands - Ars Technica",
+      "title": "Dozens of ICE critics may be unmasked as judge declines to block data demands",
       "url": "https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/",
-      "summary": "Dozens of ICE critics may be unmasked as judge declines to block data demands Ars Technica",
+      "summary": "DHS will get names of anonymous ICE critics but can’t look until a judge okays it.",
       "published_at": "2026-12-18T18:41:54Z",
       "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2298642711-1024x648.jpg",
       "video_url": "",
@@ -388,9 +424,9 @@
     {
       "category": "Tech",
       "source": "Ars Technica",
-      "title": "Drone swarm talks like dolphins to hide military comms while hunting subs - Ars Technica",
+      "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
       "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
-      "summary": "Drone swarm talks like dolphins to hide military comms while hunting subs Ars Technica",
+      "summary": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
       "published_at": "2026-12-18T17:59:32Z",
       "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GREYSHARK-with-dolphins-1152x648.jpg",
       "video_url": "",
@@ -420,18 +456,6 @@
       "video_url": "",
       "image_kind": "article",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/cfcd0aca70611e3d.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "OpenAI News",
-      "title": "Market beyond your means - OpenAI",
-      "url": "https://openai.com/index/market-beyond-your-means",
-      "summary": "Market beyond your means OpenAI",
-      "published_at": "2026-12-18T17:09:14Z",
-      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/3WH0xhxTLHe9R5qTr13FMG/66c303f19f922b7b237923a75b5a2fe0/market-beyond-your-means-social.png?w=1600&h=900&fit=fill",
-      "video_url": "",
-      "image_kind": "article",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/21f753171df31ecf.jpg"
     },
     {
       "category": "Zoom",
@@ -590,18 +614,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
     },
     {
-      "category": "Zoom",
-      "source": "Zoom Blog",
-      "title": "How to start a podcast: a step-by-step guide for beginners",
-      "url": "https://www.zoom.com/en/blog/how-to-start-a-podcast/",
-      "summary": "Learn how to start a podcast: pick a niche, choose gear, record, edit, publish and promote. Engage listeners live with Zoom Webinars and Events.",
-      "published_at": "2026-12-16T18:30:00Z",
-      "image_url": "https://media.zoom.com/images/assets/inform-employees.png/Zz1lNjM5MTZiNGYwMTExMWVlYjQwZGFlYTU2MjUyOTE5Yg==",
-      "video_url": "",
-      "image_kind": "article",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/9342214d45bafb14.jpg"
-    },
-    {
       "category": "Microsoft",
       "source": "Microsoft Tech Community",
       "title": "How to Build the Enterprise Learning Loop",
@@ -650,6 +662,18 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
     },
     {
+      "category": "Microsoft",
+      "source": "Google News · techcommunity.microsoft.com",
+      "title": "Available today: Mistral Large 4 and more Grok availability in Microsoft Copilot - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQeXVCWmlINm1URjhRSlZCMEFUTXB4bXlYU0dIcDN3b2w4Rzl6RkswOGE0T0lZX3Z6UmlrZGtFZTRJNzdKYmhyVHRjdlZSNkowWlhkdGFVWU9UMnlyUEJYQlNNcUxibUJBaDBpNkw3Y3RueE5DeHR2WkZFMndaTzdUTnJrTkR1M0NMSTROVWJtLVRXTU1iXzlma0owLWUxbWxGSmZ5bXU2a052Qkt2TEpnR200QkI5V1FCbVhXQ1R3NXpaaWE4X2xBWVZCRlE3TnNDMkdidl9maTEzOEJJREJxU1JsYjFsQQ?oc=5",
+      "summary": "Available today: Mistral Large 4 and more Grok availability in Microsoft Copilot Microsoft Community Hub",
+      "published_at": "2026-12-15T22:03:41Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
+    },
+    {
       "category": "Business Analysis",
       "source": "Google News · iiba.org",
       "title": "Using AI to Turn Meetings into Living BA Knowledge | Analyst Catalyst Blog - IIBA",
@@ -684,18 +708,6 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/31b07726c4c74d72.jpg"
-    },
-    {
-      "category": "Microsoft",
-      "source": "Google News · techcommunity.microsoft.com",
-      "title": "Extend agentic security into your workflows with the new Microsoft Perception MCP server - Microsoft Community Hub",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQblFzdGFfR2hQbDdRVHN2Vjk4c25wVk9lcVh3MnFhZEhaUUtwVThaY0k1bTBWc3dENlNZMno4bWRFTFE5LXVPZENqX0NITkQwaFNMZEpuRVB0d19Id0ZjSlM5VTgzWF9XMm54TTZ4aWVqMzdBSk8tTmhuQ2x5UFlndXF4TnNvSVlYcnlHQVZONk9HdDBMVmRaTEpvMEZpT2xOSF9fcnM4YXFWelFMd1FmVW9XMXZpc0dUbm10VzNkYm5UQWdGUEtzMVVkTlZqM09VRm5oS090amlmNnA5OGc?oc=5",
-      "summary": "Extend agentic security into your workflows with the new Microsoft Perception MCP server Microsoft Community Hub",
-      "published_at": "2026-12-15T08:00:00Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
     },
     {
       "category": "Microsoft",
@@ -763,7 +775,7 @@
       "title": "Four Perspectives on Certification in the AI Era - IIBA",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPako3VmVSZ01ueE4xRzlrbzRuSFM1aEhtdXU5Z3ZZQXFOb0U5U09CT1N3WHdtQ0htSmpEYXZhMjlsaHhfQzJYSVR0eTN2d3l0eGFyZXBtSUJNb1dIbmIxMmJoeDk4X0ZnSURoRnRER0lVRmREU20yMUZCRTlIeF9YdUxVQ1JYU3hMcnA1RFRJNXBCZVpyOUJOOXJR?oc=5",
       "summary": "Four Perspectives on Certification in the AI Era IIBA",
-      "published_at": "2026-12-10T16:51:04Z",
+      "published_at": "2026-12-10T08:00:00Z",
       "image_url": "https://iiba.org/favicon.ico",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -780,18 +792,6 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/31b07726c4c74d72.jpg"
-    },
-    {
-      "category": "Business Analysis",
-      "source": "Google News · iiba.org",
-      "title": "Full! IIBA UK Birmingham; Reflect, Connect and Look Ahead - IIBA UK",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Sa3BYb3BhRndsX2VwUHRZY2ZNeGZWcmJ2R25rSkwxenB4VGZ0Y1BnQkdKTEdHQk5OUFc5UXdabUN0TWpEYUhPUTVqbDhncmF4T1NralFNLXY5Tmg2SXRTVktGZl9xZU0?oc=5",
-      "summary": "Full! IIBA UK Birmingham; Reflect, Connect and Look Ahead IIBA UK",
-      "published_at": "2026-12-09T15:16:33Z",
-      "image_url": "https://iiba.org/favicon.ico",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
     },
     {
       "category": "Salesforce",
@@ -831,18 +831,6 @@
     },
     {
       "category": "Salesforce",
-      "source": "Google News · developer.salesforce.com",
-      "title": "DepreciationPlan - Salesforce Developers",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVXJQQlpxM2w3TE5pTzJReGI3Vlh0RkpVcGd3VWl2bXVOUUhvNmQ5V0JVbU1HVjhDeTYtaWEyOFdnZXVNMmFiRU5fNnAwMWRQZ1d6QUEyRTJjMWFkWHlXS3FGYVpHOHlTNmFOd0Vta2h5aVpoRjVlMElyaFNUUGJoT1FfSzJVUHhkOXFuTm1SNC1lN0xEUVVwRFZ4dkpjUHR6dlQ1N1ktR2pnRmdqX1RYYjVCRDVLTGRTYnhzZg?oc=5",
-      "summary": "DepreciationPlan Salesforce Developers",
-      "published_at": "2026-11-27T10:27:02Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
-    },
-    {
-      "category": "Salesforce",
       "source": "Salesforce Developers",
       "title": "Bring Salesforce Developer Docs into Your AI Tools - Salesforce Developers",
       "url": "https://developer.salesforce.com/blogs/2026/11/bring-salesforce-developer-docs-into-your-ai-tools",
@@ -864,6 +852,18 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/541e6255fb68b4d7.jpg"
+    },
+    {
+      "category": "Salesforce",
+      "source": "Salesforce Developers",
+      "title": "Expose HXL Widgets to Slackbot with a Custom MCP Server",
+      "url": "https://developer.salesforce.com/blogs/2026/11/expose-hxl-widgets-slackbot-custom-mcp-server",
+      "summary": "Configure Slackbot to render Headless Experience Layer (HXL) widgets from a custom Salesforce MCP server. Org connection setup, tool permissions, and fixes. The post Expose HXL Widgets to Slackbot with a Custom…",
+      "published_at": "2026-11-17T16:00:14Z",
+      "image_url": "https://d259t2jj6zp7qm.cloudfront.net/images/20261111122654/SingleHeadshot-15-e1794428825146.png?w=1000",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/ea6f6eb684a47961.jpg"
     }
   ],
   "sources_ok": [
@@ -874,12 +874,10 @@
     "Tech",
     "Business Analysis",
     "Business Analysis",
-    "Business Analysis",
     "Salesforce",
     "Microsoft",
     "AI",
     "Zoom",
-    "Tech",
     "Business Analysis"
   ]
 }
