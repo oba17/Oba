@@ -1,6 +1,30 @@
 {
-  "updated_at": "2026-12-20T01:09:52Z",
+  "updated_at": "2026-12-20T06:32:47Z",
   "articles": [
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Skydive holiday promo | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE05d25JTHNjbUtoLXllQ0ZON0lJQjMwdGsxbE1CeXJ6TnpKTVRKWlc5aE54QW5ybXlzWGpKcnFzWUdUeVhGakl3ZzY2bGFwTlYwTVpQVkVJT2dReFlXSFR3YlFXTHRkVzdTQ1VGQTNxM2kwei03?oc=5",
+      "summary": "Skydive holiday promo | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-12-20T03:25:42Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Using Skydive on Mac and Windows | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUUVQMGZXQWFfbnRvalV3NFdudG5wcnd5S0xqcUFRcmZ4OWd6Z2ZSUHVoV3RuZnlHOTJNOXFjYW9BN3dabHJsRldQQzRXd1JKS3dzeGhhLXB4Tm5LZjZRaUI2bnl3bk9qR0U0Y1FaY1hfMlN3dTJkdVQ0LUdPc0ZjbzlaZw?oc=5",
+      "summary": "Using Skydive on Mac and Windows | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-12-20T00:19:46Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
     {
       "category": "Zoom",
       "source": "Google News · zoom.com",
@@ -16,10 +40,10 @@
     {
       "category": "AI",
       "source": "Google News · openai.com",
-      "title": "Using Skydive on Mac and Windows | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUUVQMGZXQWFfbnRvalV3NFdudG5wcnd5S0xqcUFRcmZ4OWd6Z2ZSUHVoV3RuZnlHOTJNOXFjYW9BN3dabHJsRldQQzRXd1JKS3dzeGhhLXB4Tm5LZjZRaUI2bnl3bk9qR0U0Y1FaY1hfMlN3dTJkdVQ0LUdPc0ZjbzlaZw?oc=5",
-      "summary": "Using Skydive on Mac and Windows | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-20T00:04:33Z",
+      "title": "Elevated errors and latency across several APIs - OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBha1VZVHA2QmJqNnZNWThFV0Z5R25uVnotYnZtQVJub3ktMmxBdkY0eUpmYXRtMHg2MXpEN0EtN056TGFOZkgtaFpPcC04U3JOWEtMLUg4aw?oc=5",
+      "summary": "Elevated errors and latency across several APIs OpenAI",
+      "published_at": "2026-12-19T23:55:05Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -86,18 +110,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
     },
     {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Using your dot on Apple Watch | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1UR21NMlVfZ2VLQl9DM2FnRDNHWFlRT1FsSVg0QklfSEFOVWhGczBfVWhDLVF2YjNkTDd2SVFLWVdrMUNzRWc2WnYwNTRXeVpuaUUwdi1oMjdycUZSYmdJQ1JMU2VDLVNlNE5kVUNvWHNpWFA2TXlLRjZ0NTJuSEU?oc=5",
-      "summary": "Using your dot on Apple Watch | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-19T14:16:06Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
-    },
-    {
       "category": "Tech",
       "source": "Ars Technica",
       "title": "Trump aims to cement lax methane rules for oil and gas - Ars Technica",
@@ -108,6 +120,30 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/4718655ff9328fc2.jpg"
+    },
+    {
+      "category": "Zoom",
+      "source": "Google News · zoom.com",
+      "title": "Zoom Contact Center Support - Zoom",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYlNkcmVxUnlOV25SejV5R0FOZ0pHb2Y1TmNOQk5HZ3loMUhnNHgwWjJtQWxjNG1vMWZheDBNenE5dll2S2QtaTB1SmVQbUlmSjE3WGIxQ3p0TENXc3U3Rk9fSmRlRmFsUFN5bDZLcEhid2ZGLW5IVjlXMzNwZkJud0JTVUx1RnRfOThz?oc=5",
+      "summary": "Zoom Contact Center Support Zoom",
+      "published_at": "2026-12-19T10:56:18Z",
+      "image_url": "https://zoom.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Using your dot on Apple Watch | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1UR21NMlVfZ2VLQl9DM2FnRDNHWFlRT1FsSVg0QklfSEFOVWhGczBfVWhDLVF2YjNkTDd2SVFLWVdrMUNzRWc2WnYwNTRXeVpuaUUwdi1oMjdycUZSYmdJQ1JMU2VDLVNlNE5kVUNvWHNpWFA2TXlLRjZ0NTJuSEU?oc=5",
+      "summary": "Using your dot on Apple Watch | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-12-19T08:18:50Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
       "category": "AI",
@@ -122,6 +158,18 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/0316d1946bf255e7.jpg"
     },
     {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Managed Authorization for ChatGPT plugins | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNS1BpWlhManA2QVU1Q2pSM2d6YThHR0hWaFFKN0wtZ0JsRU0wbGFpellNcGs0eVZUZjhuUEVPb0pIekpFX3Vud2ZNNXlUVzAyelAxTjBSeHpCd0V5aElWa2NrS3VRZVVRUEtpXzFzYWY4SUwtVW5yQkZhWUQ4ekpTZUpPd2JfMExLZTJPUnlfaw?oc=5",
+      "summary": "Managed Authorization for ChatGPT plugins | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-12-19T07:00:39Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
+    {
       "category": "Salesforce",
       "source": "Salesforce Developers",
       "title": "Builder Central を Developer Edition で試す：日本語のプロンプトからアプリを作る流れ",
@@ -132,30 +180,6 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/ced2794d5473ad3e.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Skydive holiday promo | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE05d25JTHNjbUtoLXllQ0ZON0lJQjMwdGsxbE1CeXJ6TnpKTVRKWlc5aE54QW5ybXlzWGpKcnFzWUdUeVhGakl3ZzY2bGFwTlYwTVpQVkVJT2dReFlXSFR3YlFXTHRkVzdTQ1VGQTNxM2kwei03?oc=5",
-      "summary": "Skydive holiday promo | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-19T01:16:06Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "OpenAI News",
-      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work - OpenAI",
-      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-      "summary": "How a small wealth firm puts ChatGPT, Codex, and dots to work OpenAI",
-      "published_at": "2026-12-19T00:17:12Z",
-      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/1U7bMVn916hsPSjDZG1Ia7/60d0ebcd583362b6212ce63671e5729d/abundance-wealth-counselors-social.png?w=1600&h=900&fit=fill",
-      "video_url": "",
-      "image_kind": "article",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/a0913dfd5c3a24cd.jpg"
     },
     {
       "category": "Tech",
@@ -386,18 +410,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
     },
     {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Bringing Chat and Work together in ChatGPT | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYzBXNXM5OXgycHIwQ3oxeTZJckZmOWRkYjlrb1ZZbDZ3QXJHUkdBbnNyZnVMZXB1WWQwSmdBZEZoMi1IR2lVaHI2TG1oQVFuOV9JTFpJZFlZN2dTcTlFbDJjcnFhU1RBQ3g3LVJIMTM4cjlCRHI1Z1BmX1BnckFiSGV4T0tFNElFaU96T0xLZkE?oc=5",
-      "summary": "Bringing Chat and Work together in ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-18T01:06:46Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
-    },
-    {
       "category": "Microsoft",
       "source": "Google News · techcommunity.microsoft.com",
       "title": "Available today: OpenAI's GPT-6.3 Astra in Microsoft Copilot - Microsoft Community Hub",
@@ -530,18 +542,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/3710460519b13166.jpg"
     },
     {
-      "category": "Zoom",
-      "source": "Zoom Blog",
-      "title": "Webinar checklist: how to plan, host, and follow up",
-      "url": "https://www.zoom.com/en/blog/your-zoom-webinar-management-countdown/",
-      "summary": "Use this webinar checklist to plan, promote, host, and follow up on your next webinar, with a week-by-week timeline and day-of run of show.",
-      "published_at": "2026-12-16T18:30:00Z",
-      "image_url": "https://media.zoom.com/images/assets/Screen+Shot+2017-06-15+at+10.08.09+AM/Zz0zOGFkN2Y5YzQyOGYxMWVlYmVjYWFhZTE5MDdmZTNlOQ==",
-      "video_url": "",
-      "image_kind": "article",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/33cc6995d43fc884.jpg"
-    },
-    {
       "category": "Microsoft",
       "source": "Microsoft Tech Community",
       "title": "How to Build the Enterprise Learning Loop",
@@ -614,18 +614,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
     },
     {
-      "category": "Microsoft",
-      "source": "Google News · techcommunity.microsoft.com",
-      "title": "Resetting ASP.NET keys on Exchange servers - Microsoft Community Hub",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNW83S3dlNHZRZ3pSSU5ISm9sVUkzQURoZ3Zqb2d3cklaX1RsR0hfZ04zUGRFZUh2aFdkT0lIZHZ3MVEtb195ajVadEpEVUVLbW9HMGlxRWJlSVRZMFE4Z1R5cmllQXBZSlgybnBXT0tIS2hJcTQ2ZGs0bl9jY1o1Mkk2R0hQamRCUGZGX1hDMnBVRkZWbHljQkU0cnB0cnR3Z1E?oc=5",
-      "summary": "Resetting ASP.NET keys on Exchange servers Microsoft Community Hub",
-      "published_at": "2026-12-15T20:37:25Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
-    },
-    {
       "category": "Business Analysis",
       "source": "Google News · iiba.org",
       "title": "Using AI to Turn Meetings into Living BA Knowledge | Analyst Catalyst Blog - IIBA",
@@ -679,6 +667,18 @@
       "title": "Azure AI Gateway for Foundry Models with AzAPI - Microsoft Community Hub",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORnZ6SUVHbTdQQkdpLW1reE5iWVBCVEI5RTEwYjNkNnZTZDBmeUVwUkNZbDBYMHExcDVrS1d6MEFOd3MwamVKQTdYV3VXYjZ0TGRYYzNEaFBFdU5UTXhFczZBRFVpYTY0TGNMUWhmVzhyaXlVSHdaenlYZ1oxcDNvNXhwWnJwWlVFamlkTVVSZ2VSQTBXbFFmLUxMZVRSZ0l4bjlPUngtbVozQi1Pc2tZeHdUaDVxbGNi?oc=5",
       "summary": "Azure AI Gateway for Foundry Models with AzAPI Microsoft Community Hub",
+      "published_at": "2026-12-15T08:00:00Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
+    },
+    {
+      "category": "Microsoft",
+      "source": "Google News · techcommunity.microsoft.com",
+      "title": "What’s new in Microsoft Intune – December - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdmt4bTNNT1o3QXg1Q0VRUU90YmlzWkI3R19FaHdHa0R0RFZYLXRZQnhhVG5IN19iOXFhTVoyZEtQOGpBX1NaQ0MtWi1fT0NtcllhT3VVY1g5LUc3blZyLU4wN0RSR052NFJuRG5yczhtdWN3QWNmeXNoSHZrczFPcXMwSHEyQ2QyeUVHUGpNSGpKRm9oUnAwamxJNXBnSWFXa1hvTUd3WGxnc3lFRW5ESlFTSFZ2Ry1yQm5JdlJKcHFLeHRK?oc=5",
+      "summary": "What’s new in Microsoft Intune – December Microsoft Community Hub",
       "published_at": "2026-12-15T08:00:00Z",
       "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
       "video_url": "",
@@ -783,15 +783,15 @@
     },
     {
       "category": "Business Analysis",
-      "source": "Adaptive US",
-      "title": "Business Model Canvas Explained with Worked Out Example",
-      "url": "https://www.adaptiveus.com/blog/business-model-canvas/",
-      "summary": "Introduction How does an organization create, deliver and earn from value? Most business analysts can answer that for one project. Answering it for a whole enterprise on a single page is harder. The Business Mo…",
-      "published_at": "2026-12-07T03:59:42Z",
-      "image_url": "https://7768311.fs1.hubspotusercontent-na1.net/hubfs/7768311/chub_backup/Blog%20Hero%20Header.webp",
+      "source": "Google News · iiba.org",
+      "title": "Holiday Networking Event - Board Games with the Board and PMI! - Portland Metro IIBA",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE91dWlvNnNTUFdWbXJYNk5FT2VJMjNCQ29lNVV0ZG9TVnBQa0tVcUY2dzItaHpJblc3WlROcHdySXRVVlFuMlA0Nmt1X3VwZkMtTzZpckthX3FvdWl1VE5LZDIxdW52RUg5aGc?oc=5",
+      "summary": "Holiday Networking Event - Board Games with the Board and PMI! Portland Metro IIBA",
+      "published_at": "2026-12-07T08:00:00Z",
+      "image_url": "https://iiba.org/favicon.ico",
       "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/31b07726c4c74d72.jpg"
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
     },
     {
       "category": "Salesforce",
@@ -800,30 +800,6 @@
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBEeXBTVTV3RlhCSTlSMTlkWXFwMTBhcTNqTlN6TktyVHhMcXkwalV5OC1VWDF4SmJVTW5FQWFScWZ0N1NMU2FfZTZRaVNEZHVKcFdDbWE0MU5KUFFaMWVseHh4QzdON1FjM2JfUWo3Yjd0SzQ?oc=5",
       "summary": "Introduction to AIforce Workshop Salesforce Developers",
       "published_at": "2026-12-04T22:37:49Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
-    },
-    {
-      "category": "Salesforce",
-      "source": "Google News · developer.salesforce.com",
-      "title": "Build and Extend with AIforce Workshop - Salesforce Developers",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRlR0ODlvYXU3eGNzTzlsQ0dqQlVkdVlQM29FUlJQbTF1M0xGQ3F1eDV3VEdBU194MlRpQnVJYUJZcHBYa3RHa2J5QnJXcVBOb1F4QnNBMnljSVhQelN2M1JoQTM4akpteEhJNzNtd2Q4YmlfRlVJZ2dpNXU1VUNsMlNONFN1WC05ZUFFYWExaFBUeWRQVjBEY05JYU9GZEE?oc=5",
-      "summary": "Build and Extend with AIforce Workshop Salesforce Developers",
-      "published_at": "2026-12-04T22:37:49Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
-    },
-    {
-      "category": "Salesforce",
-      "source": "Google News · developer.salesforce.com",
-      "title": "Build and Extend with AIforce Workshop - Salesforce Developers",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaGI1ZTRYM1dkam1MYUk4cWoxd2NkM0EtcksxMjFLU05uajM2UF8zaW9NRDAzdGpBMmFBblN1dloxTVFFZmFqbFMyUS1iMS01T2JLY2gwVFNCc0wzMEw3akVKbmNBdHpWOE51SlZKTmhnNjRnV21wR01OZGR6b19tcVVlb2VhdGlLOUI0SS1DYno2QmYyRzB4eGMzZWtZN1ZWMHNneFNTTmljMDN2N05tZQ?oc=5",
-      "summary": "Build and Extend with AIforce Workshop Salesforce Developers",
-      "published_at": "2026-12-04T22:36:35Z",
       "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -864,6 +840,30 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/e3b68edb7f9c182c.jpg"
+    },
+    {
+      "category": "Salesforce",
+      "source": "Google News · developer.salesforce.com",
+      "title": "Salesforce Connect Developer Guide - Salesforce Developers",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQc0llcTRPenhkSk5RbE9HVF92bVdFU3FlUUhlbF82SzZwWmlHVE1IVWRORjJBLTMtRXlhaDBWYVZGUHEySEV4T3M3Nzl3eVNuX3dUYndDZHV6aE85cU9IaWVhQlpyc2lMakZIWUtRUEgycnJMdEtUYkdQWEsxclRlSi1GLVFqUW51WXhqUFEwN3MwM2dIdVFKUDhrbw?oc=5",
+      "summary": "Salesforce Connect Developer Guide Salesforce Developers",
+      "published_at": "2026-11-20T15:50:43Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
+    },
+    {
+      "category": "Salesforce",
+      "source": "Google News · developer.salesforce.com",
+      "title": "Get Started with the Salesforce Connect Cross-Org Adapter - Salesforce Developers",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdFd6czNrXzB5enpseXVkMEVCMHU0WElNVEtjenNRQWM3eHdsMG5XU3VyYTlCTzJXTTBkdUdYbDgtTk1mODZUaUhaV3RkYTlKM2h5b1FLNWRFTDdjQngzNlVXODR1aUd2bWh2RGZQSFloYVJlanhaODEyeDIxdXU3RTJiTkZQbFpJeVQ1YjI2NF9oS250VHl1VDRoanJwMko5NkhESHRwWDlydw?oc=5",
+      "summary": "Get Started with the Salesforce Connect Cross-Org Adapter Salesforce Developers",
+      "published_at": "2026-11-20T15:15:37Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
     }
   ],
   "sources_ok": [
@@ -872,6 +872,7 @@
     "AI",
     "Zoom",
     "Tech",
+    "Business Analysis",
     "Business Analysis",
     "Business Analysis",
     "Salesforce",
