@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-20T13:29:54Z",
+  "updated_at": "2026-12-20T18:33:25Z",
   "articles": [
     {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Elevated errors and latency across several APIs - OpenAI",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBtYkRuMHFNZzZPSEd0QmtnNHlyUHZVcldrWHpsZFRWSXBDT204eG1DUWJlSjlfX1p2TEpoQVRHcnRCOXpIUldXNEdUVXRrZEktdDcwVEdlelBLVVhmMXNORTNZTE9ZYWZrcEkycXRTQQ?oc=5",
-      "summary": "Elevated errors and latency across several APIs OpenAI",
-      "published_at": "2026-12-20T13:00:05Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
+      "category": "Business Analysis",
+      "source": "Google News · iiba.org",
+      "title": "IIBA® Member • Ashok Shrestha • IIBA Business Analysis Certifications - Emeritus",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5LUnRwRk1LNUdsTW82dHdjTnVfMkF3eXpCYXBOejdRbEUwWk5xRE1GVEQ0aXA0QXRlQkZ6X0JaZVpwMmY4ZDlPelA3aFlIdGxmUjFOaWFCVUJoNnMybkpGVFNvb3pYdklVRVJDRg?oc=5",
+      "summary": "IIBA® Member • Ashok Shrestha • IIBA Business Analysis Certifications Emeritus",
+      "published_at": "2026-12-20T13:12:33Z",
+      "image_url": "https://iiba.org/favicon.ico",
       "video_url": "",
       "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
     },
     {
       "category": "Tech",
@@ -26,18 +26,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/3bc2c3e5918c3c69.jpg"
     },
     {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Skydive holiday promo | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE05d25JTHNjbUtoLXllQ0ZON0lJQjMwdGsxbE1CeXJ6TnpKTVRKWlc5aE54QW5ybXlzWGpKcnFzWUdUeVhGakl3ZzY2bGFwTlYwTVpQVkVJT2dReFlXSFR3YlFXTHRkVzdTQ1VGQTNxM2kwei03?oc=5",
-      "summary": "Skydive holiday promo | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-20T11:18:30Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
-    },
-    {
       "category": "Business Analysis",
       "source": "Google News · iiba.org",
       "title": "Michele Verebelyi's Credentials wallet • International Institute of Business Analysis™ | IIBA® - Emeritus",
@@ -48,6 +36,30 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Using Skydive on Mac and Windows | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUUVQMGZXQWFfbnRvalV3NFdudG5wcnd5S0xqcUFRcmZ4OWd6Z2ZSUHVoV3RuZnlHOTJNOXFjYW9BN3dabHJsRldQQzRXd1JKS3dzeGhhLXB4Tm5LZjZRaUI2bnl3bk9qR0U0Y1FaY1hfMlN3dTJkdVQ0LUdPc0ZjbzlaZw?oc=5",
+      "summary": "Using Skydive on Mac and Windows | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-12-20T08:20:01Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Getting started with ChatGPT for Marketing | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOX3JDSHZQVHB2aHRXOUVrVU94NWpmTmRRU1AyazJNbDc2LVRuWU9maVIzeEZRMjN1THJvQklmc1pBZUIyLTh2Y3lJYzlZMjRwSmFRbkdodmx0RHliUWMtVmdzS0pxcThKbC1lM2FpRkFWM2NfSkgxcnVfZ2diWXAyTUJJY2JSZk1jZE94SmREZnk?oc=5",
+      "summary": "Getting started with ChatGPT for Marketing | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-12-20T07:16:25Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
       "category": "Zoom",
@@ -64,10 +76,10 @@
     {
       "category": "AI",
       "source": "Google News · openai.com",
-      "title": "Using Skydive on Mac and Windows | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUUVQMGZXQWFfbnRvalV3NFdudG5wcnd5S0xqcUFRcmZ4OWd6Z2ZSUHVoV3RuZnlHOTJNOXFjYW9BN3dabHJsRldQQzRXd1JKS3dzeGhhLXB4Tm5LZjZRaUI2bnl3bk9qR0U0Y1FaY1hfMlN3dTJkdVQ0LUdPc0ZjbzlaZw?oc=5",
-      "summary": "Using Skydive on Mac and Windows | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-20T04:20:08Z",
+      "title": "Skydive holiday promo | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE05d25JTHNjbUtoLXllQ0ZON0lJQjMwdGsxbE1CeXJ6TnpKTVRKWlc5aE54QW5ybXlzWGpKcnFzWUdUeVhGakl3ZzY2bGFwTlYwTVpQVkVJT2dReFlXSFR3YlFXTHRkVzdTQ1VGQTNxM2kwei03?oc=5",
+      "summary": "Skydive holiday promo | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-12-20T05:21:14Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -76,26 +88,14 @@
     {
       "category": "AI",
       "source": "Google News · openai.com",
-      "title": "Getting started with ChatGPT for Marketing | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOX3JDSHZQVHB2aHRXOUVrVU94NWpmTmRRU1AyazJNbDc2LVRuWU9maVIzeEZRMjN1THJvQklmc1pBZUIyLTh2Y3lJYzlZMjRwSmFRbkdodmx0RHliUWMtVmdzS0pxcThKbC1lM2FpRkFWM2NfSkgxcnVfZ2diWXAyTUJJY2JSZk1jZE94SmREZnk?oc=5",
-      "summary": "Getting started with ChatGPT for Marketing | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-20T01:12:42Z",
+      "title": "Elevated errors and latency across several APIs - OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBtYkRuMHFNZzZPSEd0QmtnNHlyUHZVcldrWHpsZFRWSXBDT204eG1DUWJlSjlfX1p2TEpoQVRHcnRCOXpIUldXNEdUVXRrZEktdDcwVEdlelBLVVhmMXNORTNZTE9ZYWZrcEkycXRTQQ?oc=5",
+      "summary": "Elevated errors and latency across several APIs OpenAI",
+      "published_at": "2026-12-19T23:55:05Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
-    },
-    {
-      "category": "Zoom",
-      "source": "Google News · zoom.com",
-      "title": "Official Zoom Support | Help Center - Zoom",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQMURXWkc4YlBXWldRM3pueEVWUHpjdG9xNk5NazZqYXE3eEdDZzNBSDlqRkFpYjFaaXYxWl8wSWNUeThOVXpFdGlnVnBjaVhrUzJEb2k2OGZIcm10cm9LSDVEaWhGd1VNVmpnUnVnaE4xR1JnTzNHUDNIS0N6VUdPQnBqbkJudUJJRW9YY01faWQ0c0IyS05QZWFyZWFLUGUtVzFOSGREWGtWRFdYQjdoLWZDaHFhdS1lblUyaC03bUItSkRhZFJfc2FxZzlCbUFmdW9rQ0s5d0JQYlJUZHhXYmJ0NDVoa1BNVmxCTTJZcTkwZ1hqM1JtNV9CLVk4ak54OFNPU0V3?oc=5",
-      "summary": "Official Zoom Support | Help Center Zoom",
-      "published_at": "2026-12-20T00:08:26Z",
-      "image_url": "https://zoom.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
     },
     {
       "category": "Tech",
@@ -182,6 +182,18 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/4718655ff9328fc2.jpg"
     },
     {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Managed Authorization for ChatGPT plugins | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNS1BpWlhManA2QVU1Q2pSM2d6YThHR0hWaFFKN0wtZ0JsRU0wbGFpellNcGs0eVZUZjhuUEVPb0pIekpFX3Vud2ZNNXlUVzAyelAxTjBSeHpCd0V5aElWa2NrS3VRZVVRUEtpXzFzYWY4SUwtVW5yQkZhWUQ4ekpTZUpPd2JfMExLZTJPUnlfaw?oc=5",
+      "summary": "Managed Authorization for ChatGPT plugins | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-12-19T12:00:39Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
+    {
       "category": "Zoom",
       "source": "Google News · zoom.com",
       "title": "Support - Zoom",
@@ -195,18 +207,6 @@
     },
     {
       "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Using your dot on Apple Watch | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1UR21NMlVfZ2VLQl9DM2FnRDNHWFlRT1FsSVg0QklfSEFOVWhGczBfVWhDLVF2YjNkTDd2SVFLWVdrMUNzRWc2WnYwNTRXeVpuaUUwdi1oMjdycUZSYmdJQ1JMU2VDLVNlNE5kVUNvWHNpWFA2TXlLRjZ0NTJuSEU?oc=5",
-      "summary": "Using your dot on Apple Watch | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-19T08:18:50Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
-    },
-    {
-      "category": "AI",
       "source": "OpenAI News",
       "title": "Introducing GPT-Live-1.2 with full-duplex video - OpenAI",
       "url": "https://openai.com/index/introducing-gpt-live-1-2",
@@ -216,18 +216,6 @@
       "video_url": "",
       "image_kind": "article",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/0316d1946bf255e7.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Managed Authorization for ChatGPT plugins | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNS1BpWlhManA2QVU1Q2pSM2d6YThHR0hWaFFKN0wtZ0JsRU0wbGFpellNcGs0eVZUZjhuUEVPb0pIekpFX3Vud2ZNNXlUVzAyelAxTjBSeHpCd0V5aElWa2NrS3VRZVVRUEtpXzFzYWY4SUwtVW5yQkZhWUQ4ekpTZUpPd2JfMExLZTJPUnlfaw?oc=5",
-      "summary": "Managed Authorization for ChatGPT plugins | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-19T07:00:39Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
       "category": "Salesforce",
@@ -434,6 +422,30 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/cfcd0aca70611e3d.jpg"
     },
     {
+      "category": "AI",
+      "source": "OpenAI News",
+      "title": "Market beyond your means - OpenAI",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "summary": "Market beyond your means OpenAI",
+      "published_at": "2026-12-18T17:09:14Z",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/3WH0xhxTLHe9R5qTr13FMG/66c303f19f922b7b237923a75b5a2fe0/market-beyond-your-means-social.png?w=1600&h=900&fit=fill",
+      "video_url": "",
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/21f753171df31ecf.jpg"
+    },
+    {
+      "category": "Zoom",
+      "source": "Google News · zoom.com",
+      "title": "AI meeting assistant - Zoom",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPX01SNDdac0lTa2RONkFhRHFldERURmJka1pLVHVqOFhWMVIzVlpGS2huNWhhZVBxYThaaHluZ3RMNFZsUjVvWGphQmdZUEJUcGtXaFdZNmJNbVpTSmYwamFXdEYwbXZzSDNxU0Rlc21uWmU5RUI0U1kySjRKdkxrSWlKUC1DWHYyOTRMUEVjVFBlUQ?oc=5",
+      "summary": "AI meeting assistant Zoom",
+      "published_at": "2026-12-18T13:50:53Z",
+      "image_url": "https://zoom.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
+    },
+    {
       "category": "Salesforce",
       "source": "Google News · developer.salesforce.com",
       "title": "Standard Objects | Object Reference for the Salesforce Platform - Salesforce Developers",
@@ -566,18 +578,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
     },
     {
-      "category": "Zoom",
-      "source": "Google News · zoom.com",
-      "title": "🏥 Day in the Life: Hospital Department Communication with Zoom Phone - Zoom Community",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNY3g5RklrRXpiWUxDYjVzeXR0SG1tbzNqSkdOMHFRb2g1dTA3akdFWkRFdHlzZHpxbEs0cVR0aEp1ME1Vbm1LODBISG5OMUhYZ0lyR2xobzlYdGtJbFh4NkpwMVcyOUc0YzBiUWc2OWd4WGJOVDRDTXl2UDRYdmdzeFZrbERiOXltYlIwR3U2X2hCOWFaeFZqY3NjSmkwSzRnUkRoa0N1el9FOXVMVXJfVkZtTzZQakV4cmMzLTIzVQ?oc=5",
-      "summary": "🏥 Day in the Life: Hospital Department Communication with Zoom Phone Zoom Community",
-      "published_at": "2026-12-16T20:08:00Z",
-      "image_url": "https://zoom.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
-    },
-    {
       "category": "Microsoft",
       "source": "Google News · techcommunity.microsoft.com",
       "title": "Your Workbook, Your Call: Review, Filter, and Undo - Microsoft Community Hub",
@@ -588,6 +588,18 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
+    },
+    {
+      "category": "Zoom",
+      "source": "Zoom Blog",
+      "title": "How to start a podcast: a step-by-step guide for beginners",
+      "url": "https://www.zoom.com/en/blog/how-to-start-a-podcast/",
+      "summary": "Learn how to start a podcast: pick a niche, choose gear, record, edit, publish and promote. Engage listeners live with Zoom Webinars and Events.",
+      "published_at": "2026-12-16T18:30:00Z",
+      "image_url": "https://media.zoom.com/images/assets/inform-employees.png/Zz1lNjM5MTZiNGYwMTExMWVlYjQwZGFlYTU2MjUyOTE5Yg==",
+      "video_url": "",
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/9342214d45bafb14.jpg"
     },
     {
       "category": "Microsoft",
@@ -782,18 +794,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
     },
     {
-      "category": "Business Analysis",
-      "source": "Google News · iiba.org",
-      "title": "The Dashboard Was Right. The Decision Was Wrong. - IIBA",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPb09ENTJqLXA1QXNjSUVUelhNTThfMEFQYjhrZjlMeVpNcFU1X3VydG1PS3BrbEFXSTNQOFZhZV9VRlNZWWxRZVJ3TlFQMHdYRTVldnh6UmZmbTl1R2NLMUZyUURZR253VUdQXzRKTmYtVXhPWmFRbWFlakVaMnRuUzRuQWk0d2Fabm1BR0c0a2M1UjhPcXpN?oc=5",
-      "summary": "The Dashboard Was Right. The Decision Was Wrong. IIBA",
-      "published_at": "2026-12-08T19:10:45Z",
-      "image_url": "https://iiba.org/favicon.ico",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
-    },
-    {
       "category": "Salesforce",
       "source": "Salesforce Developers",
       "title": "Design Agents for AI Skills in Coworker",
@@ -855,15 +855,15 @@
     },
     {
       "category": "Salesforce",
-      "source": "Google News · developer.salesforce.com",
-      "title": "Salesforce Connect Developer Guide - Salesforce Developers",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQc0llcTRPenhkSk5RbE9HVF92bVdFU3FlUUhlbF82SzZwWmlHVE1IVWRORjJBLTMtRXlhaDBWYVZGUHEySEV4T3M3Nzl3eVNuX3dUYndDZHV6aE85cU9IaWVhQlpyc2lMakZIWUtRUEgycnJMdEtUYkdQWEsxclRlSi1GLVFqUW51WXhqUFEwN3MwM2dIdVFKUDhrbw?oc=5",
-      "summary": "Salesforce Connect Developer Guide Salesforce Developers",
-      "published_at": "2026-11-20T15:50:43Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
+      "source": "Salesforce Developers",
+      "title": "Headless Development with Metadata Visualizer and Live Preview",
+      "url": "https://developer.salesforce.com/blogs/2026/11/headless-development-with-metadata-visualizer-and-live-preview",
+      "summary": "Learn how to combine the Headless Toolkit with Metadata Visualizer and Live Preview in VS Code. Explore how to visualize Salesforce metadata, preview UI changes, and streamline agent-driven development. The pos…",
+      "published_at": "2026-11-19T16:30:22Z",
+      "image_url": "https://d259t2jj6zp7qm.cloudfront.net/images/20261118075858/SingleHeadshot-16-e1795017556230.png?w=1000",
       "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/541e6255fb68b4d7.jpg"
     }
   ],
   "sources_ok": [
@@ -872,6 +872,7 @@
     "AI",
     "Zoom",
     "Tech",
+    "Business Analysis",
     "Business Analysis",
     "Business Analysis",
     "Salesforce",
