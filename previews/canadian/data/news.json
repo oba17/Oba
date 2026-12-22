@@ -1,12 +1,96 @@
 {
-  "updated_at": "2026-12-22T09:05:56Z",
+  "updated_at": "2026-12-22T16:56:17Z",
   "articles": [
+    {
+      "category": "Salesforce",
+      "source": "Salesforce Developers",
+      "title": "Safer AI Agents with MCP, Identity, Access, and Tracing",
+      "url": "https://developer.salesforce.com/blogs/2026/12/safer-ai-agents-with-mcp-identity-access-and-tracing",
+      "summary": "Learn how Salesforce Hosted MCP Servers compare with direct REST API calls for AI agents. Explore how Agent Identity, Agent Access, and Agent Tracing help you build more secure and observable agentic experience…",
+      "published_at": "2026-12-22T16:30:03Z",
+      "image_url": "https://d259t2jj6zp7qm.cloudfront.net/images/20261222081201/SingleHeadshot-20-e1797955934868.png?w=1000",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/6f79d5937afd2912.jpg"
+    },
     {
       "category": "Tech",
       "source": "Ars Technica",
-      "title": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
+      "title": "Uh-oh—Congress is no longer reaffirming support for its favorite rocket - Ars Technica",
+      "url": "https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system/",
+      "summary": "Uh-oh—Congress is no longer reaffirming support for its favorite rocket Ars Technica",
+      "published_at": "2026-12-22T15:22:25Z",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/sls-cane-yoink-1152x648.jpg",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/5d08555e0a6eea70.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "OpenAI News",
+      "title": "Opening an OpenAI Office in Canada - OpenAI",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "summary": "Opening an OpenAI Office in Canada OpenAI",
+      "published_at": "2026-12-22T14:32:11Z",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/5ji75NZ735JMfLrwVB0NE6/bad88d6bd802f6ddcbd2ab011268cef3/canada-office-social.png?w=1600&h=900&fit=fill",
+      "video_url": "",
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/5b19711634b81f5d.jpg"
+    },
+    {
+      "category": "Tech",
+      "source": "Ars Technica",
+      "title": "\"Pervert glasses\" are just the start of the wearable surveillance nightmare",
+      "url": "https://arstechnica.com/tech-policy/2026/12/pervert-glasses-are-just-the-start-of-the-wearable-surveillance-nightmare/",
+      "summary": "Companies are trying to make smart glasses less creepy. But they're not the only devices recording everything around you.",
+      "published_at": "2026-12-22T14:12:21Z",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2238095372-1152x648.jpg",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/d620eb847d72a3db.jpg"
+    },
+    {
+      "category": "Business Analysis",
+      "source": "Google News · iiba.org",
+      "title": "Certified Business Analysis Professional™ • LOUIS AZEGBA • IIBA Business Analysis Certifications - Emeritus",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1EVjVVWkh0YXZiNnpnbzNXdW5uX1drZWFIcmdPeVRMVTlKSmZYV1FkNTB4d2dVOW5rYjdYbGNTZzhOSzByNlduY0dweHRDQ0laQWtKTGVGRU9fSkdqNUN3VDJxWWRFY0VBY2Jqcw?oc=5",
+      "summary": "Certified Business Analysis Professional™ • LOUIS AZEGBA • IIBA Business Analysis Certifications Emeritus",
+      "published_at": "2026-12-22T10:19:31Z",
+      "image_url": "https://iiba.org/favicon.ico",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
+    },
+    {
+      "category": "Zoom",
+      "source": "Google News · zoom.com",
+      "title": "Official Zoom Support | Help Center - Zoom",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQlEyVm8tLTJQbDdqSG1uMVRyRTBzS2FKUS0zZ0JCYUpqNU41d3lqNC0xSGxOR1VnSW42WG5uUnVmOWJCQm95UklaQXNscV9qY3c2VmpXQll3MmV2WGEySmoxSXFIN1hrNzZrc0diM2pYNWlTRG5wMUlQTDJxV2dfVGs5ak9aSFlid2RFYzU1RFZFMkZ4OFlfZW9WcElFLTNnbVNBRHRwWXhGQQ?oc=5",
+      "summary": "Official Zoom Support | Help Center Zoom",
+      "published_at": "2026-12-22T09:35:16Z",
+      "image_url": "https://zoom.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
+    },
+    {
+      "category": "Business Analysis",
+      "source": "Google News · iiba.org",
+      "title": "Ashok Shrestha's Credentials wallet • International Institute of Business Analysis™ | IIBA® - Emeritus",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpRmw5QVZoTVVxeGlmMVRDVWRJRzZZZzU5WmpHcEZMZHVYZlVDd0RvTnlWMDZIZFhPRFllX3oyS2FHcmtHX0l4UTFKU2d1MTBuOVB3RkZpbUVaMDBDN2wzSGxPTkJ6WlFjQ3c?oc=5",
+      "summary": "Ashok Shrestha's Credentials wallet • International Institute of Business Analysis™ | IIBA® Emeritus",
+      "published_at": "2026-12-22T06:29:09Z",
+      "image_url": "https://iiba.org/favicon.ico",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
+    },
+    {
+      "category": "Tech",
+      "source": "Ars Technica",
+      "title": "Is SpaceX’s Starship finally “operational”? Yes, with a few caveats. - Ars Technica",
       "url": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/",
-      "summary": "\"This vehicle, it’s operational, and it’s time to really start to scale.\"",
+      "summary": "Is SpaceX’s Starship finally “operational”? Yes, with a few caveats. Ars Technica",
       "published_at": "2026-12-22T03:49:39Z",
       "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2311127293-1152x648.jpg",
       "video_url": "",
@@ -16,9 +100,9 @@
     {
       "category": "Tech",
       "source": "Ars Technica",
-      "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
+      "title": "EFF’s new browser extension strips Google and Bing down to Just the Links - Ars Technica",
       "url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
-      "summary": "A clever workaround strips AI summaries while preserving useful search tools.",
+      "summary": "EFF’s new browser extension strips Google and Bing down to Just the Links Ars Technica",
       "published_at": "2026-12-21T22:11:56Z",
       "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/466864-1152x648.png",
       "video_url": "",
@@ -48,18 +132,6 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/947be29f8309a59f.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Requesting access to Voyager for your organization | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZGdkYlozOGgwQi1VT0o2dFJTekR0T3R3Zi0ydnh5UjNFSE54ZEYtZHJveXZnczV2aTkyd0s0ZFdnYWo1RzY3NnlNeVZCMHdiOUFrelUybUlSYk90OEhTaV9qRFpsSXkxZHFYYTFjcHNKV2JlSXQ4ZmdtSVdCUDcwRFB6VjZWbkpPT3o3VExKOGFOaUQxS3JRLTBIcw?oc=5",
-      "summary": "Requesting access to Voyager for your organization | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-21T21:16:11Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
       "category": "Tech",
@@ -110,6 +182,18 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
+      "category": "Microsoft",
+      "source": "Google News · techcommunity.microsoft.com",
+      "title": "Claude Opus 5.6 and Claude Sonnet 5.6 now available in Microsoft Foundry - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSE00VjdxbjJiWVJNWXlCQlZ4VlZvWU9EamItd0ZaTjhfODRiNXgwWWJBY19GdG5fZ1JFTXJ5WXp2dkpuQjNHRGlCN3M5dC1OMUV0cXY2a3dxNjg5Rml4UG52RVZkV2dpek1PODBRbmFqclRxV3JlRkd2dlMxWVY4QWNDd3Y5WnYxUnZ6VUw2SW4teG5yYk1LUG9ETk1MNEZZenVINGc3LVZkVVNvTFdyMk4tR1VtTTRscTg3ZXNlSEpRUEhrcS1oVFZJQlBWeTYtRFh4X05vM1dlbmM?oc=5",
+      "summary": "Claude Opus 5.6 and Claude Sonnet 5.6 now available in Microsoft Foundry Microsoft Community Hub",
+      "published_at": "2026-12-21T19:55:53Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
+    },
+    {
       "category": "Tech",
       "source": "Ars Technica",
       "title": "Private companies will land astronauts on the Moon. But who’s calling the shots? - Ars Technica",
@@ -132,18 +216,6 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b1e8952c8fb8b289.jpg"
-    },
-    {
-      "category": "Zoom",
-      "source": "Google News · zoom.com",
-      "title": "Latest Zoom Release Notes by Product | New Features and Fixes - Zoom",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOLUlvRlRZV3ZXY1dLc0o2bElEdlVMam9JY3ZuQjFDZXlYVTZNM2pyUDdOVmltV0daQ013T0hqb1IzNklZMnJMdHFJLURYa3pHRkw5bEF0cm9SczhadVNjUlF3VzVqNE9lbEF2LU1DQVlrRlREdmxPWkxhUGQtTUJJaXNoMkRjaUpac3lHYnpfQXZ5cXZDM2V2cTd6LWF5MWd6ME9WOERGY0FWTjJUV21MX1lWWlJxZmhfTEJtUTJLbzg1X2VHNWVhNE10QWo0ZElSSTlYdVhBMUhSd180Y2M1ODFnaGtyeFBOeXlaM0NBRkx6djNJOTNrS08weEI4WV9iUlE?oc=5",
-      "summary": "Latest Zoom Release Notes by Product | New Features and Fixes Zoom",
-      "published_at": "2026-12-21T17:48:32Z",
-      "image_url": "https://zoom.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
     },
     {
       "category": "AI",
@@ -173,7 +245,7 @@
       "category": "Zoom",
       "source": "Google News · zoom.com",
       "title": "Latest Zoom Release Notes by Product | New Features and Fixes - Zoom",
-      "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQeGlzOXZkMzE0Wm1WNXpCVDlxcFd4Y2RIU21wSUkzc09wQ2FJU1QyZFdpVkhBLTljeDVIUXdKVkYwdWtjSXM1dl81UElfUDhIaUc3WTEzUDFKbjFyUnRCSDQ2N0FTTG9qY2xIdG5lMkpINjd6MnNZTlRzRk1uaDBieHlHRERKWWVLSkJ2NDMwQTAxWDdQeHdzcTZzY1k1QWcweDNsWXZ2V0dBVEpOUHhYdkZtNDRDaW9GdGotUHBsQ29oUERZR0g2NDA5azBDNnI0M0N1X1dsNnczc3FyZ1lmMnM3S0llUVcweEF5RFVuck45Z3l1YW4wTzJjVWhPMVUyaXRxWTFTa0JNQWtPc2RlM2JWTHltS3BHOTA0emY5WmZfMjVnWUEwd1BEUWdkZDNxVVE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOdlZzakl6c3g0c0w1WEZPaG9Ib0JILWdzVnFMUzVzSVozWXN5Wm1WVHYzRHlUdjhfaTdLdEo4YlhlRndJVWkzckJGS3E3YlNoRmM0ZEw0OFd1SjBBdXVMajAzT0toamN1d1N1TGEyMmRfTmtTbzhaaVlXQ2xINnQyeldvNkVkWWh1N1U4dmd1cTVtaUxWV0FGOVlpUDJZZGV5anN6V2hJNG9Kb0NLSTFhdWNTNEsyTTVNVWd4dmdYc2JxT0pwdE9WckxqXzZIZXJwc1JlckpPNVNidDhwX19ZRUEtVGstTlVCT3B1eEd6am93akRkVW8yZS05ZG12REJpX2c?oc=5",
       "summary": "Latest Zoom Release Notes by Product | New Features and Fixes Zoom",
       "published_at": "2026-12-21T16:41:43Z",
       "image_url": "https://zoom.com/apple-touch-icon.png",
@@ -208,9 +280,9 @@
     {
       "category": "AI",
       "source": "Google News · openai.com",
-      "title": "Introducing OpenAI Voyager and GPT-Ada - OpenAI Developer Community",
+      "title": "Introducing OpenAI Voyager and GPT-Ada - Announcements - OpenAI Developer Community",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVGdpX1E4bFBTWi1KWEtpX2ZWSHJrTGNVZDJYZ1BHYUxQSUIzaTFKeTcycmtBVjVPdWV0b204eDVqZ0xsTFhQbGVkTnY4WkpRSmNOQWI4MTgzd2ZEbEVnamVvV3A3eVpacDZwWlUzdmdLN3dtd0ZKbUJ0SXJXcy0wT1V6OA?oc=5",
-      "summary": "Introducing OpenAI Voyager and GPT-Ada OpenAI Developer Community",
+      "summary": "Introducing OpenAI Voyager and GPT-Ada - Announcements OpenAI Developer Community",
       "published_at": "2026-12-21T15:39:40Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
@@ -218,28 +290,16 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
-      "category": "Tech",
-      "source": "Ars Technica",
-      "title": "This off-road Aston Martin is Fernando Alonso’s new race car - Ars Technica",
-      "url": "https://arstechnica.com/cars/2026/12/this-off-road-aston-martin-is-fernando-alonsos-new-race-car/",
-      "summary": "This off-road Aston Martin is Fernando Alonso’s new race car Ars Technica",
-      "published_at": "2026-12-21T15:19:10Z",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/AMR-Dreadnought-1-1152x648.jpg",
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Requesting access to Voyager for your organization | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZGdkYlozOGgwQi1VT0o2dFJTekR0T3R3Zi0ydnh5UjNFSE54ZEYtZHJveXZnczV2aTkyd0s0ZFdnYWo1RzY3NnlNeVZCMHdiOUFrelUybUlSYk90OEhTaV9qRFpsSXkxZHFYYTFjcHNKV2JlSXQ4ZmdtSVdCUDcwRFB6VjZWbkpPT3o3VExKOGFOaUQxS3JRLTBIcw?oc=5",
+      "summary": "Requesting access to Voyager for your organization | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-12-21T14:30:53Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/6fefb36f8d8ec72b.jpg"
-    },
-    {
-      "category": "Tech",
-      "source": "Ars Technica",
-      "title": "New heart disease guidelines change how doctors calculate risk—and how you can lower it",
-      "url": "https://arstechnica.com/health/2026/12/new-heart-disease-guidelines-change-how-doctors-calculate-risk-and-how-you-can-lower-it/",
-      "summary": "New guidelines place greater emphasis on preventing cardiovascular disease throughout life.",
-      "published_at": "2026-12-21T14:41:07Z",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2193239681-1152x648.jpg",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/257dd4fbcc434c8e.jpg"
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
       "category": "AI",
@@ -264,18 +324,6 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "OpenAI News",
-      "title": "GPT-Ada helps physicists make progress on decades-old problems - OpenAI",
-      "url": "https://openai.com/index/gpt-ada-physics",
-      "summary": "GPT-Ada helps physicists make progress on decades-old problems OpenAI",
-      "published_at": "2026-12-21T13:54:17Z",
-      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/40wYLXg7dbuWhmEG2LOvmS/b550ff57f9add47eb109352129400191/gpt-ada-physics-surface-social.jpg?w=1600&h=900&fit=fill",
-      "video_url": "",
-      "image_kind": "article",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/5ddf5c58f1c9cebf.jpg"
     },
     {
       "category": "AI",
@@ -351,18 +399,6 @@
     },
     {
       "category": "Business Analysis",
-      "source": "Google News · iiba.org",
-      "title": "IIBA® Member • Amandeep Sahni • IIBA Business Analysis Certifications - Emeritus",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5TbVFsQjdqa2htQmEyUFlmdGlBWFF2TzcydFZVT1BadDg4MnpsZ2ZGTXo5ekFDSkpkUExidUpSa2ZQNnNPN2hOSzBMNFdLbi1KSXVIS0U5anBRQk1WRi1TQ3I3WmxmV3RoTEdxZQ?oc=5",
-      "summary": "IIBA® Member • Amandeep Sahni • IIBA Business Analysis Certifications Emeritus",
-      "published_at": "2026-12-21T03:54:20Z",
-      "image_url": "https://iiba.org/favicon.ico",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
-    },
-    {
-      "category": "Business Analysis",
       "source": "Adaptive US",
       "title": "Best Business Analyst Training Programs in 2027",
       "url": "https://www.adaptiveus.com/blog/best-business-analyst-training-programs-2027/",
@@ -374,40 +410,16 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/31b07726c4c74d72.jpg"
     },
     {
-      "category": "Business Analysis",
-      "source": "Google News · iiba.org",
-      "title": "Certified Business Analysis Professional™ • Emem Akpan • IIBA Business Analysis Certifications - Emeritus",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9TMEh2RngzeW11SjQtZmUwZ1M2ZmpRR2VVdDludVJ5YzljWHdVQlRhMFEwcjFPblcwU3lwaUdWZXdVT1VTYzdTVHpDRUJvdnBxbU1DRWVMdTBJVnRoWHo0QjY4NXpLOG15V05jVA?oc=5",
-      "summary": "Certified Business Analysis Professional™ • Emem Akpan • IIBA Business Analysis Certifications Emeritus",
-      "published_at": "2026-12-21T01:15:15Z",
-      "image_url": "https://iiba.org/favicon.ico",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
-    },
-    {
       "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Getting started with ChatGPT for Marketing | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOX3JDSHZQVHB2aHRXOUVrVU94NWpmTmRRU1AyazJNbDc2LVRuWU9maVIzeEZRMjN1THJvQklmc1pBZUIyLTh2Y3lJYzlZMjRwSmFRbkdodmx0RHliUWMtVmdzS0pxcThKbC1lM2FpRkFWM2NfSkgxcnVfZ2diWXAyTUJJY2JSZk1jZE94SmREZnk?oc=5",
-      "summary": "Getting started with ChatGPT for Marketing | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-21T00:04:37Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
+      "source": "OpenAI News",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "published_at": "2026-12-21T00:00:00Z",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/4KWglTj4tY6ZTMDypIM73z/3f16bfb24dd5db7fddddbe44763201b4/hebbia-headroom-seo.png?w=1600&h=900&fit=fill",
       "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
-    },
-    {
-      "category": "Business Analysis",
-      "source": "Google News · iiba.org",
-      "title": "Blessing Adeniyi's Credentials wallet • International Institute of Business Analysis™ | IIBA® - Emeritus",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBSLUtTZHZad0hzR1hRNEpNRDh1SDJPRWxiczYzaWtrNmJBYnBPMm9UeXItYlRrV0RiRWZSUGhGakxlMVI1ajdKVHVsbXZhcWZ5VEppajVxVVhwMXBoT1YtZnJWSmllRlRPcDVxYg?oc=5",
-      "summary": "Blessing Adeniyi's Credentials wallet • International Institute of Business Analysis™ | IIBA® Emeritus",
-      "published_at": "2026-12-20T23:05:37Z",
-      "image_url": "https://iiba.org/favicon.ico",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/d27a54ca737c4a6d.jpg"
     },
     {
       "category": "Zoom",
@@ -476,18 +488,6 @@
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5LUnRwRk1LNUdsTW82dHdjTnVfMkF3eXpCYXBOejdRbEUwWk5xRE1GVEQ0aXA0QXRlQkZ6X0JaZVpwMmY4ZDlPelA3aFlIdGxmUjFOaWFCVUJoNnMybkpGVFNvb3pYdklVRVJDRg?oc=5",
       "summary": "IIBA® Member • Ashok Shrestha • IIBA Business Analysis Certifications Emeritus",
       "published_at": "2026-12-20T13:12:33Z",
-      "image_url": "https://iiba.org/favicon.ico",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
-    },
-    {
-      "category": "Business Analysis",
-      "source": "Google News · iiba.org",
-      "title": "Michele Verebelyi's Credentials wallet • International Institute of Business Analysis™ | IIBA® - Emeritus",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9NTzR1OUROWXBZQ2RMZGxjNjlkbXZadHQ2T1daUkR5b2Z3VmJuSGJMWm1aMXcxSkJkTTBGNDljUVNnQ21hTllINldXZHVfeTZGSDR5RUpEeUQxaFB2Mnc3UlZtT0V4VmthdHQ3VnJn?oc=5",
-      "summary": "Michele Verebelyi's Credentials wallet • International Institute of Business Analysis™ | IIBA® Emeritus",
-      "published_at": "2026-12-20T09:28:34Z",
       "image_url": "https://iiba.org/favicon.ico",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -688,18 +688,6 @@
     {
       "category": "Microsoft",
       "source": "Google News · techcommunity.microsoft.com",
-      "title": "Upgrade to Microsoft.Data.SqlClient without stopping feature work - Microsoft Community Hub",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSkdTMDdEY2Q1ekRsTmhUUjFzR1pLU05sRkZVbkFfbHRiUkFIQ05saFBQeDVCcWVwbFY3WmNNeWkwU2xoU0Qtd05KUE55a1dDaGFEVUhhTWhVV0liY0tjSTBfY250NXBfVDNvQjlwNXB3bEpSOEJlYVhick5CLUtsR1lzNWpYOGRSbVRUeFpDZnB4a3FSX3drWXZlYW03emFxTVpQY3NaWXd4cjdkVzJhZ2VsOXF1bU5mbjcyTktwazdOZw?oc=5",
-      "summary": "Upgrade to Microsoft.Data.SqlClient without stopping feature work Microsoft Community Hub",
-      "published_at": "2026-12-17T14:25:56Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
-    },
-    {
-      "category": "Microsoft",
-      "source": "Google News · techcommunity.microsoft.com",
       "title": "Reminder: SMTP AUTH Basic Authentication Will Be Disabled by Default Soon - Microsoft Community Hub",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSnkzTVlJNUc2VkdoR2picXY2NnMwQXYyeWVTSnJMRjJHeWJDUWF1TXJfM0xfaWRIWDZUX216aGNYMjlpczVaUnBodXNQcE5YYUJsM08zd2cxbGRmSUpuUjBkZjBSSVFqcGdINWk4UjUwekJpUlJhRzdMbUdrUnByaU5vVl9pdDFuNkotbml6d2RkWGZmYkt4QnkwRXM2TWkxLTc5Q1hIQXlZQkpWT09aMDNQX2h1TmNNUTctZ2lIS3A1TWlJNDRQRC1n?oc=5",
       "summary": "Reminder: SMTP AUTH Basic Authentication Will Be Disabled by Default Soon Microsoft Community Hub",
@@ -770,18 +758,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
     },
     {
-      "category": "Microsoft",
-      "source": "Google News · techcommunity.microsoft.com",
-      "title": "sqlsimtools 1.1.0 Public Preview: More platforms, live comparisons, and bigger replays - Microsoft Community Hub",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZkZyWWV0d3F3UmMzWkdUZ2htQmlPLWlkTjBoTnRSYUZmeUdRZnFQOWFuVTRBdVl6LTRiUG1SN0J3RHpkVTJWZUpock9ld0RLTnJhakRHOFRscEZ4RVBUTldOcENSOHNZOTRVLUlIQ3RwcDEwa0g1RFg4OHdBY3FGcWYtWDVrdENrOWFrd05RSVR4TWRaUkpLVHlfWThZS2xWMEdqOFJpTHRqNXRGTVhjckdhZTMyUW82dHFDdEFSanRjY2szRHN1cVF0Y2hCRzFhX0hBYWNR?oc=5",
-      "summary": "sqlsimtools 1.1.0 Public Preview: More platforms, live comparisons, and bigger replays Microsoft Community Hub",
-      "published_at": "2026-12-15T18:05:38Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
-    },
-    {
       "category": "Salesforce",
       "source": "Salesforce Developers",
       "title": "What’s New in Agent Script for Winter ’27",
@@ -800,6 +776,42 @@
       "url": "https://www.adaptiveus.com/blog/cbap-corporate-training-usa/",
       "summary": "Corporate CBAP training in the US is group exam preparation that helps a company's senior business analysts earn IIBA's Certified Business Analysis Professional credential. A good program supplies the 35 profes…",
       "published_at": "2026-12-15T09:23:23Z",
+      "image_url": "https://7768311.fs1.hubspotusercontent-na1.net/hubfs/7768311/chub_backup/Blog%20Hero%20Header.webp",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/31b07726c4c74d72.jpg"
+    },
+    {
+      "category": "Microsoft",
+      "source": "Google News · techcommunity.microsoft.com",
+      "title": "What’s new in Microsoft Intune – December - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdmt4bTNNT1o3QXg1Q0VRUU90YmlzWkI3R19FaHdHa0R0RFZYLXRZQnhhVG5IN19iOXFhTVoyZEtQOGpBX1NaQ0MtWi1fT0NtcllhT3VVY1g5LUc3blZyLU4wN0RSR052NFJuRG5yczhtdWN3QWNmeXNoSHZrczFPcXMwSHEyQ2QyeUVHUGpNSGpKRm9oUnAwamxJNXBnSWFXa1hvTUd3WGxnc3lFRW5ESlFTSFZ2Ry1yQm5JdlJKcHFLeHRK?oc=5",
+      "summary": "What’s new in Microsoft Intune – December Microsoft Community Hub",
+      "published_at": "2026-12-15T08:00:00Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
+    },
+    {
+      "category": "Business Analysis",
+      "source": "Google News · iiba.org",
+      "title": "Megha Brahmbhatt's Credentials wallet • International Institute of Business Analysis™ | IIBA® - Emeritus",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE03Nl81aHJCOEZySW5LWmUyTHRpQ3lNRWprc21SLWZMVjZmYkpsclN1b1VqVzFROHZqa2taaHZMeGJGU3ZQT3EzS0hDNXBSQXBqa1BTMjlGQjJ2ZGhjaGpEQVZJVVA?oc=5",
+      "summary": "Megha Brahmbhatt's Credentials wallet • International Institute of Business Analysis™ | IIBA® Emeritus",
+      "published_at": "2026-12-14T08:00:00Z",
+      "image_url": "https://iiba.org/favicon.ico",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
+    },
+    {
+      "category": "Business Analysis",
+      "source": "Adaptive US",
+      "title": "AI in Business Analysis: A Fad—or Here to Stay?",
+      "url": "https://www.adaptiveus.com/blog/ai-in-business-analysis-fad-or-future/",
+      "summary": "As a member of our wonderful business analysis community, I’ve been fortunate to attend IIBA workshops and explore everything from the profession’s current state to where it may be heading.",
+      "published_at": "2026-12-11T04:59:33Z",
       "image_url": "https://7768311.fs1.hubspotusercontent-na1.net/hubfs/7768311/chub_backup/Blog%20Hero%20Header.webp",
       "video_url": "",
       "image_kind": "",
@@ -852,18 +864,6 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/e3b68edb7f9c182c.jpg"
-    },
-    {
-      "category": "Salesforce",
-      "source": "Salesforce Developers",
-      "title": "Headless Development with Metadata Visualizer and Live Preview",
-      "url": "https://developer.salesforce.com/blogs/2026/11/headless-development-with-metadata-visualizer-and-live-preview",
-      "summary": "Learn how to combine the Headless Toolkit with Metadata Visualizer and Live Preview in VS Code. Explore how to visualize Salesforce metadata, preview UI changes, and streamline agent-driven development. The pos…",
-      "published_at": "2026-11-19T16:30:22Z",
-      "image_url": "https://d259t2jj6zp7qm.cloudfront.net/images/20261118075858/SingleHeadshot-16-e1795017556230.png?w=1000",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/541e6255fb68b4d7.jpg"
     }
   ],
   "sources_ok": [
@@ -872,6 +872,7 @@
     "AI",
     "Zoom",
     "Tech",
+    "Business Analysis",
     "Business Analysis",
     "Business Analysis",
     "Salesforce",
