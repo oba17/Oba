@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-22T01:34:47Z",
+  "updated_at": "2026-12-22T09:05:56Z",
   "articles": [
+    {
+      "category": "Tech",
+      "source": "Ars Technica",
+      "title": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
+      "url": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/",
+      "summary": "\"This vehicle, it’s operational, and it’s time to really start to scale.\"",
+      "published_at": "2026-12-22T03:49:39Z",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2311127293-1152x648.jpg",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/cb8b7c8c5caec49f.jpg"
+    },
     {
       "category": "Tech",
       "source": "Ars Technica",
@@ -36,6 +48,18 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/947be29f8309a59f.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Requesting access to Voyager for your organization | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZGdkYlozOGgwQi1VT0o2dFJTekR0T3R3Zi0ydnh5UjNFSE54ZEYtZHJveXZnczV2aTkyd0s0ZFdnYWo1RzY3NnlNeVZCMHdiOUFrelUybUlSYk90OEhTaV9qRFpsSXkxZHFYYTFjcHNKV2JlSXQ4ZmdtSVdCUDcwRFB6VjZWbkpPT3o3VExKOGFOaUQxS3JRLTBIcw?oc=5",
+      "summary": "Requesting access to Voyager for your organization | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-12-21T21:16:11Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
       "category": "Tech",
@@ -74,11 +98,23 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/9e77bf89443ee597.jpg"
     },
     {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "GPT-6.2 Cyber System Card - OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBDa0JtWjR2VnA3dkhFM0FzZEVFR29ucFBXN21XaHhDLXNqX081UXFaNmhmRTVJeGlvMWtsTWVIZ0lfNFI0R2MwRUtza1EydUZxdFdFbDdQN1FDWjQ3SFE?oc=5",
+      "summary": "GPT-6.2 Cyber System Card OpenAI",
+      "published_at": "2026-12-21T20:26:41Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
+    {
       "category": "Tech",
       "source": "Ars Technica",
-      "title": "Private companies will land astronauts on the Moon. But who's calling the shots?",
+      "title": "Private companies will land astronauts on the Moon. But who’s calling the shots? - Ars Technica",
       "url": "https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/",
-      "summary": "Agency chief highlights the need for NASA to maintain \"command and control\" of lunar operations.",
+      "summary": "Private companies will land astronauts on the Moon. But who’s calling the shots? Ars Technica",
       "published_at": "2026-12-21T19:11:18Z",
       "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2017/04/13-230-1152x648.jpg",
       "video_url": "",
@@ -96,6 +132,18 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b1e8952c8fb8b289.jpg"
+    },
+    {
+      "category": "Zoom",
+      "source": "Google News · zoom.com",
+      "title": "Latest Zoom Release Notes by Product | New Features and Fixes - Zoom",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOLUlvRlRZV3ZXY1dLc0o2bElEdlVMam9JY3ZuQjFDZXlYVTZNM2pyUDdOVmltV0daQ013T0hqb1IzNklZMnJMdHFJLURYa3pHRkw5bEF0cm9SczhadVNjUlF3VzVqNE9lbEF2LU1DQVlrRlREdmxPWkxhUGQtTUJJaXNoMkRjaUpac3lHYnpfQXZ5cXZDM2V2cTd6LWF5MWd6ME9WOERGY0FWTjJUV21MX1lWWlJxZmhfTEJtUTJLbzg1X2VHNWVhNE10QWo0ZElSSTlYdVhBMUhSd180Y2M1ODFnaGtyeFBOeXlaM0NBRkx6djNJOTNrS08weEI4WV9iUlE?oc=5",
+      "summary": "Latest Zoom Release Notes by Product | New Features and Fixes Zoom",
+      "published_at": "2026-12-21T17:48:32Z",
+      "image_url": "https://zoom.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
     },
     {
       "category": "AI",
@@ -123,6 +171,18 @@
     },
     {
       "category": "Zoom",
+      "source": "Google News · zoom.com",
+      "title": "Latest Zoom Release Notes by Product | New Features and Fixes - Zoom",
+      "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQeGlzOXZkMzE0Wm1WNXpCVDlxcFd4Y2RIU21wSUkzc09wQ2FJU1QyZFdpVkhBLTljeDVIUXdKVkYwdWtjSXM1dl81UElfUDhIaUc3WTEzUDFKbjFyUnRCSDQ2N0FTTG9qY2xIdG5lMkpINjd6MnNZTlRzRk1uaDBieHlHRERKWWVLSkJ2NDMwQTAxWDdQeHdzcTZzY1k1QWcweDNsWXZ2V0dBVEpOUHhYdkZtNDRDaW9GdGotUHBsQ29oUERZR0g2NDA5azBDNnI0M0N1X1dsNnczc3FyZ1lmMnM3S0llUVcweEF5RFVuck45Z3l1YW4wTzJjVWhPMVUyaXRxWTFTa0JNQWtPc2RlM2JWTHltS3BHOTA0emY5WmZfMjVnWUEwd1BEUWdkZDNxVVE?oc=5",
+      "summary": "Latest Zoom Release Notes by Product | New Features and Fixes Zoom",
+      "published_at": "2026-12-21T16:41:43Z",
+      "image_url": "https://zoom.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
+    },
+    {
+      "category": "Zoom",
       "source": "Zoom Blog",
       "title": "How to test an AI customer service agent before launch",
       "url": "https://www.zoom.com/en/blog/test-ai-customer-service-agent/",
@@ -136,9 +196,9 @@
     {
       "category": "Tech",
       "source": "Ars Technica",
-      "title": "Divisive styling, divine dynamics: The Mercedes-AMG GT 55 4-Door Coupe",
+      "title": "Divisive styling, divine dynamics: The Mercedes-AMG GT 55 4-Door Coupe - Ars Technica",
       "url": "https://arstechnica.com/cars/2026/12/divisive-styling-divine-dynamics-the-mercedes-amg-gt-55-4-door-coupe/",
-      "summary": "600 kW fast-charging, axial flux motors, active aero, and F1 battery tech.",
+      "summary": "Divisive styling, divine dynamics: The Mercedes-AMG GT 55 4-Door Coupe Ars Technica",
       "published_at": "2026-12-21T16:00:33Z",
       "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/MAS21034-1152x648.jpg",
       "video_url": "",
@@ -180,6 +240,18 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/257dd4fbcc434c8e.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Addendum to GPT-6.3 Astra System Card: GPT-Ada - OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1fN0pvTWVOMmFDWWVjNmw4R2pwa012X3Q5VmQ0eXlJXzBfZFpPN3g2MmpwU09sRWY4WkFMWnNJYVhIaWxZal9WUEVub1kxdllWejIwbXlEU05kSUxTSkJ5VlpYTU5Vdw?oc=5",
+      "summary": "Addendum to GPT-6.3 Astra System Card: GPT-Ada OpenAI",
+      "published_at": "2026-12-21T14:22:10Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
       "category": "AI",
@@ -254,18 +326,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
     },
     {
-      "category": "Tech",
-      "source": "Ars Technica",
-      "title": "“The answer is no”: What comes next after Americans voted against data centers? - Ars Technica",
-      "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
-      "summary": "“The answer is no”: What comes next after Americans voted against data centers? Ars Technica",
-      "published_at": "2026-12-21T12:00:51Z",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2298538510-1024x648.jpg",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/210aa72ace8bd096.jpg"
-    },
-    {
       "category": "AI",
       "source": "Google News · openai.com",
       "title": "Beyond AI Alignment: A Research Proposal on Emergent Goals and Human–AI Co-Creation Following the EIM1 Incident - OpenAI Developer Comm…",
@@ -288,18 +348,6 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Support for ChatGPT and Codex usage on personal plans - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVXBwQ0lKZzFqRGQ1OER1ZnhYRlVxNnI4akxhSm11Q1YxZ2lJV3J4bzBxV2s0MG9HZjJpVExPUXNvbnJsakFDR3l2S21GTXpVWW1FNjFFcmQ2MG13M0Y0SkpaNUh3c2VJbk5hU2VQNnJBRUo2TGloWl9Kd0c3RzJnLVhtRXBLMEFSd01KazF1SjBKeHdtek9OXzVJQm4tRk0?oc=5",
-      "summary": "Support for ChatGPT and Codex usage on personal plans OpenAI Help Center",
-      "published_at": "2026-12-21T05:44:17Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
       "category": "Business Analysis",
@@ -339,15 +387,15 @@
     },
     {
       "category": "AI",
-      "source": "OpenAI News",
-      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
-      "published_at": "2026-12-21T00:00:00Z",
-      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/4KWglTj4tY6ZTMDypIM73z/3f16bfb24dd5db7fddddbe44763201b4/hebbia-headroom-seo.png?w=1600&h=900&fit=fill",
+      "source": "Google News · openai.com",
+      "title": "Getting started with ChatGPT for Marketing | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOX3JDSHZQVHB2aHRXOUVrVU94NWpmTmRRU1AyazJNbDc2LVRuWU9maVIzeEZRMjN1THJvQklmc1pBZUIyLTh2Y3lJYzlZMjRwSmFRbkdodmx0RHliUWMtVmdzS0pxcThKbC1lM2FpRkFWM2NfSkgxcnVfZ2diWXAyTUJJY2JSZk1jZE94SmREZnk?oc=5",
+      "summary": "Getting started with ChatGPT for Marketing | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-12-21T00:04:37Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
-      "image_kind": "article",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/d27a54ca737c4a6d.jpg"
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
       "category": "Business Analysis",
@@ -360,6 +408,18 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
+    },
+    {
+      "category": "Zoom",
+      "source": "Google News · zoom.com",
+      "title": "Support - Zoom",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOUFFNk5BSEJRa3BLbXVOSnpyOVRiTzZaYzd6WkQ1NGk4czNxV3NXQ2NZdkhDazZBaVg1MnNXVVZWcUxaM051MDNxLVJSaFNqSElTS19QMUJCSWRWS21za2lvNDhVbXU0UXltUDZKUTlUbHZmTXdJd2ZkQTVOUGJfWFpHcWhBRjJn?oc=5",
+      "summary": "Support Zoom",
+      "published_at": "2026-12-20T22:45:05Z",
+      "image_url": "https://zoom.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
     },
     {
       "category": "Salesforce",
@@ -410,30 +470,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
     },
     {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Getting started with ChatGPT for Marketing | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOX3JDSHZQVHB2aHRXOUVrVU94NWpmTmRRU1AyazJNbDc2LVRuWU9maVIzeEZRMjN1THJvQklmc1pBZUIyLTh2Y3lJYzlZMjRwSmFRbkdodmx0RHliUWMtVmdzS0pxcThKbC1lM2FpRkFWM2NfSkgxcnVfZ2diWXAyTUJJY2JSZk1jZE94SmREZnk?oc=5",
-      "summary": "Getting started with ChatGPT for Marketing | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-20T16:04:37Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
-    },
-    {
-      "category": "Zoom",
-      "source": "Google News · zoom.com",
-      "title": "Support - Zoom",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5VbU5kOHVoeUJ3d29YdDNzTGVZdGdmY0VXb1ZWcWYxVDBpM00zZDFyV29CZnhjZmtiWXRra0ZnN2lsUTZsWV9mOV90YWRDazlOTlRubkJwa2xzYmIxOVQ1WlZGSVhVdmpXaTJTODhlZGQyRUlNc1R1b1ZTTjZYZw?oc=5",
-      "summary": "Support Zoom",
-      "published_at": "2026-12-20T15:58:51Z",
-      "image_url": "https://zoom.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
-    },
-    {
       "category": "Business Analysis",
       "source": "Google News · iiba.org",
       "title": "IIBA® Member • Ashok Shrestha • IIBA Business Analysis Certifications - Emeritus",
@@ -482,18 +518,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
     },
     {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Using Skydive on Mac and Windows | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUUVQMGZXQWFfbnRvalV3NFdudG5wcnd5S0xqcUFRcmZ4OWd6Z2ZSUHVoV3RuZnlHOTJNOXFjYW9BN3dabHJsRldQQzRXd1JKS3dzeGhhLXB4Tm5LZjZRaUI2bnl3bk9qR0U0Y1FaY1hfMlN3dTJkdVQ0LUdPc0ZjbzlaZw?oc=5",
-      "summary": "Using Skydive on Mac and Windows | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-20T00:36:36Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
-    },
-    {
       "category": "Business Analysis",
       "source": "Google News · iiba.org",
       "title": "Certified Business Analysis Professional™ • TOMOYUKI IWAKUMA • IIBA Business Analysis Certifications - Emeritus",
@@ -524,18 +548,6 @@
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWE5pTG9jNXctdkR1SGNYUkY3TTNGaW04cEZVS0g2NVRUamF1YW83YmlrVlhvalppM2dWZDR6dW8ydFBlYTJ4bFNFdWFpM0dvaWJ2cGlvSmlTLWtZYjRRb1hsajhZQUExdGs0bmxWT1h4SWJ4NC00QmxFUUY1NzYxZFNnemY4ZmRiMGJwbXBXV25yY0I5UW5SSHlURDBhTFZZelc2NUtNcXRrR0lVc05zWjRTdERjZng4VkxlWnBmbFh3VHFNcFhV?oc=5",
       "summary": "Official Zoom Support | Help Center Zoom",
       "published_at": "2026-12-19T12:50:04Z",
-      "image_url": "https://zoom.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
-    },
-    {
-      "category": "Zoom",
-      "source": "Google News · zoom.com",
-      "title": "Support - Zoom",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IS2dQaEdXSjhyNjZyVzg0ZzZyWnJmcWxrWTU1UjZEZmh2UUVULXNORUlEN2xYOGJRX0ktUGpTRHltQzNDcjVpMm5WSHdSS3pEbjBadEhHLU04eG80ZFF4VUNWT3pYWnpwMWpQQUlXYk92emYwbDVEVnE2b1VFWW8?oc=5",
-      "summary": "Support Zoom",
-      "published_at": "2026-12-19T08:52:25Z",
       "image_url": "https://zoom.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -624,18 +636,6 @@
       "video_url": "",
       "image_kind": "article",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/05c0a6ed5fba1126.jpg"
-    },
-    {
-      "category": "Zoom",
-      "source": "Google News · zoom.com",
-      "title": "Daily Plan - Zoom",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE03QUl3ZGJFRXVvSDRZWDFyR0pHcEhFUkZGMEJRclV5ek1KZ2l0Nk82ZWU3V1pRUUVnRGZ5SlcySFFIZ3JPSDZWX0RCeHNCWk90TXhLbW94cUlPREJVTHdxVlk5M2FPdWxKc2FiUw?oc=5",
-      "summary": "Daily Plan Zoom",
-      "published_at": "2026-12-18T01:40:01Z",
-      "image_url": "https://zoom.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
     },
     {
       "category": "Microsoft",
@@ -746,18 +746,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/04da939fd5e3e329.jpg"
     },
     {
-      "category": "Salesforce",
-      "source": "Google News · developer.salesforce.com",
-      "title": "Hosted MCP Servers - Salesforce Developers",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZWdTa2JXWDdkMFhOaUU2ODBkdXRtdXlmblZMc3p4UzhhYTk1VnVqNXNJVWZUZmx4aFZwdlhmTTNnU1pPNDlGS0V3dWFmRlFBanlmMEh2SXJob3BYYUJsWk1jY005S05mcE96eTJybmtsaHJUTVFTUF9qcmhrQ1JaUWJzM29pSzViZzhWSHFmZTc4UjkwNUg0dTBSSmRPbnM?oc=5",
-      "summary": "Hosted MCP Servers Salesforce Developers",
-      "published_at": "2026-12-16T01:27:18Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
-    },
-    {
       "category": "Microsoft",
       "source": "Google News · techcommunity.microsoft.com",
       "title": "Put Your Voice Agent on the Phone in Minutes with Microsoft Foundry - Microsoft Community Hub",
@@ -864,6 +852,18 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/e3b68edb7f9c182c.jpg"
+    },
+    {
+      "category": "Salesforce",
+      "source": "Salesforce Developers",
+      "title": "Headless Development with Metadata Visualizer and Live Preview",
+      "url": "https://developer.salesforce.com/blogs/2026/11/headless-development-with-metadata-visualizer-and-live-preview",
+      "summary": "Learn how to combine the Headless Toolkit with Metadata Visualizer and Live Preview in VS Code. Explore how to visualize Salesforce metadata, preview UI changes, and streamline agent-driven development. The pos…",
+      "published_at": "2026-11-19T16:30:22Z",
+      "image_url": "https://d259t2jj6zp7qm.cloudfront.net/images/20261118075858/SingleHeadshot-16-e1795017556230.png?w=1000",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/541e6255fb68b4d7.jpg"
     }
   ],
   "sources_ok": [
