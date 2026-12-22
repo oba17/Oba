@@ -1,6 +1,114 @@
 {
-  "updated_at": "2026-12-22T16:56:17Z",
+  "updated_at": "2026-12-22T22:07:39Z",
   "articles": [
+    {
+      "category": "Tech",
+      "source": "Ars Technica",
+      "title": "Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws - Ars Technica",
+      "url": "https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws/",
+      "summary": "Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws Ars Technica",
+      "published_at": "2026-12-22T20:54:28Z",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Helicopter-circular-saws-1152x648.jpg",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/f014b0d41536f860.jpg"
+    },
+    {
+      "category": "Tech",
+      "source": "Ars Technica",
+      "title": "An 8-year-old Linux kernel flaw gives attackers root access",
+      "url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
+      "summary": "The privilege escalation flaw dates back to December 2018.",
+      "published_at": "2026-12-22T20:30:45Z",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Dirty_Wrap_Fedora_Sudo_User-e1797964681736-1152x648.jpg",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/a362ca4b7227b78e.jpg"
+    },
+    {
+      "category": "Tech",
+      "source": "Google News · arstechnica.com",
+      "title": "Dirty Wrap is the latest in a string of Linux kernel vulnerabilities - Ars Technica",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZkowZ2xpdkNCUW1wb0NpRnVnRF9XMF9RcmY3c3J5eXJ6N2FKQktXUnRJbEhtamNkTVAyOV9wQVlzdnYyQkNOcm04cWx4NnBqSEIzR29nUVFKNElvZEZpaXdxMjZxMHZUTEZPbVRQY050bVB0c2NpVVlSUV9tZ1hvU0xVblIxV0FsZi1sWmlKNnJSeWh5Wk1MeDh4eHVWZng1aVQ2TEd2Rzc5LU5kbFE?oc=5",
+      "summary": "Dirty Wrap is the latest in a string of Linux kernel vulnerabilities Ars Technica",
+      "published_at": "2026-12-22T20:30:45Z",
+      "image_url": "https://arstechnica.com/favicon.ico",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/269c9b816b6ee7ec.jpg"
+    },
+    {
+      "category": "Tech",
+      "source": "Ars Technica",
+      "title": "US unseals indictment unmasking two allegedly key ShinyHunters hackers",
+      "url": "https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/",
+      "summary": "Accused ShinyHunters hackers face decades in prison if convicted.",
+      "published_at": "2026-12-22T19:55:05Z",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1608428927-1152x648.jpg",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/f91d0ba2b335b9e5.jpg"
+    },
+    {
+      "category": "Zoom",
+      "source": "Zoom Blog",
+      "title": "Before your next renewal: what IT should consider",
+      "url": "https://www.zoom.com/en/blog/collaboration-contract-renewal-checklist/",
+      "summary": "Use your renewal notice to review your contract, your usage data, and your options side by side.",
+      "published_at": "2026-12-22T19:43:55Z",
+      "image_url": "https://media.zoom.com/images/assets/Before+your+next+renewal%3A+what+IT+should+consider/Zz02ZDE1N2UwOTE5ZjI0MjBkYmYzNWVlZTQ3YTdmMDE2MA==",
+      "video_url": "",
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/6eadd2dc9fd28ab5.jpg"
+    },
+    {
+      "category": "Tech",
+      "source": "Ars Technica",
+      "title": "Live-action Legend of Zelda gets first trailer",
+      "url": "https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/",
+      "summary": "\"The world as we know it is changing. A great evil rises from the deep. Soon all that we know will be lost.\"",
+      "published_at": "2026-12-22T19:30:18Z",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/zeldaTOP-1152x648-1797955688.jpg",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e09df75265afb649.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "OpenAI News",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra - OpenAI",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "summary": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra OpenAI",
+      "published_at": "2026-12-22T19:03:18Z",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/7grEDs8TbEn0oohKk5BL6v/557f45a869cbd24edbaeea72e960d4c0/chatgpt-financial-services-updates-social.png?w=1600&h=900&fit=fill",
+      "video_url": "",
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/72ef0aa444eed394.jpg"
+    },
+    {
+      "category": "Zoom",
+      "source": "Zoom Blog",
+      "title": "The IT challenge of growing call volumes (and lean teams to match)",
+      "url": "https://www.zoom.com/en/blog/growing-call-volumes-lean-it-teams/",
+      "summary": "Hiring and tools both cost something. Here's how lean IT and front-desk teams can decide which calls need a person and which just need a good answer.",
+      "published_at": "2026-12-22T17:20:43Z",
+      "image_url": "https://media.zoom.com/images/assets/The+IT+challenge+of+growing+call+volumes+%28and+lean+teams+to+match%29/Zz02ZDZhYjMyODk2ODI0MWIzYjNlNmQ1N2EyNDEzYzg0Ng==",
+      "video_url": "",
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/6289d1397f7b2136.jpg"
+    },
+    {
+      "category": "Tech",
+      "source": "Ars Technica",
+      "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+      "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
+      "summary": "Congress calls it the “strongest package of export controls of all time.” China calls it \"coercion.\"",
+      "published_at": "2026-12-22T17:20:26Z",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305160328-1024x648.jpg",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/d30e9e31e03e8028.jpg"
+    },
     {
       "category": "Salesforce",
       "source": "Salesforce Developers",
@@ -12,6 +120,18 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/6f79d5937afd2912.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Careers - OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5yZy13RGwyM1RxSTZ3eGctZ3lsbUM3VkI4QzRUaHBYOWY4YTBlMmZyelFmM1RyRXRGc1duVHdla1ZVZm5TZk41bERjYXZnd1NFMHlfVDJpZw?oc=5",
+      "summary": "Careers OpenAI",
+      "published_at": "2026-12-22T16:28:53Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
       "category": "Tech",
@@ -50,6 +170,18 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/d620eb847d72a3db.jpg"
     },
     {
+      "category": "AI",
+      "source": "OpenAI News",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "published_at": "2026-12-22T12:00:00Z",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/7v0moGx7kByo8Yp7Huwmbm/37b1e951d2900a2f4ee865d0e97c2325/openai-safety-cases-update-social.png?w=1600&h=900&fit=fill",
+      "video_url": "",
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/92ff1bdee95eb081.jpg"
+    },
+    {
       "category": "Business Analysis",
       "source": "Google News · iiba.org",
       "title": "Certified Business Analysis Professional™ • LOUIS AZEGBA • IIBA Business Analysis Certifications - Emeritus",
@@ -62,16 +194,16 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
     },
     {
-      "category": "Zoom",
-      "source": "Google News · zoom.com",
-      "title": "Official Zoom Support | Help Center - Zoom",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQlEyVm8tLTJQbDdqSG1uMVRyRTBzS2FKUS0zZ0JCYUpqNU41d3lqNC0xSGxOR1VnSW42WG5uUnVmOWJCQm95UklaQXNscV9qY3c2VmpXQll3MmV2WGEySmoxSXFIN1hrNzZrc0diM2pYNWlTRG5wMUlQTDJxV2dfVGs5ak9aSFlid2RFYzU1RFZFMkZ4OFlfZW9WcElFLTNnbVNBRHRwWXhGQQ?oc=5",
-      "summary": "Official Zoom Support | Help Center Zoom",
-      "published_at": "2026-12-22T09:35:16Z",
-      "image_url": "https://zoom.com/apple-touch-icon.png",
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Requesting access to Voyager for your organization | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZGdkYlozOGgwQi1VT0o2dFJTekR0T3R3Zi0ydnh5UjNFSE54ZEYtZHJveXZnczV2aTkyd0s0ZFdnYWo1RzY3NnlNeVZCMHdiOUFrelUybUlSYk90OEhTaV9qRFpsSXkxZHFYYTFjcHNKV2JlSXQ4ZmdtSVdCUDcwRFB6VjZWbkpPT3o3VExKOGFOaUQxS3JRLTBIcw?oc=5",
+      "summary": "Requesting access to Voyager for your organization | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-12-22T09:27:21Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
       "category": "Business Analysis",
@@ -134,18 +266,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/947be29f8309a59f.jpg"
     },
     {
-      "category": "Tech",
-      "source": "Ars Technica",
-      "title": "When AI can outthink us, what still makes humans special?",
-      "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
-      "summary": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision.",
-      "published_at": "2026-12-21T21:08:03Z",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Candid_Meghan-Sullivan-1152x648.jpg",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/315ee6447b1c1725.jpg"
-    },
-    {
       "category": "AI",
       "source": "OpenAI News",
       "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak - OpenAI",
@@ -158,22 +278,10 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b600ba88bd02049c.jpg"
     },
     {
-      "category": "Tech",
-      "source": "Ars Technica",
-      "title": "Robots build solar farms as US solar power growth faces labor shortage - Ars Technica",
-      "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
-      "summary": "Robots build solar farms as US solar power growth faces labor shortage Ars Technica",
-      "published_at": "2026-12-21T20:29:59Z",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Maximo-Solar-Panel-Installation-Aerial-1152x648.jpg",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/9e77bf89443ee597.jpg"
-    },
-    {
       "category": "AI",
       "source": "Google News · openai.com",
       "title": "GPT-6.2 Cyber System Card - OpenAI",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBDa0JtWjR2VnA3dkhFM0FzZEVFR29ucFBXN21XaHhDLXNqX081UXFaNmhmRTVJeGlvMWtsTWVIZ0lfNFI0R2MwRUtza1EydUZxdFdFbDdQN1FDWjQ3SFE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1PbGhRQVd6RDRES3JmTmJDQXVybEtjaERnUUpnVFI0bnRqa29haF8tQ2NaRUVMZ0FkRmZHeGtoVGlrdVg3b0JvTTJiMUdMNUMwUkRNSm85NlJTWTI2Njl5dnduNnBscGZ2dTc4?oc=5",
       "summary": "GPT-6.2 Cyber System Card OpenAI",
       "published_at": "2026-12-21T20:26:41Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
@@ -194,30 +302,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
     },
     {
-      "category": "Tech",
-      "source": "Ars Technica",
-      "title": "Private companies will land astronauts on the Moon. But who’s calling the shots? - Ars Technica",
-      "url": "https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/",
-      "summary": "Private companies will land astronauts on the Moon. But who’s calling the shots? Ars Technica",
-      "published_at": "2026-12-21T19:11:18Z",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2017/04/13-230-1152x648.jpg",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b3aed40a7f1107cf.jpg"
-    },
-    {
-      "category": "Tech",
-      "source": "Ars Technica",
-      "title": "Democrats want to expose terms of shady Trump deals buying stakes in tech firms",
-      "url": "https://arstechnica.com/tech-policy/2026/12/insiders-say-trump-rushed-deals-taking-us-stakes-in-untested-tech-firms/",
-      "summary": "No “wasn’t really an option”: Report shows Trump sought US stakes in 40+ firms.",
-      "published_at": "2026-12-21T19:08:04Z",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2199394726-1152x648.jpg",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b1e8952c8fb8b289.jpg"
-    },
-    {
       "category": "AI",
       "source": "Google News · openai.com",
       "title": "OpenAI Voyager interest form for enterprise teams - OpenAI",
@@ -228,18 +312,6 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
-    },
-    {
-      "category": "Tech",
-      "source": "Ars Technica",
-      "title": "We may have spotted a cluster of the Universe’s first stars - Ars Technica",
-      "url": "https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars/",
-      "summary": "We may have spotted a cluster of the Universe’s first stars Ars Technica",
-      "published_at": "2026-12-21T16:54:31Z",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/image-1-1152x648-1797870471.jpeg",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/877194ef25acfabe.jpg"
     },
     {
       "category": "Zoom",
@@ -266,36 +338,12 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/05c0a6ed5fba1126.jpg"
     },
     {
-      "category": "Tech",
-      "source": "Ars Technica",
-      "title": "Divisive styling, divine dynamics: The Mercedes-AMG GT 55 4-Door Coupe - Ars Technica",
-      "url": "https://arstechnica.com/cars/2026/12/divisive-styling-divine-dynamics-the-mercedes-amg-gt-55-4-door-coupe/",
-      "summary": "Divisive styling, divine dynamics: The Mercedes-AMG GT 55 4-Door Coupe Ars Technica",
-      "published_at": "2026-12-21T16:00:33Z",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/MAS21034-1152x648.jpg",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/8d66f898054eb8fc.jpg"
-    },
-    {
       "category": "AI",
       "source": "Google News · openai.com",
       "title": "Introducing OpenAI Voyager and GPT-Ada - Announcements - OpenAI Developer Community",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVGdpX1E4bFBTWi1KWEtpX2ZWSHJrTGNVZDJYZ1BHYUxQSUIzaTFKeTcycmtBVjVPdWV0b204eDVqZ0xsTFhQbGVkTnY4WkpRSmNOQWI4MTgzd2ZEbEVnamVvV3A3eVpacDZwWlUzdmdLN3dtd0ZKbUJ0SXJXcy0wT1V6OA?oc=5",
       "summary": "Introducing OpenAI Voyager and GPT-Ada - Announcements OpenAI Developer Community",
       "published_at": "2026-12-21T15:39:40Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Requesting access to Voyager for your organization | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZGdkYlozOGgwQi1VT0o2dFJTekR0T3R3Zi0ydnh5UjNFSE54ZEYtZHJveXZnczV2aTkyd0s0ZFdnYWo1RzY3NnlNeVZCMHdiOUFrelUybUlSYk90OEhTaV9qRFpsSXkxZHFYYTFjcHNKV2JlSXQ4ZmdtSVdCUDcwRFB6VjZWbkpPT3o3VExKOGFOaUQxS3JRLTBIcw?oc=5",
-      "summary": "Requesting access to Voyager for your organization | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-21T14:30:53Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -328,14 +376,14 @@
     {
       "category": "AI",
       "source": "OpenAI News",
-      "title": "The next generation of game development - OpenAI",
-      "url": "https://openai.com/index/next-generation-game-development",
-      "summary": "The next generation of game development OpenAI",
-      "published_at": "2026-12-21T13:54:17Z",
-      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/5gUYmbRL63L1rg0yTMaaS3/8e0c41df6661f49aa6bf3475dbbc2595/f39aa83f7f4f43e29e9637ef10bdc9fe.png?w=1600&h=900&fit=fill",
+      "title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "published_at": "2026-12-21T14:00:00Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
-      "image_kind": "article",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/a103d247b73aa24d.jpg"
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
       "category": "Business Analysis",
@@ -350,18 +398,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
     },
     {
-      "category": "AI",
-      "source": "OpenAI News",
-      "title": "Introducing OpenAI Voyager - OpenAI",
-      "url": "https://openai.com/index/voyager",
-      "summary": "Introducing OpenAI Voyager OpenAI",
-      "published_at": "2026-12-21T13:48:26Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
-    },
-    {
       "category": "Zoom",
       "source": "Google News · zoom.com",
       "title": "Adding and using the Outlook for Zoom app - Zoom",
@@ -372,18 +408,6 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Beyond AI Alignment: A Research Proposal on Emergent Goals and Human–AI Co-Creation Following the EIM1 Incident - OpenAI Developer Comm…",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQamVRQzRfMDN1b3diWElIRWJQS1lia2xBc2VWUlRrdkJHbDBlVWQtY2NheXlyUXZLNDlOOVkwZThXaDA0QWJScENUU25DcGpaRDkwX1pUOTRUa21nd2NsUm9BazNKdDZsSFJZS3FnNWdxV2o4RG1YbzBuTnluUnJQcjJVSHN4bm1jZjVmR25zUUFwb0M4dFJMWGdWdVNxc1VaR2tBMER0Z3N3RGdRRXV6ZDB0c2FjSFlDRnFYT1ZTdVVTTk1PeldZQ0N3cDdBckdtOXpLc1UtbzRpWHhyRkZKUlhaUQ?oc=5",
-      "summary": "Beyond AI Alignment: A Research Proposal on Emergent Goals and Human–AI Co-Creation Following the EIM1 Incident OpenAI Developer Community",
-      "published_at": "2026-12-21T11:02:33Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
       "category": "Business Analysis",
@@ -408,18 +432,6 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/31b07726c4c74d72.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "OpenAI News",
-      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
-      "published_at": "2026-12-21T00:00:00Z",
-      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/4KWglTj4tY6ZTMDypIM73z/3f16bfb24dd5db7fddddbe44763201b4/hebbia-headroom-seo.png?w=1600&h=900&fit=fill",
-      "video_url": "",
-      "image_kind": "article",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/d27a54ca737c4a6d.jpg"
     },
     {
       "category": "Zoom",
@@ -626,18 +638,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
     },
     {
-      "category": "Zoom",
-      "source": "Zoom Blog",
-      "title": "AI quality assurance vs manual QA: Which one do you need?",
-      "url": "https://www.zoom.com/en/blog/ai-quality-assurance-vs-manual-qa/",
-      "summary": "Compare AI quality assurance and manual QA for contact centers, including scoring accuracy, interaction coverage, costs, and the benefits of automated evaluations.",
-      "published_at": "2026-12-18T03:21:56Z",
-      "image_url": "https://media.zoom.com/images/assets/social-card.jpg/Zz0xNjhhMGZhZWZhNGUxMWVkYTk3Mjk2NmU4NWE0ZDk2ZA==",
-      "video_url": "",
-      "image_kind": "article",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/05c0a6ed5fba1126.jpg"
-    },
-    {
       "category": "Microsoft",
       "source": "Google News · techcommunity.microsoft.com",
       "title": "Available today: OpenAI's GPT-6.3 Astra in Microsoft Copilot - Microsoft Community Hub",
@@ -736,6 +736,18 @@
     {
       "category": "Microsoft",
       "source": "Google News · techcommunity.microsoft.com",
+      "title": "GPT-6.3 Astra is broadly available in Microsoft Foundry - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaXNxdnJZbW56SXBzV3Fqc0N4VFBQaS1FYVd2S1g0bVlPaHFneHlXX0pfbEhaSnpBRnc3SWJtdmRfeWxWTkdwYXRoUFZDdzFBQXFyMTFqLUxSdDBCYlZEVF9qbkVyNUVhNU1zWktFQS0wb1NBWWN1aW9oeDZ1MHg0VUdsLTUtaWZwSmt0SG84TVBnOG5rMnVCY1d0ZFl6UlVmdVFqYTdSQ2NWYWg3OFBiR0VpMkJLeDFWNGRXU3pnT3czQkpn?oc=5",
+      "summary": "GPT-6.3 Astra is broadly available in Microsoft Foundry Microsoft Community Hub",
+      "published_at": "2026-12-16T04:04:06Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
+    },
+    {
+      "category": "Microsoft",
+      "source": "Google News · techcommunity.microsoft.com",
       "title": "Put Your Voice Agent on the Phone in Minutes with Microsoft Foundry - Microsoft Community Hub",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZnFWdm9qSDBqMFFqTjkxUFRTcGVseXFZQlUxdkx5dWZnLVYyOUxkTDBkNHA0MnFPd3ZWSmVDdlBHbTJDX0pQTDEwa2hneE85SEJlSEo1ejF5MEliQVN1ZjQxUklfSkt6c3laenExWUp5YkNSXzZ0Zmk5TjFvbFdPek9GOHpGbkJJQ0JxU1l0UzVmRzU1M1ZyWjV2dnpwUmdjcDdrX3cyeVJqNWszb1VpVzg3YjRndUs1dlo4N3ZDMVdDUnc5WEhUMXRpNTcxc21uc3hHdQ?oc=5",
       "summary": "Put Your Voice Agent on the Phone in Minutes with Microsoft Foundry Microsoft Community Hub",
@@ -780,18 +792,6 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/31b07726c4c74d72.jpg"
-    },
-    {
-      "category": "Microsoft",
-      "source": "Google News · techcommunity.microsoft.com",
-      "title": "What’s new in Microsoft Intune – December - Microsoft Community Hub",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdmt4bTNNT1o3QXg1Q0VRUU90YmlzWkI3R19FaHdHa0R0RFZYLXRZQnhhVG5IN19iOXFhTVoyZEtQOGpBX1NaQ0MtWi1fT0NtcllhT3VVY1g5LUc3blZyLU4wN0RSR052NFJuRG5yczhtdWN3QWNmeXNoSHZrczFPcXMwSHEyQ2QyeUVHUGpNSGpKRm9oUnAwamxJNXBnSWFXa1hvTUd3WGxnc3lFRW5ESlFTSFZ2Ry1yQm5JdlJKcHFLeHRK?oc=5",
-      "summary": "What’s new in Microsoft Intune – December Microsoft Community Hub",
-      "published_at": "2026-12-15T08:00:00Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
     },
     {
       "category": "Business Analysis",
@@ -872,7 +872,6 @@
     "AI",
     "Zoom",
     "Tech",
-    "Business Analysis",
     "Business Analysis",
     "Business Analysis",
     "Salesforce",
