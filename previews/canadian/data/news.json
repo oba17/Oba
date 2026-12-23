@@ -1,17 +1,161 @@
 {
-  "updated_at": "2026-12-23T10:20:33Z",
+  "updated_at": "2026-12-23T17:56:37Z",
   "articles": [
+    {
+      "category": "Tech",
+      "source": "Ars Technica",
+      "title": "Researchers find many papers have randomly generated data",
+      "url": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
+      "summary": "Only a subset of cases present the random data as genuine, though.",
+      "published_at": "2026-12-23T17:50:51Z",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2243365827-1152x648.jpg",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/5ac21b3abffdbb23.jpg"
+    },
+    {
+      "category": "Tech",
+      "source": "Ars Technica",
+      "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+      "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+      "summary": "Feared China crackdown on rare earths could slow chip production globally.",
+      "published_at": "2026-12-23T17:22:03Z",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2170149237-1152x648.jpg",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/1ce01d8888ea52ce.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "OpenAI News",
+      "title": "Animating worlds - OpenAI",
+      "url": "https://openai.com/index/animating-worlds",
+      "summary": "Animating worlds OpenAI",
+      "published_at": "2026-12-23T17:21:34Z",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/4fkgI8MlzFFryqVQCCAc1A/af99f0ac925586101e0e5c5b899cbf85/animating-worlds-social.jpg?w=1600&h=900&fit=fill",
+      "video_url": "",
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/a41dc536eb931947.jpg"
+    },
+    {
+      "category": "Tech",
+      "source": "Ars Technica",
+      "title": "Roku's home screen is recommending Fox apps following acquisition",
+      "url": "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/",
+      "summary": "Users can opt out of recommendations.",
+      "published_at": "2026-12-23T17:20:38Z",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2024/03/Roku-TV-1152x648.jpg",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/dd3455c172cf89fc.jpg"
+    },
+    {
+      "category": "Zoom",
+      "source": "Zoom Blog",
+      "title": "Resolution over containment: Preparing your contact center for AI agents in 2027",
+      "url": "https://www.zoom.com/en/blog/ai-agents-customer-service-2027/",
+      "summary": "For AI agents in customer service in 2027, organizations should plan for clear permissions, connected context, visible human escalation, and measures focused on resolution.",
+      "published_at": "2026-12-23T16:34:49Z",
+      "image_url": "https://media.zoom.com/images/assets/social-card.jpg/Zz0xNjhhMGZhZWZhNGUxMWVkYTk3Mjk2NmU4NWE0ZDk2ZA==",
+      "video_url": "",
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/05c0a6ed5fba1126.jpg"
+    },
+    {
+      "category": "Tech",
+      "source": "Ars Technica",
+      "title": "US AI regulations, from principles to (a lack of) actions",
+      "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+      "summary": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
+      "published_at": "2026-12-23T16:01:07Z",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/bc1f8f62d538305a.jpg"
+    },
+    {
+      "category": "Tech",
+      "source": "Ars Technica",
+      "title": "Starship’s triumph in Texas this week is a victory for NASA, too - Ars Technica",
+      "url": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
+      "summary": "Starship’s triumph in Texas this week is a victory for NASA, too Ars Technica",
+      "published_at": "2026-12-23T15:34:47Z",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/starship-flight-16-1152x648.jpeg",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/f5e636d81c5dd8d8.jpg"
+    },
+    {
+      "category": "Tech",
+      "source": "Ars Technica",
+      "title": "We found the crypto wallets used to funnel hundreds of millions to Trump and his sons",
+      "url": "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/",
+      "summary": "Artificial intelligence detected patterns across tens of thousands of transactions between dozens of accounts.",
+      "published_at": "2026-12-23T15:30:14Z",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1415215556-1152x648.jpg",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/7f53d98e6311142d.jpg"
+    },
+    {
+      "category": "Tech",
+      "source": "Ars Technica",
+      "title": "Slate starts truck production, says deliveries will start in 2026",
+      "url": "https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production/",
+      "summary": "Now it’s time to see how many of those preorders turn into real orders.",
+      "published_at": "2026-12-23T14:41:35Z",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/slate-visit-chicago-intro-1152x648.jpg",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/40ade66d9fb94da0.jpg"
+    },
+    {
+      "category": "Tech",
+      "source": "Google News · arstechnica.com",
+      "title": "Slate's sub-$25k electric truck goes into production - Ars Technica",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTVktMUVEWHpOYk1BSUJsVlV4Mm9YZHd0bUtRYmZIRExnd01IU24xRlBpaU5mYWZ1X3hia0U5TFFQaWNHaUFFNXlDQ2I4cks4ekdtVXZzdUVkdk82dGZQeEcyQTdvbWRKVXV1NXVMLXJiMFc2UEoycGtLWmtLVHowNDBFaGtpWDh6NDdhbHExTVpnZw?oc=5",
+      "summary": "Slate's sub-$25k electric truck goes into production Ars Technica",
+      "published_at": "2026-12-23T14:41:35Z",
+      "image_url": "https://arstechnica.com/favicon.ico",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/269c9b816b6ee7ec.jpg"
+    },
     {
       "category": "AI",
       "source": "Google News · openai.com",
       "title": "Requesting access to Voyager for your organization | OpenAI Help Center - OpenAI Help Center",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZGdkYlozOGgwQi1VT0o2dFJTekR0T3R3Zi0ydnh5UjNFSE54ZEYtZHJveXZnczV2aTkyd0s0ZFdnYWo1RzY3NnlNeVZCMHdiOUFrelUybUlSYk90OEhTaV9qRFpsSXkxZHFYYTFjcHNKV2JlSXQ4ZmdtSVdCUDcwRFB6VjZWbkpPT3o3VExKOGFOaUQxS3JRLTBIcw?oc=5",
       "summary": "Requesting access to Voyager for your organization | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-23T04:44:25Z",
+      "published_at": "2026-12-23T13:42:40Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
+    {
+      "category": "Tech",
+      "source": "Ars Technica",
+      "title": "Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit",
+      "url": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/",
+      "summary": "Lummi Nation filed case 7 months before law went into effect after telecom damaged remains, cultural resources on ancestral lands.",
+      "published_at": "2026-12-23T12:00:55Z",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Permitting_Bill_Protest_Section106Coaltion-1152x648.jpg",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/f9f66b5b4d5ff48c.jpg"
+    },
+    {
+      "category": "Tech",
+      "source": "Ars Technica",
+      "title": "Ars Technica's top video games of 2026",
+      "url": "https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026/",
+      "summary": "Wait, were there games released this year that weren't GTA VI ?",
+      "published_at": "2026-12-23T12:00:48Z",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-games-2026-1152x648.jpg",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/6c3df98935cac267.jpg"
     },
     {
       "category": "Tech",
@@ -38,40 +182,16 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/bebcd4aba2e66d74.jpg"
     },
     {
-      "category": "Tech",
-      "source": "Ars Technica",
-      "title": "Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws",
-      "url": "https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws/",
-      "summary": "Who cuts it better: Japan's dual-arm robots or helicopters with circular saws?",
-      "published_at": "2026-12-22T20:54:28Z",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Helicopter-circular-saws-1152x648.jpg",
+      "category": "Zoom",
+      "source": "Google News · zoom.com",
+      "title": "Official Zoom Support | Help Center - Zoom",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPN3Z2WHdPOURSNG5lS3ctenMweHB3eWdpRzhxZnZfRWlVMFgtQ1lqV0x3SHJNVlk2aWdybWFXM0FwZHdCbWtVdGg5aVFmNWNxblg2T2I1UG81Ul9wdW5nOVpZbV9XbnlIR1kyT2w2aGRTcFdYczRQdEZHSUtjMGlCSEx3UjYxOFJETF8yajVpZ3dfRV9YR3hwcVNVX2xLSTEwSHhjTFVRVXdJcWluZ0RmRktER29vWlB3UTBJaHNkSUlyc0NWaWlEZ1lJRHdUWkQ2VXBPaUUzVXhFTmVWNm1VUS1uYjhUNWNFOTc1ejJXMnpnaGNuUDA0OUln?oc=5",
+      "summary": "Official Zoom Support | Help Center Zoom",
+      "published_at": "2026-12-22T22:18:06Z",
+      "image_url": "https://zoom.com/apple-touch-icon.png",
       "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/f014b0d41536f860.jpg"
-    },
-    {
-      "category": "Tech",
-      "source": "Ars Technica",
-      "title": "An 8-year-old Linux kernel flaw gives attackers root access - Ars Technica",
-      "url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
-      "summary": "An 8-year-old Linux kernel flaw gives attackers root access Ars Technica",
-      "published_at": "2026-12-22T20:30:45Z",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Dirty_Wrap_Fedora_Sudo_User-e1797964681736-1152x648.jpg",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/a362ca4b7227b78e.jpg"
-    },
-    {
-      "category": "Tech",
-      "source": "Ars Technica",
-      "title": "US unseals indictment unmasking two allegedly key ShinyHunters hackers",
-      "url": "https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/",
-      "summary": "Accused ShinyHunters hackers face decades in prison if convicted.",
-      "published_at": "2026-12-22T19:55:05Z",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1608428927-1152x648.jpg",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/f91d0ba2b335b9e5.jpg"
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
     },
     {
       "category": "Zoom",
@@ -84,18 +204,6 @@
       "video_url": "",
       "image_kind": "article",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/6eadd2dc9fd28ab5.jpg"
-    },
-    {
-      "category": "Tech",
-      "source": "Ars Technica",
-      "title": "Live-action Legend of Zelda gets first trailer - Ars Technica",
-      "url": "https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/",
-      "summary": "Live-action Legend of Zelda gets first trailer Ars Technica",
-      "published_at": "2026-12-22T19:30:18Z",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/zeldaTOP-1152x648-1797955688.jpg",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e09df75265afb649.jpg"
     },
     {
       "category": "AI",
@@ -146,18 +254,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/6289d1397f7b2136.jpg"
     },
     {
-      "category": "Tech",
-      "source": "Ars Technica",
-      "title": "Congress just made it a lot harder for Trump to keep his trade truce with China - Ars Technica",
-      "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
-      "summary": "Congress just made it a lot harder for Trump to keep his trade truce with China Ars Technica",
-      "published_at": "2026-12-22T17:20:26Z",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305160328-1024x648.jpg",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/d30e9e31e03e8028.jpg"
-    },
-    {
       "category": "Salesforce",
       "source": "Salesforce Developers",
       "title": "Safer AI Agents with MCP, Identity, Access, and Tracing",
@@ -182,18 +278,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
-      "category": "Tech",
-      "source": "Ars Technica",
-      "title": "Uh-oh—Congress is no longer reaffirming support for its favorite rocket - Ars Technica",
-      "url": "https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system/",
-      "summary": "Uh-oh—Congress is no longer reaffirming support for its favorite rocket Ars Technica",
-      "published_at": "2026-12-22T15:22:25Z",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/sls-cane-yoink-1152x648.jpg",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/5d08555e0a6eea70.jpg"
-    },
-    {
       "category": "AI",
       "source": "OpenAI News",
       "title": "Opening an OpenAI Office in Canada - OpenAI",
@@ -204,18 +288,6 @@
       "video_url": "",
       "image_kind": "article",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/5b19711634b81f5d.jpg"
-    },
-    {
-      "category": "Tech",
-      "source": "Ars Technica",
-      "title": "\"Pervert glasses\" are just the start of the wearable surveillance nightmare",
-      "url": "https://arstechnica.com/tech-policy/2026/12/pervert-glasses-are-just-the-start-of-the-wearable-surveillance-nightmare/",
-      "summary": "Companies are trying to make smart glasses less creepy. But they're not the only devices recording everything around you.",
-      "published_at": "2026-12-22T14:12:21Z",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2238095372-1152x648.jpg",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/d620eb847d72a3db.jpg"
     },
     {
       "category": "Business Analysis",
@@ -252,42 +324,6 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
-    },
-    {
-      "category": "Tech",
-      "source": "Ars Technica",
-      "title": "Is SpaceX’s Starship finally “operational”? Yes, with a few caveats. - Ars Technica",
-      "url": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/",
-      "summary": "Is SpaceX’s Starship finally “operational”? Yes, with a few caveats. Ars Technica",
-      "published_at": "2026-12-22T03:49:39Z",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2311127293-1152x648.jpg",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/cb8b7c8c5caec49f.jpg"
-    },
-    {
-      "category": "Tech",
-      "source": "Ars Technica",
-      "title": "EFF’s new browser extension strips Google and Bing down to Just the Links - Ars Technica",
-      "url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
-      "summary": "EFF’s new browser extension strips Google and Bing down to Just the Links Ars Technica",
-      "published_at": "2026-12-21T22:11:56Z",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/466864-1152x648.png",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/21d513a5a05fdf05.jpg"
-    },
-    {
-      "category": "Tech",
-      "source": "Ars Technica",
-      "title": "Vibe coders take on Strava’s $80 “Year in Sport” paywall - Ars Technica",
-      "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
-      "summary": "Vibe coders take on Strava’s $80 “Year in Sport” paywall Ars Technica",
-      "published_at": "2026-12-21T21:44:38Z",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2292059313-1152x648-1797888418.jpg",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/cc5e6f0744f520b8.jpg"
     },
     {
       "category": "Zoom",
@@ -355,7 +391,7 @@
       "title": "How to test an AI customer service agent before launch",
       "url": "https://www.zoom.com/en/blog/test-ai-customer-service-agent/",
       "summary": "Test an AI customer service agent before launch with simulated voice and chat conversations, clear pass criteria, quality scores, and regression checks.",
-      "published_at": "2026-12-21T16:05:41Z",
+      "published_at": "2026-12-21T16:16:24Z",
       "image_url": "https://media.zoom.com/images/assets/social-card.jpg/Zz0xNjhhMGZhZWZhNGUxMWVkYTk3Mjk2NmU4NWE0ZDk2ZA==",
       "video_url": "",
       "image_kind": "article",
@@ -400,26 +436,14 @@
     {
       "category": "AI",
       "source": "OpenAI News",
-      "title": "The next generation of game development - OpenAI",
-      "url": "https://openai.com/index/next-generation-game-development",
-      "summary": "The next generation of game development OpenAI",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems - OpenAI",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "summary": "GPT-Ada helps physicists make progress on decades-old problems OpenAI",
       "published_at": "2026-12-21T13:54:17Z",
-      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/5gUYmbRL63L1rg0yTMaaS3/8e0c41df6661f49aa6bf3475dbbc2595/f39aa83f7f4f43e29e9637ef10bdc9fe.png?w=1600&h=900&fit=fill",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/40wYLXg7dbuWhmEG2LOvmS/b550ff57f9add47eb109352129400191/gpt-ada-physics-surface-social.jpg?w=1600&h=900&fit=fill",
       "video_url": "",
       "image_kind": "article",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/a103d247b73aa24d.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Voyager - OpenAI",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE81T2pxOUxteFhfcmQ4M2dubjBweU5oVVhtRE5aN3VvbzFMcndGT2x2WVlEb0VDLXBoNGxxeU5BOUdFTUxXLXRUUg?oc=5",
-      "summary": "Voyager OpenAI",
-      "published_at": "2026-12-21T13:48:26Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/5ddf5c58f1c9cebf.jpg"
     },
     {
       "category": "Zoom",
@@ -446,6 +470,18 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
     },
     {
+      "category": "Microsoft",
+      "source": "Google News · techcommunity.microsoft.com",
+      "title": "GPT-Live-1.2 in Microsoft Foundry: Smarter, More Steerable Real-Time Voice - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQU1adU9tc21LajBQRkdyQnRBZUY2bmF2U25wdTJ0OWtXMUg5YWFaQ1JGUTdSaTNqMWNkUENaWHp5aDFMZWY2UVA4ZEptYnRoS1BmSlRjcjNJaHN0WmRJaGlUcFFoWGthWExndS1DN1MweVUzUThNa3lzRUh3dnFMV2lJSmwwVFVKbm5QZjhOR0tmeVBnNVJud2x5X05pbXhQSVRhWThGVWUzdG4zYUYwMTFaSkdmUVhHaXdaajFFUVc3dmdGM0N2cnJJUkViMXR2WjBZeDMzU3BhMWs?oc=5",
+      "summary": "GPT-Live-1.2 in Microsoft Foundry: Smarter, More Steerable Real-Time Voice Microsoft Community Hub",
+      "published_at": "2026-12-21T08:00:00Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
+    },
+    {
       "category": "Business Analysis",
       "source": "Google News · iiba.org",
       "title": "IIBA® Member • Timothy Wentworth • IIBA Business Analysis Certifications - Emeritus",
@@ -468,6 +504,18 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/31b07726c4c74d72.jpg"
+    },
+    {
+      "category": "Business Analysis",
+      "source": "Google News · iiba.org",
+      "title": "IIBA® Member • Yazan Saleh Ahmad El-Naji • IIBA Business Analysis Certifications - Emeritus",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aRWxSeDZnaEh3andfOHg0YUZmQ0JreUhfazJxR2U5OTNzZmpLNVY1V2JQQWQ3VWs4bE9OX1Z1cmZobDNfNTZTOXZDcV9rZ2dodVB0TFNQeXhTRmpTcUxUWXYxYmpzQlFiRklWWA?oc=5",
+      "summary": "IIBA® Member • Yazan Saleh Ahmad El-Naji • IIBA Business Analysis Certifications Emeritus",
+      "published_at": "2026-12-20T21:17:07Z",
+      "image_url": "https://iiba.org/favicon.ico",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
     },
     {
       "category": "Salesforce",
@@ -518,16 +566,16 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
     },
     {
-      "category": "Business Analysis",
-      "source": "Google News · iiba.org",
-      "title": "IIBA® Member • Ashok Shrestha • IIBA Business Analysis Certifications - Emeritus",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5LUnRwRk1LNUdsTW82dHdjTnVfMkF3eXpCYXBOejdRbEUwWk5xRE1GVEQ0aXA0QXRlQkZ6X0JaZVpwMmY4ZDlPelA3aFlIdGxmUjFOaWFCVUJoNnMybkpGVFNvb3pYdklVRVJDRg?oc=5",
-      "summary": "IIBA® Member • Ashok Shrestha • IIBA Business Analysis Certifications Emeritus",
-      "published_at": "2026-12-20T13:12:33Z",
-      "image_url": "https://iiba.org/favicon.ico",
+      "category": "Zoom",
+      "source": "Google News · zoom.com",
+      "title": "unresponsive chat button - Zoom Community",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5XZUZxUWVud3hCdVpFVUhlal9YeFd4dWtvSC1KbUJsaUV3Wk1aOGxxZ0RraVlFaDl0MkdBc3ZiQlJWUm9FbW9fTGMxM2xBRHlodEZhQVNRMDBvYzNwNGJsV3IwWl9Nbm02ZHlnWEpHRkJzUQ?oc=5",
+      "summary": "unresponsive chat button Zoom Community",
+      "published_at": "2026-12-20T14:13:47Z",
+      "image_url": "https://zoom.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
     },
     {
       "category": "Business Analysis",
@@ -540,54 +588,6 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
-    },
-    {
-      "category": "Zoom",
-      "source": "Google News · zoom.com",
-      "title": "Using the Tableau for Zoom app with Zoom Digital Signage - Zoom",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9WMmFuVVI2QVltWmlrb0h2SXppTThTWktIeXBKbkFYV0pBWTF6UldZN2V2cWtNNFdJbW9YZjRWOXl3UHQya09vNWxWaURTU3lRMDBBWTFzeVk5YkUyNEpteU82V2FwenRuNUlYV04wSU42Ym51VGt4R1k5QWdYZw?oc=5",
-      "summary": "Using the Tableau for Zoom app with Zoom Digital Signage Zoom",
-      "published_at": "2026-12-20T05:46:56Z",
-      "image_url": "https://zoom.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
-    },
-    {
-      "category": "Business Analysis",
-      "source": "Google News · iiba.org",
-      "title": "Certified Business Analysis Professional™ • TOMOYUKI IWAKUMA • IIBA Business Analysis Certifications - Emeritus",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4tMlBUdkQtOWNRNUxNTGJnSTZRaEFrUmhNLWJYZmpPaERBVDRLbXRZeGxNTTJoUjhBZ192S09aaVo5ZllaT1pYNENRT0FYT04yV1Q4dS1QNGgyYlFTQmVuM0NmMWdmX0U2SFE5ZQ?oc=5",
-      "summary": "Certified Business Analysis Professional™ • TOMOYUKI IWAKUMA • IIBA Business Analysis Certifications Emeritus",
-      "published_at": "2026-12-19T16:56:29Z",
-      "image_url": "https://iiba.org/favicon.ico",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
-    },
-    {
-      "category": "Zoom",
-      "source": "Google News · zoom.com",
-      "title": "Using icebreakers in Zoom Whiteboard - Zoom",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5uZWNZTXRlTGlWUmJLdzA0STZVZkhNb1BtcUl1TGtLVlNGYXVIX1ZfQU85a0xfQ3FKWm12QUhEc1kwQm9Vb2tNMkxzNkN1emhVS1NFa21ab3lhRW9hNnFSLWd4UjZURXdzejgtSnBuY0IyVmhEYzFncGhvbFlVdw?oc=5",
-      "summary": "Using icebreakers in Zoom Whiteboard Zoom",
-      "published_at": "2026-12-19T16:37:50Z",
-      "image_url": "https://zoom.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
-    },
-    {
-      "category": "Zoom",
-      "source": "Google News · zoom.com",
-      "title": "Official Zoom Support | Help Center - Zoom",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWE5pTG9jNXctdkR1SGNYUkY3TTNGaW04cEZVS0g2NVRUamF1YW83YmlrVlhvalppM2dWZDR6dW8ydFBlYTJ4bFNFdWFpM0dvaWJ2cGlvSmlTLWtZYjRRb1hsajhZQUExdGs0bmxWT1h4SWJ4NC00QmxFUUY1NzYxZFNnemY4ZmRiMGJwbXBXV25yY0I5UW5SSHlURDBhTFZZelc2NUtNcXRrR0lVc05zWjRTdERjZng4VkxlWnBmbFh3VHFNcFhV?oc=5",
-      "summary": "Official Zoom Support | Help Center Zoom",
-      "published_at": "2026-12-19T12:50:04Z",
-      "image_url": "https://zoom.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
     },
     {
       "category": "Salesforce",
@@ -616,34 +616,10 @@
     {
       "category": "Microsoft",
       "source": "Google News · techcommunity.microsoft.com",
-      "title": "GPT-Live-1.2 in Microsoft Foundry: Smarter, More Steerable Real-Time Voice - Microsoft Community Hub",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQU1adU9tc21LajBQRkdyQnRBZUY2bmF2U25wdTJ0OWtXMUg5YWFaQ1JGUTdSaTNqMWNkUENaWHp5aDFMZWY2UVA4ZEptYnRoS1BmSlRjcjNJaHN0WmRJaGlUcFFoWGthWExndS1DN1MweVUzUThNa3lzRUh3dnFMV2lJSmwwVFVKbm5QZjhOR0tmeVBnNVJud2x5X05pbXhQSVRhWThGVWUzdG4zYUYwMTFaSkdmUVhHaXdaajFFUVc3dmdGM0N2cnJJUkViMXR2WjBZeDMzU3BhMWs?oc=5",
-      "summary": "GPT-Live-1.2 in Microsoft Foundry: Smarter, More Steerable Real-Time Voice Microsoft Community Hub",
-      "published_at": "2026-12-18T21:53:22Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
-    },
-    {
-      "category": "Microsoft",
-      "source": "Google News · techcommunity.microsoft.com",
       "title": "Announcing availability of Muse models from Meta in Microsoft Foundry - Microsoft Community Hub",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUnIzZkJBVC0zLV9UWFp3aUxxdGpHTEw5anR0R0lCanVxWExQRVhyTk52LUJzUTZkOGVVMHlnT1Bpb28xSUtlSThqempJSUZFMHFKb3ctdWFXTGVGQmVtOFVkZlFJUzNWT0hBTE90aWZvOHY4ZjlUWjFUMXVFN2Q0NE54eF9wUTF6THZtUmxLQkVGOUhUaDAyVk1fcTROV183dlFoaHFnX1ZrMnlHajFkYWFXakxvX2drV3FxYWZHNnJGM2tRdmRZVlRwNHdQUzdLTzlzb0VsUQ?oc=5",
       "summary": "Announcing availability of Muse models from Meta in Microsoft Foundry Microsoft Community Hub",
       "published_at": "2026-12-18T20:55:15Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
-    },
-    {
-      "category": "Microsoft",
-      "source": "Google News · techcommunity.microsoft.com",
-      "title": "Get ready for per-app camera, microphone, and location controls - Windows IT Pro Blog - Microsoft Community Hub",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObEx2a2RVX3MyV2pOd3ZXeUJwS3hPNmxIZl9ERUtJc0VSLXFzLXZsRUNWSUl3WDhVUnJOX1BsS0w5V05mR0tVUUVlRzVjR1pPNm45bEtOYlYyVTVldzJOeHh6Yk5GYmNlQXJJY3lUdTJuTWRxaTQwZmk0T2pVOTl4WjM0VlVuZnh3NDZGR3RpNGx5SWhwdktBaFl2VTdYNGJkb3hlc0VwZTdCRTlrV29HaElyQUpTX18zOXRQSm1KLTVaS3RfekNSaw?oc=5",
-      "summary": "Get ready for per-app camera, microphone, and location controls - Windows IT Pro Blog Microsoft Community Hub",
-      "published_at": "2026-12-18T01:10:07Z",
       "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -794,6 +770,18 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/31b07726c4c74d72.jpg"
     },
     {
+      "category": "Microsoft",
+      "source": "Google News · techcommunity.microsoft.com",
+      "title": "What’s new in Microsoft Intune – December - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdmt4bTNNT1o3QXg1Q0VRUU90YmlzWkI3R19FaHdHa0R0RFZYLXRZQnhhVG5IN19iOXFhTVoyZEtQOGpBX1NaQ0MtWi1fT0NtcllhT3VVY1g5LUc3blZyLU4wN0RSR052NFJuRG5yczhtdWN3QWNmeXNoSHZrczFPcXMwSHEyQ2QyeUVHUGpNSGpKRm9oUnAwamxJNXBnSWFXa1hvTUd3WGxnc3lFRW5ESlFTSFZ2Ry1yQm5JdlJKcHFLeHRK?oc=5",
+      "summary": "What’s new in Microsoft Intune – December Microsoft Community Hub",
+      "published_at": "2026-12-15T08:00:00Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
+    },
+    {
       "category": "Business Analysis",
       "source": "Google News · iiba.org",
       "title": "Megha Brahmbhatt's Credentials wallet • International Institute of Business Analysis™ | IIBA® - Emeritus",
@@ -816,6 +804,18 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
+    },
+    {
+      "category": "Business Analysis",
+      "source": "Adaptive US",
+      "title": "AI in Business Analysis: A Fad—or Here to Stay?",
+      "url": "https://www.adaptiveus.com/blog/ai-in-business-analysis-fad-or-future/",
+      "summary": "As a member of our wonderful business analysis community, I’ve been fortunate to attend IIBA workshops and explore everything from the profession’s current state to where it may be heading.",
+      "published_at": "2026-12-11T04:59:33Z",
+      "image_url": "https://7768311.fs1.hubspotusercontent-na1.net/hubfs/7768311/chub_backup/Blog%20Hero%20Header.webp",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/31b07726c4c74d72.jpg"
     },
     {
       "category": "Salesforce",
