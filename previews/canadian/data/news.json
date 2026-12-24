@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-24T11:39:10Z",
+  "updated_at": "2026-12-24T18:53:30Z",
   "articles": [
     {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Requesting access to Voyager for your organization | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZGdkYlozOGgwQi1VT0o2dFJTekR0T3R3Zi0ydnh5UjNFSE54ZEYtZHJveXZnczV2aTkyd0s0ZFdnYWo1RzY3NnlNeVZCMHdiOUFrelUybUlSYk90OEhTaV9qRFpsSXkxZHFYYTFjcHNKV2JlSXQ4ZmdtSVdCUDcwRFB6VjZWbkpPT3o3VExKOGFOaUQxS3JRLTBIcw?oc=5",
-      "summary": "Requesting access to Voyager for your organization | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-24T11:26:13Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
+      "category": "Tech",
+      "source": "Ars Technica",
+      "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+      "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+      "summary": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
+      "published_at": "2026-12-24T18:44:38Z",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/oddballs13-1152x648.jpg",
       "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b41c8903590a0cfe.jpg"
     },
     {
       "category": "AI",
@@ -19,11 +19,47 @@
       "title": "Generating sound in ChatGPT and Codex | OpenAI Help Center - OpenAI Help Center",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbFl5UmhNWWNSWWZveXFwN1BfVVBqbkFmSTJTQm1FTnB1Z0ZkeGxjSkNlaktEYm5kNTRXYmlpd2QxU1hpUmEzVE5BWlc4YlEyM3U3NENXd3U3b3NZb0RobTJZYWlteFY3ejJsbXM3aGJYT3pLWmNmbHVzZXRPQ0MwYlJOM1dHQ212YXc?oc=5",
       "summary": "Generating sound in ChatGPT and Codex | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-24T09:53:36Z",
+      "published_at": "2026-12-24T17:24:28Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
+    {
+      "category": "Tech",
+      "source": "Ars Technica",
+      "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
+      "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
+      "summary": "Watching Earth from spacecraft to understand what living planets look like.",
+      "published_at": "2026-12-24T15:00:23Z",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/splash-2-jpg.webp.jpeg",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/265d1ed8fd49278d.jpg"
+    },
+    {
+      "category": "Tech",
+      "source": "Ars Technica",
+      "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
+      "url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
+      "summary": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
+      "published_at": "2026-12-24T13:00:41Z",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/FM-1_Kindle_Surface_EOY_Feature-1152x648.jpg",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/3f205ef31f40f5ce.jpg"
+    },
+    {
+      "category": "Tech",
+      "source": "Ars Technica",
+      "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
+      "url": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
+      "summary": "We're still waiting on 14 of the 20 things we thought might happen in 2026.",
+      "published_at": "2026-12-24T12:00:10Z",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/art2_sm_sep_1-1152x648.jpg",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/8027441014ba70af.jpg"
     },
     {
       "category": "Business Analysis",
@@ -40,9 +76,9 @@
     {
       "category": "AI",
       "source": "Google News · openai.com",
-      "title": "Sound generation in ChatGPT and Codex - OpenAI Developer Community",
+      "title": "Sound generation in ChatGPT and Codex - Announcements - OpenAI Developer Community",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYnFyUzlfcllFZk84MG5uSjRNOXZWNWdmeGJudU9pRnFLaUdlV0FIVW5yU1hSODJDSlpMeWV4TmpIQkZNdEItNFZ4Z0Zvd21BUUxpampaaVFRVktXYmxvMFhFRzhjT214cU5raHl2UHJMTmQ2czBNcFQ5QWNMUTlQWkV3?oc=5",
-      "summary": "Sound generation in ChatGPT and Codex OpenAI Developer Community",
+      "summary": "Sound generation in ChatGPT and Codex - Announcements OpenAI Developer Community",
       "published_at": "2026-12-24T03:31:04Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
@@ -88,7 +124,7 @@
     {
       "category": "Tech",
       "source": "Ars Technica",
-      "title": "In Memoriam: Clint Eastwood",
+      "title": "In Memoriam: Our top 12 Clint Eastwood films",
       "url": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
       "summary": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
       "published_at": "2026-12-23T23:10:59Z",
@@ -96,6 +132,18 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/127b55f12f521eae.jpg"
+    },
+    {
+      "category": "Business Analysis",
+      "source": "Google News · iiba.org",
+      "title": "Czech IIBA Chapter – Všechny Standardizované A4 Šablony - IIBA",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaGxDU1R5OU5wb3NYUzAzMEdLdFZKalRvU3Y2YUMzVEhacEt1WGdJT2stcTNiTVRZR3NHbTFaQnZsa3pEVDZEck5FdzdjZVRDc0Z5Y29BMjZuMzVtRmFrdDJVbkNhR2s4Y2UyTkJuUXJ6dDJUR04wVDM1TVdHcEY3cg?oc=5",
+      "summary": "Czech IIBA Chapter – Všechny Standardizované A4 Šablony IIBA",
+      "published_at": "2026-12-23T22:54:15Z",
+      "image_url": "https://iiba.org/favicon.ico",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
     },
     {
       "category": "Tech",
@@ -115,7 +163,19 @@
       "title": "Using Skydive on Mac and Windows | OpenAI Help Center - OpenAI Help Center",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUUVQMGZXQWFfbnRvalV3NFdudG5wcnd5S0xqcUFRcmZ4OWd6Z2ZSUHVoV3RuZnlHOTJNOXFjYW9BN3dabHJsRldQQzRXd1JKS3dzeGhhLXB4Tm5LZjZRaUI2bnl3bk9qR0U0Y1FaY1hfMlN3dTJkdVQ0LUdPc0ZjbzlaZw?oc=5",
       "summary": "Using Skydive on Mac and Windows | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-23T20:37:05Z",
+      "published_at": "2026-12-23T20:38:45Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "ChatGPT search recommendation, ranking, and personalization - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQXU5YTZQWG1iVmN2UlZkUDd2RkJWZUpjV1hLVlM2SVlGTy1tbDcwMmdkbE9GQndfRjl2YlcyY2VqTnh1RnpjeDNIQXh2akJIaS1ZMXJLU3FCTXBxUlRXbXBOU2ExVmxwLTVjM1NwQ1djVlNUZ1hKS18xZFJtbnFyMFpyekhHenhFLXI2eXkyZElSZkdJTWR4V2V1NkVmRkRYS2F1UA?oc=5",
+      "summary": "ChatGPT search recommendation, ranking, and personalization OpenAI Help Center",
+      "published_at": "2026-12-23T19:47:07Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -124,9 +184,9 @@
     {
       "category": "Tech",
       "source": "Ars Technica",
-      "title": "One of the most intricate planetary missions ever stung by its own complexity",
+      "title": "One of the most intricate planetary missions ever stung by its own complexity - Ars Technica",
       "url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
-      "summary": "BepiColombo's failure to ditch its sunshield could have limited impacts on scientific return.",
+      "summary": "One of the most intricate planetary missions ever stung by its own complexity Ars Technica",
       "published_at": "2026-12-23T19:00:10Z",
       "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Sunshield_integration-1-1152x648-1798050765.jpg",
       "video_url": "",
@@ -228,54 +288,6 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/bc1f8f62d538305a.jpg"
-    },
-    {
-      "category": "Tech",
-      "source": "Ars Technica",
-      "title": "Starship’s triumph in Texas this week is a victory for NASA, too",
-      "url": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
-      "summary": "Starship may be an absurd lunar lander, but NASA needs it to succeed.",
-      "published_at": "2026-12-23T15:34:47Z",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/starship-flight-16-1152x648.jpeg",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/f5e636d81c5dd8d8.jpg"
-    },
-    {
-      "category": "Tech",
-      "source": "Ars Technica",
-      "title": "We found the crypto wallets used to funnel hundreds of millions to Trump and his sons",
-      "url": "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/",
-      "summary": "Artificial intelligence detected patterns across tens of thousands of transactions between dozens of accounts.",
-      "published_at": "2026-12-23T15:30:14Z",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1415215556-1152x648.jpg",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/7f53d98e6311142d.jpg"
-    },
-    {
-      "category": "Tech",
-      "source": "Ars Technica",
-      "title": "Slate starts truck production, says deliveries will start in 2026 - Ars Technica",
-      "url": "https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production/",
-      "summary": "Slate starts truck production, says deliveries will start in 2026 Ars Technica",
-      "published_at": "2026-12-23T14:41:35Z",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/slate-visit-chicago-intro-1152x648.jpg",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/40ade66d9fb94da0.jpg"
-    },
-    {
-      "category": "Tech",
-      "source": "Ars Technica",
-      "title": "Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit",
-      "url": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/",
-      "summary": "Lummi Nation filed case 7 months before law went into effect after telecom damaged remains, cultural resources on ancestral lands.",
-      "published_at": "2026-12-23T12:00:55Z",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Permitting_Bill_Protest_Section106Coaltion-1152x648.jpg",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/f9f66b5b4d5ff48c.jpg"
     },
     {
       "category": "Zoom",
@@ -471,6 +483,18 @@
     },
     {
       "category": "Zoom",
+      "source": "Google News · zoom.com",
+      "title": "Official Zoom Support | Help Center - Zoom",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPaXZ2S0sxUFRITW5SeGd4c3YyWFhXVi1fMzRhR25TbnlwaVJ1SmhKb2p6cU5GQWNjb1ZTVVNyakw0aV80anNWaXRLakR6bmNZMWdYNjNxRlpEQ29PRHNNczJHQXJXNE95VnkzVXVUVmNqZzJIa28wejFRenRMaXFxTzJiVHJQMVhlSzMxV1ZhZUJvRnZOTDVkY3BHLXZ4QmxVVERxb1Ntc1BEMHFuamRPUXFEak5YQkVyUUhtWXRJdWtIby1jOUtYdlV3dFFEaUVLVnh0amZSUjNUOEJNVFk5UXhCTDdUTXpDaFQzYjQxMmRuNk5taHUtMlRWTlB1Nm9z?oc=5",
+      "summary": "Official Zoom Support | Help Center Zoom",
+      "published_at": "2026-12-21T16:17:50Z",
+      "image_url": "https://zoom.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
+    },
+    {
+      "category": "Zoom",
       "source": "Zoom Blog",
       "title": "How to test an AI customer service agent before launch",
       "url": "https://www.zoom.com/en/blog/test-ai-customer-service-agent/",
@@ -542,18 +566,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/31b07726c4c74d72.jpg"
     },
     {
-      "category": "Business Analysis",
-      "source": "Google News · iiba.org",
-      "title": "IIBA® Member • Yazan Saleh Ahmad El-Naji • IIBA Business Analysis Certifications - Emeritus",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aRWxSeDZnaEh3andfOHg0YUZmQ0JreUhfazJxR2U5OTNzZmpLNVY1V2JQQWQ3VWs4bE9OX1Z1cmZobDNfNTZTOXZDcV9rZ2dodVB0TFNQeXhTRmpTcUxUWXYxYmpzQlFiRklWWA?oc=5",
-      "summary": "IIBA® Member • Yazan Saleh Ahmad El-Naji • IIBA Business Analysis Certifications Emeritus",
-      "published_at": "2026-12-20T21:17:07Z",
-      "image_url": "https://iiba.org/favicon.ico",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
-    },
-    {
       "category": "Salesforce",
       "source": "Google News · developer.salesforce.com",
       "title": "VideoClipSpecification - Salesforce Developers",
@@ -578,18 +590,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
     },
     {
-      "category": "Salesforce",
-      "source": "Google News · developer.salesforce.com",
-      "title": "ProspectingAgentDataSource - Salesforce Developers",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRmk2YVIzaFNPNmxfdkhqOG01YzlRMGZsZFpBZk5iTHBfUXlhdENMRXJFS0RIMU00Y3lVdEZ3WUxacG5ocE85VzBERExkamZmWUFuNVlIUC1vVkxjLU1WbFdQdWU5ZEpuQnhtQi1HZjBqeTFPMnJlcUQ3YkVXMldTR2FWWDhJTVdMbXA0cUtsMVJrVHlva1lYZXJXNzQ4N2NITDZVUmRFR1Nqd0kxNEExQ1A2enVPRFZyMmx6YkhXTjMyNkFnQXhtb2FYTmVTOVZUbUE?oc=5",
-      "summary": "ProspectingAgentDataSource Salesforce Developers",
-      "published_at": "2026-12-20T20:06:22Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
-    },
-    {
       "category": "Business Analysis",
       "source": "Google News · iiba.org",
       "title": "Entry Certificate in Business Analysis™ - Emeritus",
@@ -600,18 +600,6 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
-    },
-    {
-      "category": "Zoom",
-      "source": "Google News · zoom.com",
-      "title": "Using the Tableau for Zoom app with Zoom Digital Signage - Zoom",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9WMmFuVVI2QVltWmlrb0h2SXppTThTWktIeXBKbkFYV0pBWTF6UldZN2V2cWtNNFdJbW9YZjRWOXl3UHQya09vNWxWaURTU3lRMDBBWTFzeVk5YkUyNEpteU82V2FwenRuNUlYV04wSU42Ym51VGt4R1k5QWdYZw?oc=5",
-      "summary": "Using the Tableau for Zoom app with Zoom Digital Signage Zoom",
-      "published_at": "2026-12-20T05:46:56Z",
-      "image_url": "https://zoom.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
     },
     {
       "category": "Salesforce",
@@ -650,18 +638,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
     },
     {
-      "category": "Microsoft",
-      "source": "Google News · techcommunity.microsoft.com",
-      "title": "Microsoft Credentials Roundup: December 2026 - Microsoft Community Hub",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOVAtS3ZVMTlwZTZROHVCcWFFT1VybWFES2pmV3RXYi11VU5UdW5ud0xibHpRREFQSzlVSkF4di02TVRyejVwekRaSnpMTmRja0M4RHFTNk1ZX3JEY01NcVg0eFFrRDBjUW83YWw3dnRxY3pNT1pxUEhCci1pbjBmR0wzdTZkamJsMHZDeklhMFlmZVN6akt0R2VsNV83WndqenpVZ3RneFdybjVx?oc=5",
-      "summary": "Microsoft Credentials Roundup: December 2026 Microsoft Community Hub",
-      "published_at": "2026-12-17T17:46:32Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
-    },
-    {
       "category": "Salesforce",
       "source": "Salesforce Developers",
       "title": "Build Complex Apps Faster with Orchestrate (Beta) in Agentforce Vibes",
@@ -672,18 +648,6 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/12e572d91f90787c.jpg"
-    },
-    {
-      "category": "Microsoft",
-      "source": "Google News · techcommunity.microsoft.com",
-      "title": "Reminder: SMTP AUTH Basic Authentication Will Be Disabled by Default Soon - Microsoft Community Hub",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSnkzTVlJNUc2VkdoR2picXY2NnMwQXYyeWVTSnJMRjJHeWJDUWF1TXJfM0xfaWRIWDZUX216aGNYMjlpczVaUnBodXNQcE5YYUJsM08zd2cxbGRmSUpuUjBkZjBSSVFqcGdINWk4UjUwekJpUlJhRzdMbUdrUnByaU5vVl9pdDFuNkotbml6d2RkWGZmYkt4QnkwRXM2TWkxLTc5Q1hIQXlZQkpWT09aMDNQX2h1TmNNUTctZ2lIS3A1TWlJNDRQRC1n?oc=5",
-      "summary": "Reminder: SMTP AUTH Basic Authentication Will Be Disabled by Default Soon Microsoft Community Hub",
-      "published_at": "2026-12-16T21:25:09Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
     },
     {
       "category": "Microsoft",
@@ -708,6 +672,30 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
+    },
+    {
+      "category": "Microsoft",
+      "source": "Google News · techcommunity.microsoft.com",
+      "title": "Reminder: SMTP AUTH Basic Authentication Will Be Disabled by Default Soon - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSnkzTVlJNUc2VkdoR2picXY2NnMwQXYyeWVTSnJMRjJHeWJDUWF1TXJfM0xfaWRIWDZUX216aGNYMjlpczVaUnBodXNQcE5YYUJsM08zd2cxbGRmSUpuUjBkZjBSSVFqcGdINWk4UjUwekJpUlJhRzdMbUdrUnByaU5vVl9pdDFuNkotbml6d2RkWGZmYkt4QnkwRXM2TWkxLTc5Q1hIQXlZQkpWT09aMDNQX2h1TmNNUTctZ2lIS3A1TWlJNDRQRC1n?oc=5",
+      "summary": "Reminder: SMTP AUTH Basic Authentication Will Be Disabled by Default Soon Microsoft Community Hub",
+      "published_at": "2026-12-16T08:00:00Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
+    },
+    {
+      "category": "Microsoft",
+      "source": "Google News · techcommunity.microsoft.com",
+      "title": "Now available: Work IQ context enhancements for agents - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOS3BOejlOT3praW1VZHR0YUVFLUhZT0lwajNEUXlMejJQVnV1X3F2ZnlMSWJlMXJHY2UzMl82T1h6SElfQTdERXoybGZrNmhzVW1DQXp1NmpnRHZZNkduaURNM2Y4WXhhM0lNX0NJNENzUGtMd3N5bVNVaU1WYTJpb3NSbnNFSlBlcDFMRl9MdGJnT3ZVUXhxRDVuTzE1TzNGVnhaTG9WUktZQkV0VGd6NDJabU14Nmd0X2dpUGk4Q3FsRVU?oc=5",
+      "summary": "Now available: Work IQ context enhancements for agents Microsoft Community Hub",
+      "published_at": "2026-12-16T08:00:00Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
     },
     {
       "category": "Salesforce",
@@ -852,6 +840,18 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/20e40b3b1ce53347.jpg"
+    },
+    {
+      "category": "Salesforce",
+      "source": "Google News · developer.salesforce.com",
+      "title": "Apex Reference Guide - Salesforce Developers",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVm9kT2dvT2FWaHhFenRzbTVfVzJtckUzX0QtbExPQ1ZrSHVYQUpWWEVfLWJJdC05djUxd2tjcHRxb095WDlvRktVbE9UUjMyMXRXcWlnOEx4X1Mwc2p1YVhKWnZzdURTSmdTY25acENwT1ZCVnd0X2pnYkdldk1jMU1PRXlON2pMTXVVS2RzODlKYXR1cTJJWENnSy1EYy12LTJIcjA0OWdId0ExUFdncHF3YzQ4UmxqODNGeTloWUotay1WU1Fv?oc=5",
+      "summary": "Apex Reference Guide Salesforce Developers",
+      "published_at": "2026-11-24T23:35:57Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
     },
     {
       "category": "Salesforce",
