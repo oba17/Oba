@@ -1,25 +1,61 @@
 {
-  "updated_at": "2026-12-24T03:25:27Z",
+  "updated_at": "2026-12-24T11:39:10Z",
   "articles": [
     {
       "category": "AI",
-      "source": "OpenAI News",
-      "title": "A Sonnet for Another Machine - OpenAI",
-      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-      "summary": "A Sonnet for Another Machine OpenAI",
-      "published_at": "2026-12-24T02:33:02Z",
-      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/5ruko0SDpbkDiAsQYB0iiu/9c0b3b6b1b53eaf3e156c00574593ecb/option-1-peach-violet-share-a-sonnet-for-another-machine.png?w=1600&h=900&fit=fill",
+      "source": "Google News · openai.com",
+      "title": "Requesting access to Voyager for your organization | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZGdkYlozOGgwQi1VT0o2dFJTekR0T3R3Zi0ydnh5UjNFSE54ZEYtZHJveXZnczV2aTkyd0s0ZFdnYWo1RzY3NnlNeVZCMHdiOUFrelUybUlSYk90OEhTaV9qRFpsSXkxZHFYYTFjcHNKV2JlSXQ4ZmdtSVdCUDcwRFB6VjZWbkpPT3o3VExKOGFOaUQxS3JRLTBIcw?oc=5",
+      "summary": "Requesting access to Voyager for your organization | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-12-24T11:26:13Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
-      "image_kind": "article",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/1cc6b365e0df248f.jpg"
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
       "category": "AI",
       "source": "Google News · openai.com",
-      "title": "Generating sound in ChatGPT and Codex - OpenAI Help Center",
+      "title": "Generating sound in ChatGPT and Codex | OpenAI Help Center - OpenAI Help Center",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbFl5UmhNWWNSWWZveXFwN1BfVVBqbkFmSTJTQm1FTnB1Z0ZkeGxjSkNlaktEYm5kNTRXYmlpd2QxU1hpUmEzVE5BWlc4YlEyM3U3NENXd3U3b3NZb0RobTJZYWlteFY3ejJsbXM3aGJYT3pLWmNmbHVzZXRPQ0MwYlJOM1dHQ212YXc?oc=5",
-      "summary": "Generating sound in ChatGPT and Codex OpenAI Help Center",
-      "published_at": "2026-12-24T00:42:33Z",
+      "summary": "Generating sound in ChatGPT and Codex | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-12-24T09:53:36Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
+    {
+      "category": "Business Analysis",
+      "source": "Adaptive US",
+      "title": "Evaluation Criteria Explained with a Weighted Scoring Example",
+      "url": "https://www.adaptiveus.com/blog/evaluation-criteria/",
+      "summary": "Introduction Most business decisions aren't about whether one solution is good enough. They are about choosing the best of several: which vendor, which design, which delivery approach. Without an agreed way to…",
+      "published_at": "2026-12-24T03:42:26Z",
+      "image_url": "https://7768311.fs1.hubspotusercontent-na1.net/hubfs/7768311/Adaptive_US_Knowledge_Nuggets_Header_TESTING.png",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/81c3d1b21284ee15.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Sound generation in ChatGPT and Codex - OpenAI Developer Community",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYnFyUzlfcllFZk84MG5uSjRNOXZWNWdmeGJudU9pRnFLaUdlV0FIVW5yU1hSODJDSlpMeWV4TmpIQkZNdEItNFZ4Z0Zvd21BUUxpampaaVFRVktXYmxvMFhFRzhjT214cU5raHl2UHJMTmQ2czBNcFQ5QWNMUTlQWkV3?oc=5",
+      "summary": "Sound generation in ChatGPT and Codex OpenAI Developer Community",
+      "published_at": "2026-12-24T03:31:04Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Daughter · Poetry sampler - OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNV3BWQ1NqdzEtaHc1T0ViOVNLbFJ1T1hjWi0zM3VOUkUzMnNRMnRJb1NYZzQ3N052djFDb2ZkM3R4Q0RiTEt5M29hUGVYVkhGZmlma2tCSi0wczVKRUJlZjhKU2M2UTUyWEV4RTVPYTItcFRlTWtQbnB0cTNMZ09Lbm1wVG1UelpvbVI1TnhXYjhQWmFXUjAtbl9SUVU2QlVWVENScQ?oc=5",
+      "summary": "Daughter · Poetry sampler OpenAI",
+      "published_at": "2026-12-24T02:21:13Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -79,19 +115,7 @@
       "title": "Using Skydive on Mac and Windows | OpenAI Help Center - OpenAI Help Center",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUUVQMGZXQWFfbnRvalV3NFdudG5wcnd5S0xqcUFRcmZ4OWd6Z2ZSUHVoV3RuZnlHOTJNOXFjYW9BN3dabHJsRldQQzRXd1JKS3dzeGhhLXB4Tm5LZjZRaUI2bnl3bk9qR0U0Y1FaY1hfMlN3dTJkdVQ0LUdPc0ZjbzlaZw?oc=5",
       "summary": "Using Skydive on Mac and Windows | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-23T20:36:28Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Requesting access to Voyager for your organization | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZGdkYlozOGgwQi1VT0o2dFJTekR0T3R3Zi0ydnh5UjNFSE54ZEYtZHJveXZnczV2aTkyd0s0ZFdnYWo1RzY3NnlNeVZCMHdiOUFrelUybUlSYk90OEhTaV9qRFpsSXkxZHFYYTFjcHNKV2JlSXQ4ZmdtSVdCUDcwRFB6VjZWbkpPT3o3VExKOGFOaUQxS3JRLTBIcw?oc=5",
-      "summary": "Requesting access to Voyager for your organization | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-23T19:48:52Z",
+      "published_at": "2026-12-23T20:37:05Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -100,9 +124,9 @@
     {
       "category": "Tech",
       "source": "Ars Technica",
-      "title": "One of the most intricate planetary missions ever stung by its own complexity - Ars Technica",
+      "title": "One of the most intricate planetary missions ever stung by its own complexity",
       "url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
-      "summary": "One of the most intricate planetary missions ever stung by its own complexity Ars Technica",
+      "summary": "BepiColombo's failure to ditch its sunshield could have limited impacts on scientific return.",
       "published_at": "2026-12-23T19:00:10Z",
       "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Sunshield_integration-1-1152x648-1798050765.jpg",
       "video_url": "",
@@ -112,9 +136,9 @@
     {
       "category": "Tech",
       "source": "Ars Technica",
-      "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+      "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts - Ars Technica",
       "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
-      "summary": "Without good prompts, AI writes too many words too quickly.",
+      "summary": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts Ars Technica",
       "published_at": "2026-12-23T18:30:32Z",
       "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2307262680-1152x648-1798048705.jpg",
       "video_url": "",
@@ -136,9 +160,9 @@
     {
       "category": "Tech",
       "source": "Ars Technica",
-      "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+      "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war” - Ars Technica",
       "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
-      "summary": "Feared China crackdown on rare earths could slow chip production globally.",
+      "summary": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war” Ars Technica",
       "published_at": "2026-12-23T17:22:03Z",
       "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2170149237-1152x648.jpg",
       "video_url": "",
@@ -182,6 +206,18 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/05c0a6ed5fba1126.jpg"
     },
     {
+      "category": "AI",
+      "source": "OpenAI News",
+      "title": "A Sonnet for Another Machine - OpenAI",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "summary": "A Sonnet for Another Machine OpenAI",
+      "published_at": "2026-12-23T16:17:42Z",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/5ruko0SDpbkDiAsQYB0iiu/9c0b3b6b1b53eaf3e156c00574593ecb/option-1-peach-violet-share-a-sonnet-for-another-machine.png?w=1600&h=900&fit=fill",
+      "video_url": "",
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/1cc6b365e0df248f.jpg"
+    },
+    {
       "category": "Tech",
       "source": "Ars Technica",
       "title": "US AI regulations, from principles to (a lack of) actions",
@@ -196,9 +232,9 @@
     {
       "category": "Tech",
       "source": "Ars Technica",
-      "title": "Starship’s triumph in Texas this week is a victory for NASA, too - Ars Technica",
+      "title": "Starship’s triumph in Texas this week is a victory for NASA, too",
       "url": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
-      "summary": "Starship’s triumph in Texas this week is a victory for NASA, too Ars Technica",
+      "summary": "Starship may be an absurd lunar lander, but NASA needs it to succeed.",
       "published_at": "2026-12-23T15:34:47Z",
       "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/starship-flight-16-1152x648.jpeg",
       "video_url": "",
@@ -350,18 +386,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
-      "category": "AI",
-      "source": "OpenAI News",
-      "title": "Opening an OpenAI Office in Canada - OpenAI",
-      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
-      "summary": "Opening an OpenAI Office in Canada OpenAI",
-      "published_at": "2026-12-22T14:32:11Z",
-      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/5ji75NZ735JMfLrwVB0NE6/bad88d6bd802f6ddcbd2ab011268cef3/canada-office-social.png?w=1600&h=900&fit=fill",
-      "video_url": "",
-      "image_kind": "article",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/5b19711634b81f5d.jpg"
-    },
-    {
       "category": "Zoom",
       "source": "Google News · zoom.com",
       "title": "Official Zoom Support | Help Center - Zoom",
@@ -408,18 +432,6 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "OpenAI News",
-      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak - OpenAI",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "summary": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak OpenAI",
-      "published_at": "2026-12-21T20:37:25Z",
-      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/5C62B5WttiYAEpHKVDuw3C/f6a54e387803ef737a81d1465a9a0cbd/gpt-6-2-cyber-open-graph.png?w=1600&h=900&fit=fill",
-      "video_url": "",
-      "image_kind": "article",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b600ba88bd02049c.jpg"
     },
     {
       "category": "Microsoft",
@@ -640,18 +652,6 @@
     {
       "category": "Microsoft",
       "source": "Google News · techcommunity.microsoft.com",
-      "title": "Available today: OpenAI's GPT-6.3 Astra in Microsoft Copilot - Microsoft Community Hub",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOck4wa1pMNnFSQnMwdjdpdmxLTzJaX1RqYXBsdzRjV0RZNm40ZjJJdTFqeGRrcXJlMVNmVmlUaFlTbks1a2I2R0VvU1pIWnJndEdkalNpTHBITnhfXzIwS3ZCS29ac3V2VE1udmFzeFJoeGZIUEhTX1RiYTZuQ2pBalFZcy1HUFdYMVZZdUVmYzFPRVM1R2VpOTVhcElIbnJnajRMeEFLaUJIaXQzcmljWXJ0bjlvZFJicWtBdVBrWnZYTG9HUUFDWU93?oc=5",
-      "summary": "Available today: OpenAI's GPT-6.3 Astra in Microsoft Copilot Microsoft Community Hub",
-      "published_at": "2026-12-18T00:18:58Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
-    },
-    {
-      "category": "Microsoft",
-      "source": "Google News · techcommunity.microsoft.com",
       "title": "Microsoft Credentials Roundup: December 2026 - Microsoft Community Hub",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOVAtS3ZVMTlwZTZROHVCcWFFT1VybWFES2pmV3RXYi11VU5UdW5ud0xibHpRREFQSzlVSkF4di02TVRyejVwekRaSnpMTmRja0M4RHFTNk1ZX3JEY01NcVg0eFFrRDBjUW83YWw3dnRxY3pNT1pxUEhCci1pbjBmR0wzdTZkamJsMHZDeklhMFlmZVN6akt0R2VsNV83WndqenpVZ3RneFdybjVx?oc=5",
       "summary": "Microsoft Credentials Roundup: December 2026 Microsoft Community Hub",
@@ -708,18 +708,6 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
-    },
-    {
-      "category": "Microsoft",
-      "source": "Google News · techcommunity.microsoft.com",
-      "title": "Now available: Work IQ context enhancements for agents - Microsoft Community Hub",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOS3BOejlOT3praW1VZHR0YUVFLUhZT0lwajNEUXlMejJQVnV1X3F2ZnlMSWJlMXJHY2UzMl82T1h6SElfQTdERXoybGZrNmhzVW1DQXp1NmpnRHZZNkduaURNM2Y4WXhhM0lNX0NJNENzUGtMd3N5bVNVaU1WYTJpb3NSbnNFSlBlcDFMRl9MdGJnT3ZVUXhxRDVuTzE1TzNGVnhaTG9WUktZQkV0VGd6NDJabU14Nmd0X2dpUGk4Q3FsRVU?oc=5",
-      "summary": "Now available: Work IQ context enhancements for agents Microsoft Community Hub",
-      "published_at": "2026-12-16T08:00:00Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
     },
     {
       "category": "Salesforce",
@@ -782,6 +770,30 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/31b07726c4c74d72.jpg"
     },
     {
+      "category": "Microsoft",
+      "source": "Google News · techcommunity.microsoft.com",
+      "title": "What’s new in Microsoft Intune – December - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdmt4bTNNT1o3QXg1Q0VRUU90YmlzWkI3R19FaHdHa0R0RFZYLXRZQnhhVG5IN19iOXFhTVoyZEtQOGpBX1NaQ0MtWi1fT0NtcllhT3VVY1g5LUc3blZyLU4wN0RSR052NFJuRG5yczhtdWN3QWNmeXNoSHZrczFPcXMwSHEyQ2QyeUVHUGpNSGpKRm9oUnAwamxJNXBnSWFXa1hvTUd3WGxnc3lFRW5ESlFTSFZ2Ry1yQm5JdlJKcHFLeHRK?oc=5",
+      "summary": "What’s new in Microsoft Intune – December Microsoft Community Hub",
+      "published_at": "2026-12-15T08:00:00Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
+    },
+    {
+      "category": "Microsoft",
+      "source": "Google News · techcommunity.microsoft.com",
+      "title": "Extend agentic security into your workflows with the new Microsoft Perception MCP server - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQblFzdGFfR2hQbDdRVHN2Vjk4c25wVk9lcVh3MnFhZEhaUUtwVThaY0k1bTBWc3dENlNZMno4bWRFTFE5LXVPZENqX0NITkQwaFNMZEpuRVB0d19Id0ZjSlM5VTgzWF9XMm54TTZ4aWVqMzdBSk8tTmhuQ2x5UFlndXF4TnNvSVlYcnlHQVZONk9HdDBMVmRaTEpvMEZpT2xOSF9fcnM4YXFWelFMd1FmVW9XMXZpc0dUbm10VzNkYm5UQWdGUEtzMVVkTlZqM09VRm5oS090amlmNnA5OGc?oc=5",
+      "summary": "Extend agentic security into your workflows with the new Microsoft Perception MCP server Microsoft Community Hub",
+      "published_at": "2026-12-15T08:00:00Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
+    },
+    {
       "category": "Business Analysis",
       "source": "Google News · iiba.org",
       "title": "IIBA-Phoenix Chapter 20th Anniversary Gala - IIBA-Phoenix",
@@ -804,18 +816,6 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
-    },
-    {
-      "category": "Business Analysis",
-      "source": "Adaptive US",
-      "title": "AI in Business Analysis: A Fad—or Here to Stay?",
-      "url": "https://www.adaptiveus.com/blog/ai-in-business-analysis-fad-or-future/",
-      "summary": "As a member of our wonderful business analysis community, I’ve been fortunate to attend IIBA workshops and explore everything from the profession’s current state to where it may be heading.",
-      "published_at": "2026-12-11T04:59:33Z",
-      "image_url": "https://7768311.fs1.hubspotusercontent-na1.net/hubfs/7768311/chub_backup/Blog%20Hero%20Header.webp",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/31b07726c4c74d72.jpg"
     },
     {
       "category": "Salesforce",
