@@ -1,17 +1,89 @@
 {
-  "updated_at": "2026-12-23T23:10:37Z",
+  "updated_at": "2026-12-24T03:25:27Z",
   "articles": [
+    {
+      "category": "AI",
+      "source": "OpenAI News",
+      "title": "A Sonnet for Another Machine - OpenAI",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "summary": "A Sonnet for Another Machine OpenAI",
+      "published_at": "2026-12-24T02:33:02Z",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/5ruko0SDpbkDiAsQYB0iiu/9c0b3b6b1b53eaf3e156c00574593ecb/option-1-peach-violet-share-a-sonnet-for-another-machine.png?w=1600&h=900&fit=fill",
+      "video_url": "",
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/1cc6b365e0df248f.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Generating sound in ChatGPT and Codex - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbFl5UmhNWWNSWWZveXFwN1BfVVBqbkFmSTJTQm1FTnB1Z0ZkeGxjSkNlaktEYm5kNTRXYmlpd2QxU1hpUmEzVE5BWlc4YlEyM3U3NENXd3U3b3NZb0RobTJZYWlteFY3ejJsbXM3aGJYT3pLWmNmbHVzZXRPQ0MwYlJOM1dHQ212YXc?oc=5",
+      "summary": "Generating sound in ChatGPT and Codex OpenAI Help Center",
+      "published_at": "2026-12-24T00:42:33Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Sound System Card - OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1nNGZNeVBzTThidVRENG9WTndYQlV5eUZHVlJjbHdOQlZnS1dsUkk5MUpRTzk5WUc0dlJFdWJJMURpY2o4QzluX200NFYtM1dLUGY4?oc=5",
+      "summary": "Sound System Card OpenAI",
+      "published_at": "2026-12-24T00:36:46Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "OpenAI Bug Bounty programs - OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBvRlpKQkZuVE1qcEQzYllxMVdUcWVMUVJrSnRtOUZfM2l6U0wyMkhHUGEteDQxZ1RIM2V5bGZnQm9qTlJN?oc=5",
+      "summary": "OpenAI Bug Bounty programs OpenAI",
+      "published_at": "2026-12-24T00:05:16Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
     {
       "category": "Tech",
       "source": "Ars Technica",
-      "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+      "title": "In Memoriam: Clint Eastwood",
+      "url": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
+      "summary": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
+      "published_at": "2026-12-23T23:10:59Z",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/eastwoodTOP-1152x601.jpg",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/127b55f12f521eae.jpg"
+    },
+    {
+      "category": "Tech",
+      "source": "Ars Technica",
+      "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine - Ars Technica",
       "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
-      "summary": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
+      "summary": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine Ars Technica",
       "published_at": "2026-12-23T21:00:50Z",
       "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2025/11/spacex-starshield-1152x648-1763068255.jpg",
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/1e4cbc3b5e3edd9d.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Using Skydive on Mac and Windows | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUUVQMGZXQWFfbnRvalV3NFdudG5wcnd5S0xqcUFRcmZ4OWd6Z2ZSUHVoV3RuZnlHOTJNOXFjYW9BN3dabHJsRldQQzRXd1JKS3dzeGhhLXB4Tm5LZjZRaUI2bnl3bk9qR0U0Y1FaY1hfMlN3dTJkdVQ0LUdPc0ZjbzlaZw?oc=5",
+      "summary": "Using Skydive on Mac and Windows | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-12-23T20:36:28Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
       "category": "AI",
@@ -28,9 +100,9 @@
     {
       "category": "Tech",
       "source": "Ars Technica",
-      "title": "One of the most intricate planetary missions ever stung by its own complexity",
+      "title": "One of the most intricate planetary missions ever stung by its own complexity - Ars Technica",
       "url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
-      "summary": "BepiColombo's failure to ditch its sunshield could have limited impacts on scientific return.",
+      "summary": "One of the most intricate planetary missions ever stung by its own complexity Ars Technica",
       "published_at": "2026-12-23T19:00:10Z",
       "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Sunshield_integration-1-1152x648-1798050765.jpg",
       "video_url": "",
@@ -40,9 +112,9 @@
     {
       "category": "Tech",
       "source": "Ars Technica",
-      "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts - Ars Technica",
+      "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
       "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
-      "summary": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts Ars Technica",
+      "summary": "Without good prompts, AI writes too many words too quickly.",
       "published_at": "2026-12-23T18:30:32Z",
       "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2307262680-1152x648-1798048705.jpg",
       "video_url": "",
@@ -124,9 +196,9 @@
     {
       "category": "Tech",
       "source": "Ars Technica",
-      "title": "Starship’s triumph in Texas this week is a victory for NASA, too",
+      "title": "Starship’s triumph in Texas this week is a victory for NASA, too - Ars Technica",
       "url": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
-      "summary": "Starship may be an absurd lunar lander, but NASA needs it to succeed.",
+      "summary": "Starship’s triumph in Texas this week is a victory for NASA, too Ars Technica",
       "published_at": "2026-12-23T15:34:47Z",
       "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/starship-flight-16-1152x648.jpeg",
       "video_url": "",
@@ -168,30 +240,6 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/f9f66b5b4d5ff48c.jpg"
-    },
-    {
-      "category": "Tech",
-      "source": "Ars Technica",
-      "title": "Ars Technica’s top video games of 2026 - Ars Technica",
-      "url": "https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026/",
-      "summary": "Ars Technica’s top video games of 2026 Ars Technica",
-      "published_at": "2026-12-23T12:00:48Z",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-games-2026-1152x648.jpg",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/6c3df98935cac267.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Using Skydive on Mac and Windows | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUUVQMGZXQWFfbnRvalV3NFdudG5wcnd5S0xqcUFRcmZ4OWd6Z2ZSUHVoV3RuZnlHOTJNOXFjYW9BN3dabHJsRldQQzRXd1JKS3dzeGhhLXB4Tm5LZjZRaUI2bnl3bk9qR0U0Y1FaY1hfMlN3dTJkdVQ0LUdPc0ZjbzlaZw?oc=5",
-      "summary": "Using Skydive on Mac and Windows | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-23T01:35:34Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
       "category": "Zoom",
@@ -314,18 +362,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/5b19711634b81f5d.jpg"
     },
     {
-      "category": "Business Analysis",
-      "source": "Google News · iiba.org",
-      "title": "Certified Business Analysis Professional™ • LOUIS AZEGBA • IIBA Business Analysis Certifications - Emeritus",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1EVjVVWkh0YXZiNnpnbzNXdW5uX1drZWFIcmdPeVRMVTlKSmZYV1FkNTB4d2dVOW5rYjdYbGNTZzhOSzByNlduY0dweHRDQ0laQWtKTGVGRU9fSkdqNUN3VDJxWWRFY0VBY2Jqcw?oc=5",
-      "summary": "Certified Business Analysis Professional™ • LOUIS AZEGBA • IIBA Business Analysis Certifications Emeritus",
-      "published_at": "2026-12-22T10:19:31Z",
-      "image_url": "https://iiba.org/favicon.ico",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
-    },
-    {
       "category": "Zoom",
       "source": "Google News · zoom.com",
       "title": "Official Zoom Support | Help Center - Zoom",
@@ -348,6 +384,18 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
+    },
+    {
+      "category": "Microsoft",
+      "source": "Google News · techcommunity.microsoft.com",
+      "title": "Holiday how-to, Part 2: Swap your VPN for Zero Trust access with Microsoft Entra Suite - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPVFg5UWFNTi1HZHNrNnc2VkVhRnBqMlk5YlRtVHk0UF9CN1ctZl9HXzBHTVJqbnpkbW9MLWVfOHVGX0NXdTlkdTZBclRRNnpnNXZIVF9nM2FLM0hxeENUM1IwbVNjZXowUVNMMWJ1cGhhcExyeTBpVHNGdjZFbkhIODlWc1FoOE9QZ0pDYVpBdTBkcllMVUVjdTNVN0NsUl9OMzhUWXZDbHo4bG5rNGxtYnJMT3BkMEotLUhzd1YwSi1PdTZGVE5UaG84ejJEMDVERW5TT0pXN2lJaE44eUdFVGFDVEk?oc=5",
+      "summary": "Holiday how-to, Part 2: Swap your VPN for Zero Trust access with Microsoft Entra Suite Microsoft Community Hub",
+      "published_at": "2026-12-21T23:40:10Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
     },
     {
       "category": "Zoom",
@@ -386,16 +434,16 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
     },
     {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "OpenAI Voyager interest form for enterprise teams - OpenAI",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE83dmwwUmU1R0I2QjhsYXFVcnhRUjNwX1ZUNFhXUU9oNTRnQnlqZGc0YkY2bi1IaWJLclZCNmNKajFaVFdMUzdn?oc=5",
-      "summary": "OpenAI Voyager interest form for enterprise teams OpenAI",
-      "published_at": "2026-12-21T17:12:35Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
+      "category": "Business Analysis",
+      "source": "Google News · iiba.org",
+      "title": "Certified Business Analysis Professional™ • Quynh Anh Doan • IIBA Business Analysis Certifications - Emeritus",
+      "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPQU1pSWdSTU9sMktmTHdFbV9CeTNzakdJRHJSQWI1ak5GMWJGd3lzVVJTdnVsQnhLenc2b1hrelkzUENMd3VCVDY1X1FkMVFqalpRSVFxRjd5TU9NXzZ5SzlRVnZZNjNuU1RjdTAxX05PWl9hc1ZCQXhzM3lBSkxtM2JLZjM0dUNJdVlOcVJ1b2p6MWxIVVh6TEtIUDR0Qzd3M0NVclctclFuMTNlZ0JoN3JBNjFiYmdLRGpVekxMbkFBc1hoQTBhSlJjMHVibkUzMUxGbDhnLUtMaWpZeDVOc0pwOWlqRjI1Q0FONVVZNFliSkMzRENJQVVBMFpsdE1LUFhuMm1nUzVsNWkzZDNGRU5hRW1NRVBfd0dnM0lRZHNtOW9GYTR5WTBNV3l6NHRGTnBrZE5TaHRHWWFLalJPMS16d1NRUzdfN1RMWUYtZEk?oc=5",
+      "summary": "Certified Business Analysis Professional™ • Quynh Anh Doan • IIBA Business Analysis Certifications Emeritus",
+      "published_at": "2026-12-21T17:34:55Z",
+      "image_url": "https://iiba.org/favicon.ico",
       "video_url": "",
       "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
     },
     {
       "category": "Zoom",
@@ -420,42 +468,6 @@
       "video_url": "",
       "image_kind": "article",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/05c0a6ed5fba1126.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Introducing OpenAI Voyager and GPT-Ada - Announcements - OpenAI",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVGdpX1E4bFBTWi1KWEtpX2ZWSHJrTGNVZDJYZ1BHYUxQSUIzaTFKeTcycmtBVjVPdWV0b204eDVqZ0xsTFhQbGVkTnY4WkpRSmNOQWI4MTgzd2ZEbEVnamVvV3A3eVpacDZwWlUzdmdLN3dtd0ZKbUJ0SXJXcy0wT1V6OA?oc=5",
-      "summary": "Introducing OpenAI Voyager and GPT-Ada - Announcements OpenAI",
-      "published_at": "2026-12-21T15:39:40Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Addendum to GPT-6.3 Astra System Card: GPT-Ada - OpenAI",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBiSlNxbkwySmFRcEt4VGZheWlTR3cxMUg2aDR3YTItVk5VSmlMbndpNmZGMDdySktDUFJSblFVWXFhbmw3WU5sSzVSM0g1YVV1Uy1fbWln?oc=5",
-      "summary": "Addendum to GPT-6.3 Astra System Card: GPT-Ada OpenAI",
-      "published_at": "2026-12-21T14:04:35Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "OpenAI News",
-      "title": "Introducing OpenAI Voyager",
-      "url": "https://openai.com/index/voyager",
-      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-      "published_at": "2026-12-21T14:00:00Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
       "category": "Zoom",
@@ -566,18 +578,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
     },
     {
-      "category": "Zoom",
-      "source": "Google News · zoom.com",
-      "title": "unresponsive chat button - Zoom Community",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5XZUZxUWVud3hCdVpFVUhlal9YeFd4dWtvSC1KbUJsaUV3Wk1aOGxxZ0RraVlFaDl0MkdBc3ZiQlJWUm9FbW9fTGMxM2xBRHlodEZhQVNRMDBvYzNwNGJsV3IwWl9Nbm02ZHlnWEpHRkJzUQ?oc=5",
-      "summary": "unresponsive chat button Zoom Community",
-      "published_at": "2026-12-20T14:13:47Z",
-      "image_url": "https://zoom.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
-    },
-    {
       "category": "Business Analysis",
       "source": "Google News · iiba.org",
       "title": "Entry Certificate in Business Analysis™ - Emeritus",
@@ -588,6 +588,18 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
+    },
+    {
+      "category": "Zoom",
+      "source": "Google News · zoom.com",
+      "title": "Using the Tableau for Zoom app with Zoom Digital Signage - Zoom",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9WMmFuVVI2QVltWmlrb0h2SXppTThTWktIeXBKbkFYV0pBWTF6UldZN2V2cWtNNFdJbW9YZjRWOXl3UHQya09vNWxWaURTU3lRMDBBWTFzeVk5YkUyNEpteU82V2FwenRuNUlYV04wSU42Ym51VGt4R1k5QWdYZw?oc=5",
+      "summary": "Using the Tableau for Zoom app with Zoom Digital Signage Zoom",
+      "published_at": "2026-12-20T05:46:56Z",
+      "image_url": "https://zoom.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
     },
     {
       "category": "Salesforce",
@@ -770,30 +782,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/31b07726c4c74d72.jpg"
     },
     {
-      "category": "Microsoft",
-      "source": "Google News · techcommunity.microsoft.com",
-      "title": "What’s new in Microsoft Intune – December - Microsoft Community Hub",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdmt4bTNNT1o3QXg1Q0VRUU90YmlzWkI3R19FaHdHa0R0RFZYLXRZQnhhVG5IN19iOXFhTVoyZEtQOGpBX1NaQ0MtWi1fT0NtcllhT3VVY1g5LUc3blZyLU4wN0RSR052NFJuRG5yczhtdWN3QWNmeXNoSHZrczFPcXMwSHEyQ2QyeUVHUGpNSGpKRm9oUnAwamxJNXBnSWFXa1hvTUd3WGxnc3lFRW5ESlFTSFZ2Ry1yQm5JdlJKcHFLeHRK?oc=5",
-      "summary": "What’s new in Microsoft Intune – December Microsoft Community Hub",
-      "published_at": "2026-12-15T08:00:00Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
-    },
-    {
-      "category": "Business Analysis",
-      "source": "Google News · iiba.org",
-      "title": "Megha Brahmbhatt's Credentials wallet • International Institute of Business Analysis™ | IIBA® - Emeritus",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE03Nl81aHJCOEZySW5LWmUyTHRpQ3lNRWprc21SLWZMVjZmYkpsclN1b1VqVzFROHZqa2taaHZMeGJGU3ZQT3EzS0hDNXBSQXBqa1BTMjlGQjJ2ZGhjaGpEQVZJVVA?oc=5",
-      "summary": "Megha Brahmbhatt's Credentials wallet • International Institute of Business Analysis™ | IIBA® Emeritus",
-      "published_at": "2026-12-14T08:00:00Z",
-      "image_url": "https://iiba.org/favicon.ico",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
-    },
-    {
       "category": "Business Analysis",
       "source": "Google News · iiba.org",
       "title": "IIBA-Phoenix Chapter 20th Anniversary Gala - IIBA-Phoenix",
@@ -816,6 +804,18 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
+    },
+    {
+      "category": "Business Analysis",
+      "source": "Adaptive US",
+      "title": "AI in Business Analysis: A Fad—or Here to Stay?",
+      "url": "https://www.adaptiveus.com/blog/ai-in-business-analysis-fad-or-future/",
+      "summary": "As a member of our wonderful business analysis community, I’ve been fortunate to attend IIBA workshops and explore everything from the profession’s current state to where it may be heading.",
+      "published_at": "2026-12-11T04:59:33Z",
+      "image_url": "https://7768311.fs1.hubspotusercontent-na1.net/hubfs/7768311/chub_backup/Blog%20Hero%20Header.webp",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/31b07726c4c74d72.jpg"
     },
     {
       "category": "Salesforce",
