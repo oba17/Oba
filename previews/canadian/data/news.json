@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-25T14:51:28Z",
+  "updated_at": "2026-12-25T20:37:36Z",
   "articles": [
     {
       "category": "AI",
       "source": "Google News · openai.com",
-      "title": "Generating sound in ChatGPT and Codex | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbFl5UmhNWWNSWWZveXFwN1BfVVBqbkFmSTJTQm1FTnB1Z0ZkeGxjSkNlaktEYm5kNTRXYmlpd2QxU1hpUmEzVE5BWlc4YlEyM3U3NENXd3U3b3NZb0RobTJZYWlteFY3ejJsbXM3aGJYT3pLWmNmbHVzZXRPQ0MwYlJOM1dHQ212YXc?oc=5",
-      "summary": "Generating sound in ChatGPT and Codex | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-25T13:12:24Z",
+      "title": "Using Skydive on Mac and Windows | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUUVQMGZXQWFfbnRvalV3NFdudG5wcnd5S0xqcUFRcmZ4OWd6Z2ZSUHVoV3RuZnlHOTJNOXFjYW9BN3dabHJsRldQQzRXd1JKS3dzeGhhLXB4Tm5LZjZRaUI2bnl3bk9qR0U0Y1FaY1hfMlN3dTJkdVQ0LUdPc0ZjbzlaZw?oc=5",
+      "summary": "Using Skydive on Mac and Windows | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-12-25T18:27:20Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -19,7 +19,7 @@
       "title": "ChatGPT search recommendation, ranking, and personalization | OpenAI Help Center - OpenAI Help Center",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQXU5YTZQWG1iVmN2UlZkUDd2RkJWZUpjV1hLVlM2SVlGTy1tbDcwMmdkbE9GQndfRjl2YlcyY2VqTnh1RnpjeDNIQXh2akJIaS1ZMXJLU3FCTXBxUlRXbXBOU2ExVmxwLTVjM1NwQ1djVlNUZ1hKS18xZFJtbnFyMFpyekhHenhFLXI2eXkyZElSZkdJTWR4V2V1NkVmRkRYS2F1UA?oc=5",
       "summary": "ChatGPT search recommendation, ranking, and personalization | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-25T12:03:24Z",
+      "published_at": "2026-12-25T18:01:58Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -50,16 +50,28 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
     },
     {
-      "category": "Business Analysis",
-      "source": "Google News · iiba.org",
-      "title": "The Strategic Change Agent: Human Intelligence in an AI World - IIBA South Africa",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQM2M3R1h0YTNHT3dyenVNVFdGejZjZnBjSlhpd21EMlFnbkZYVGdFSzltTnhmRUxMZkVzbmFYX0FFOUZISVVuaUtNYTFPVTlaYlRpOG44N2xHS3M1NzY2eUlVYlBXbWVQci1CU0RVTC1rSGZVaTlKUll1WjNLd2c0cUtWWjI2RkxFWm5LOFFPQ0xSdE55NS1KRTdFOW5zVmphUk40?oc=5",
-      "summary": "The Strategic Change Agent: Human Intelligence in an AI World IIBA South Africa",
-      "published_at": "2026-12-25T02:23:46Z",
-      "image_url": "https://iiba.org/favicon.ico",
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Usage limit problem in ChatGPT (Plus) - OpenAI Developer Community",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1PeHRkaFJaNXgxNjF4b0dDdjFOdS10MnZJOHBUUDZFLWZsSHhYRTBqR1g4OHM3T1ZaOWdaT1hmN2pDdk44cGJEUmRoaWhsMjdNcHdMdVlsbkM4MU5EV0UwWHpLTTVwaS1OdWo3eHd3MmgwSXpTNWN0ekxWZ2UzSEk?oc=5",
+      "summary": "Usage limit problem in ChatGPT (Plus) OpenAI Developer Community",
+      "published_at": "2026-12-25T06:28:31Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Generating sound in ChatGPT and Codex | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbFl5UmhNWWNSWWZveXFwN1BfVVBqbkFmSTJTQm1FTnB1Z0ZkeGxjSkNlaktEYm5kNTRXYmlpd2QxU1hpUmEzVE5BWlc4YlEyM3U3NENXd3U3b3NZb0RobTJZYWlteFY3ejJsbXM3aGJYT3pLWmNmbHVzZXRPQ0MwYlJOM1dHQ212YXc?oc=5",
+      "summary": "Generating sound in ChatGPT and Codex | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-12-25T01:26:17Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
       "category": "Tech",
@@ -98,18 +110,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/3f205ef31f40f5ce.jpg"
     },
     {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Using Skydive on Mac and Windows | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUUVQMGZXQWFfbnRvalV3NFdudG5wcnd5S0xqcUFRcmZ4OWd6Z2ZSUHVoV3RuZnlHOTJNOXFjYW9BN3dabHJsRldQQzRXd1JKS3dzeGhhLXB4Tm5LZjZRaUI2bnl3bk9qR0U0Y1FaY1hfMlN3dTJkdVQ0LUdPc0ZjbzlaZw?oc=5",
-      "summary": "Using Skydive on Mac and Windows | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-24T12:41:31Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
-    },
-    {
       "category": "Tech",
       "source": "Ars Technica",
       "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
@@ -120,18 +120,6 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/8027441014ba70af.jpg"
-    },
-    {
-      "category": "Zoom",
-      "source": "Google News · zoom.com",
-      "title": "Official Zoom Support | Help Center - Zoom",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQeElwOGNzZEJYOE9DamV2bkRiaFFDaTJjSGEwZWtDWmhkd2RXVmNJNlAyYkNic1RZQ1FBTTcyekpxWWVzNTFuSkVNN2hyV0E2NGQ3bzU2Qzh5OVlQdnB6cnJyLTlqc0dxU1FJVG9tdFl6V01ORnpUN1B2YkRla0VJVWppRGRFLVo2clc2VE9QUE9zWDJ2ZnBtQ0hzdmhQdC1CdVo0eFBjYUhsX1hSQWtCMVVvRHpnOEZPXzVFN0VYOEtiRGs4VHFqZXNmYVp6Y3h3MTJUZDQ5Qnc1bm1Od2kxR1p0Q3FLQUNqeXliTTJBWml1bjNfZ0t0QXpHUUJHYmZ3?oc=5",
-      "summary": "Official Zoom Support | Help Center Zoom",
-      "published_at": "2026-12-24T10:12:19Z",
-      "image_url": "https://zoom.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
     },
     {
       "category": "Zoom",
@@ -220,10 +208,10 @@
     {
       "category": "Zoom",
       "source": "Google News · zoom.com",
-      "title": "Zoom 52310095527 - Zoom",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQUpBa3ZpMkR0cHB0ZzdfQTdRUlZYckhhSlZuT2daVEVhakFrQmFWcjROZG1nNDkzbVpHNHRsZWJZd18tY19LeUx1UHI2Q05UY1UtRUdmaTY3TUFKMnJjVS1qSGxOeWE0WlBRbW1weUtZMlF1azVLOFJfeTk5OVBFS1BQR1NTOHc?oc=5",
-      "summary": "Zoom 52310095527 Zoom",
-      "published_at": "2026-12-23T22:39:17Z",
+      "title": "Official Zoom Support | Help Center - Zoom",
+      "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxPVVZqY1FvVXhrZmE1c3BFcHg5eXZCdU1YZG5oTEt5SERXX0g1U2s0NVV5V3JjaWFEbGVDQmcyOUZodlZib1JKdVZjekoycElFNFFuNEJWR3UxMmViajJFLVFBYjU1TXgwVEJJUkJuWG8teU45QzRHcnNLTGh2SHlhLXMtX1pETE1VaHdncHBKdTJPb3RzNVNvOEdpQ2tUSXZLSFctVnFyaUhNa0d6eFI0OWM0eG0zZFhIOU1DRTl4bWJGTXJvc0ZQSlpyYnpUcjQ5OVVQV0xkYUtWTFIzc2xocEwtSWN2aUp2WDBKTVJkOVZ6Qk5qNmFtT2JhUmdRRlhOYjdFOV9sNDVXS1NuVnpWZERvSFRtWERKMUhya0FLQi1TWi1pRFFBVmJ6MGwwN1F2STdSQ1BNc2IxQm5XdTV5NnBOcHBlYmVFOUZlWlJTZnJ5elJudFE?oc=5",
+      "summary": "Official Zoom Support | Help Center Zoom",
+      "published_at": "2026-12-23T22:09:37Z",
       "image_url": "https://zoom.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -268,9 +256,9 @@
     {
       "category": "Tech",
       "source": "Ars Technica",
-      "title": "Hundreds of papers include randomly generated data",
+      "title": "Hundreds of papers include randomly generated data - Ars Technica",
       "url": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
-      "summary": "Only a subset of cases present the random data as genuine, though.",
+      "summary": "Hundreds of papers include randomly generated data Ars Technica",
       "published_at": "2026-12-23T17:50:51Z",
       "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2243365827-1152x648.jpg",
       "video_url": "",
@@ -446,18 +434,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
-      "category": "AI",
-      "source": "OpenAI News",
-      "title": "Opening an OpenAI Office in Canada - OpenAI",
-      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
-      "summary": "Opening an OpenAI Office in Canada OpenAI",
-      "published_at": "2026-12-22T14:32:11Z",
-      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/5ji75NZ735JMfLrwVB0NE6/bad88d6bd802f6ddcbd2ab011268cef3/canada-office-social.png?w=1600&h=900&fit=fill",
-      "video_url": "",
-      "image_kind": "article",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/5b19711634b81f5d.jpg"
-    },
-    {
       "category": "Salesforce",
       "source": "Salesforce Developers",
       "title": "「今朝のサマリーを教えて」のひとことで朝の商談準備を自動化：Claude Code から Salesforce・Agentforce・Slack を MCP でつなぐ",
@@ -480,18 +456,6 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
-    },
-    {
-      "category": "Zoom",
-      "source": "Google News · zoom.com",
-      "title": "Official Zoom Support | Help Center - Zoom",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOWGNDZjloeG5iUll0TUg2c1ZRc2tEODlIMXhwUWdseFFYbUZjR3dMUU5tWWpOLWxWVjI2TGd4ZGxEdmREd2VnaHlTV19IRkkweF9uNTJmVDFOODRsbVBwY1pzQ2hEaHZyOTd5cG52U1V6VExDWG83akhPUUhWMUJzQkdUNjNwSDI5YVFqZnp6aE5JQ0o0WlFoYTRzdFBaZUctOWJ3aFJidEpnWDItVU1GRUJvcGpaQkR1WmdyNlV2RmFuNDFhdXdwREpjUXZTQXVxaWY4V19pc2QyTWRzR2lMdXZIUXJMQnhBOFF5TlNaeE0?oc=5",
-      "summary": "Official Zoom Support | Help Center Zoom",
-      "published_at": "2026-12-22T01:38:04Z",
-      "image_url": "https://zoom.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
     },
     {
       "category": "Zoom",
@@ -542,6 +506,18 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
     },
     {
+      "category": "Zoom",
+      "source": "Zoom Blog",
+      "title": "How to test an AI customer service agent before launch",
+      "url": "https://www.zoom.com/en/blog/test-ai-customer-service-agent/",
+      "summary": "Test an AI customer service agent before launch with simulated voice and chat conversations, clear pass criteria, quality scores, and regression checks.",
+      "published_at": "2026-12-21T16:16:24Z",
+      "image_url": "https://media.zoom.com/images/assets/social-card.jpg/Zz0xNjhhMGZhZWZhNGUxMWVkYTk3Mjk2NmU4NWE0ZDk2ZA==",
+      "video_url": "",
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/05c0a6ed5fba1126.jpg"
+    },
+    {
       "category": "Business Analysis",
       "source": "Google News · iiba.org",
       "title": "IIBA® Member • Timothy Wentworth • IIBA Business Analysis Certifications - Emeritus",
@@ -568,30 +544,6 @@
     {
       "category": "Salesforce",
       "source": "Google News · developer.salesforce.com",
-      "title": "VideoClipSpecification - Salesforce Developers",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWE12OXdDV3NnNDBPYW9tWERxcURKemthTjEwbllRYXdWRkZTYXZ6WktrNWJBcmN3aVpoRlBZZ2ZLcC1yZS16ZW9YTF91dm56elVScEpxRERMMVFoMGs3VDZnWW1yWmZJWjFFVS1IME1odkY1dnJxMzIwaDAzN2pnVGZpOGpRRU9XamVMWVZ0Y05tWE9YdGZnOVBueHhjejU0cnNhS19tTGZZZEh2ZnUxQkl3S0FOU1NhSzByZzBJZVhuQ2RNWVhuSmpXanE?oc=5",
-      "summary": "VideoClipSpecification Salesforce Developers",
-      "published_at": "2026-12-20T20:44:53Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
-    },
-    {
-      "category": "Salesforce",
-      "source": "Google News · developer.salesforce.com",
-      "title": "OppSalesMethodologyItem - Salesforce Developers",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOVm5xTWdNa2RvaEZyU01fQ18zbUh2VGpJUEtBa0tQbkZ6U1FBV29PWE1FOWpLVGJ0SklmdnVTSGdFQ29QaTRLUzQyN0RVWUR5RXh4OGduZkFYVTRucDlkLWtpLWFrekcxN1lUYWFNTi02TWtpYTVHdmlVb2xoQUxMYkJfRUxlWEFSQllHM1lCVVZtOGtCcklyM09DUzh4c1lYeEdLUDg5Q3JMVmprbmlTRU5lUE84VXJKcTc1bUdXY09xNFNwU3F0Y3gtMTRoUQ?oc=5",
-      "summary": "OppSalesMethodologyItem Salesforce Developers",
-      "published_at": "2026-12-20T20:10:40Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
-    },
-    {
-      "category": "Salesforce",
-      "source": "Google News · developer.salesforce.com",
       "title": "ProspectingAgentDataSource - Salesforce Developers",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRmk2YVIzaFNPNmxfdkhqOG01YzlRMGZsZFpBZk5iTHBfUXlhdENMRXJFS0RIMU00Y3lVdEZ3WUxacG5ocE85VzBERExkamZmWUFuNVlIUC1vVkxjLU1WbFdQdWU5ZEpuQnhtQi1HZjBqeTFPMnJlcUQ3YkVXMldTR2FWWDhJTVdMbXA0cUtsMVJrVHlva1lYZXJXNzQ4N2NITDZVUmRFR1Nqd0kxNEExQ1A2enVPRFZyMmx6YkhXTjMyNkFnQXhtb2FYTmVTOVZUbUE?oc=5",
       "summary": "ProspectingAgentDataSource Salesforce Developers",
@@ -600,18 +552,6 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
-    },
-    {
-      "category": "Business Analysis",
-      "source": "Google News · iiba.org",
-      "title": "Entry Certificate in Business Analysis™ - Emeritus",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Zc3JrREk1c25XSXB0eUdxaFJKTHBNNU9EaUw3dTJFRGJ0bXktc1J3bEZOWHNhUFNZeDJTakt6ZW5vcGFnSjJVaDZSRWJNY3M0dHFpWnRhN2tjcktzZkZxT0pFMzljUnY5TWVkYg?oc=5",
-      "summary": "Entry Certificate in Business Analysis™ Emeritus",
-      "published_at": "2026-12-20T07:53:39Z",
-      "image_url": "https://iiba.org/favicon.ico",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
     },
     {
       "category": "Salesforce",
@@ -660,6 +600,18 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
+    },
+    {
+      "category": "Zoom",
+      "source": "Zoom Blog",
+      "title": "From call to conversation: Why your phone should do more than just ring",
+      "url": "https://www.zoom.com/en/blog/ai-phone-answering-services-for-small-businesses/",
+      "summary": "Zoom Virtual Agent Receptionist can answer questions, book appointments, and pass callers to the right person with context, so your team can spend its time on the calls that need them.",
+      "published_at": "2026-12-18T18:00:00Z",
+      "image_url": "https://media.zoom.com/images/assets/OlderladyContactCenter.jpg/Zz1lZDUwY2UwYzg5MjUxMWYwOWE5NDc2ODdiOTZiYjJlYQ==",
+      "video_url": "",
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/8dca361108c95155.jpg"
     },
     {
       "category": "Microsoft",
@@ -758,6 +710,18 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
     },
     {
+      "category": "Microsoft",
+      "source": "Google News · techcommunity.microsoft.com",
+      "title": "How Microsoft Agent 365 brings third-party agents into view - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdTB6QkZ2OGhxWEpuZFlYb3V0Qk1lRWFuMzlFVEFDckcyVTEyUzdvazU1S3lZai1xc21rSlQ0QXoxS09xM0RXQmpvbWZvcVBIaktodWlic0tDZnZSb041RWxCTFdPZjlUTXZ3ZnRacEJwR1RIWGYwbXhiT0hfalBxbVZnVG8zNGdScHJYYWlNQjYyMzM2VHlKWGhGT3B5VUtWVU9MU19wMHhZS09GV1Bhc3JfOHNZRW4zME1CWC1oRGo?oc=5",
+      "summary": "How Microsoft Agent 365 brings third-party agents into view Microsoft Community Hub",
+      "published_at": "2026-12-16T08:00:00Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
+    },
+    {
       "category": "Salesforce",
       "source": "Salesforce Developers",
       "title": "外部の AI エージェントを Salesforce につなぐ新しい手順：Headless Toolkit App でエージェントを登録する",
@@ -806,18 +770,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/31b07726c4c74d72.jpg"
     },
     {
-      "category": "Microsoft",
-      "source": "Google News · techcommunity.microsoft.com",
-      "title": "What’s new in Microsoft Intune – December - Microsoft Community Hub",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdmt4bTNNT1o3QXg1Q0VRUU90YmlzWkI3R19FaHdHa0R0RFZYLXRZQnhhVG5IN19iOXFhTVoyZEtQOGpBX1NaQ0MtWi1fT0NtcllhT3VVY1g5LUc3blZyLU4wN0RSR052NFJuRG5yczhtdWN3QWNmeXNoSHZrczFPcXMwSHEyQ2QyeUVHUGpNSGpKRm9oUnAwamxJNXBnSWFXa1hvTUd3WGxnc3lFRW5ESlFTSFZ2Ry1yQm5JdlJKcHFLeHRK?oc=5",
-      "summary": "What’s new in Microsoft Intune – December Microsoft Community Hub",
-      "published_at": "2026-12-15T08:00:00Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
-    },
-    {
       "category": "Business Analysis",
       "source": "Google News · iiba.org",
       "title": "IIBA-Phoenix Chapter 20th Anniversary Gala - IIBA-Phoenix",
@@ -828,6 +780,30 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
+    },
+    {
+      "category": "Business Analysis",
+      "source": "Google News · iiba.org",
+      "title": "Jennifer James Moothedan's Credentials wallet • International Institute of Business Analysis™ | IIBA® - Emeritus",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBTMzhKdDEzMzAzU3lfUmU5b19xYmxNMUVFeDZGSXZUOGw0cnE2dHljREYxNE9sNHFXbjNvZnZzUWV6X0JXaFFEZ1AtdEF1NUJwWDJwcDIzY0prTWJmazBKX2txdEhoZ19VdEl0bzZ2VHpDdUhTOEE?oc=5",
+      "summary": "Jennifer James Moothedan's Credentials wallet • International Institute of Business Analysis™ | IIBA® Emeritus",
+      "published_at": "2026-12-11T15:20:15Z",
+      "image_url": "https://iiba.org/favicon.ico",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
+    },
+    {
+      "category": "Business Analysis",
+      "source": "Adaptive US",
+      "title": "AI in Business Analysis: A Fad—or Here to Stay?",
+      "url": "https://www.adaptiveus.com/blog/ai-in-business-analysis-fad-or-future/",
+      "summary": "As a member of our wonderful business analysis community, I’ve been fortunate to attend IIBA workshops and explore everything from the profession’s current state to where it may be heading.",
+      "published_at": "2026-12-11T04:59:33Z",
+      "image_url": "https://7768311.fs1.hubspotusercontent-na1.net/hubfs/7768311/chub_backup/Blog%20Hero%20Header.webp",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/31b07726c4c74d72.jpg"
     },
     {
       "category": "Salesforce",
@@ -864,6 +840,30 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/20e40b3b1ce53347.jpg"
+    },
+    {
+      "category": "Salesforce",
+      "source": "Salesforce Developers",
+      "title": "Bring Salesforce Developer Docs into Your AI Tools",
+      "url": "https://developer.salesforce.com/blogs/2026/11/bring-salesforce-developer-docs-into-your-ai-tools",
+      "summary": "Bring Salesforce Developer docs into your AI workflow with new page actions. Copy documentation as Markdown, open pages in ChatGPT or Claude, and use llms.txt to help AI agents find the right information. The p…",
+      "published_at": "2026-11-24T16:00:44Z",
+      "image_url": "https://d259t2jj6zp7qm.cloudfront.net/images/20261119121043/Generic-B-9-e1795119054922.png?w=1000",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e3b68edb7f9c182c.jpg"
+    },
+    {
+      "category": "Salesforce",
+      "source": "Salesforce Developers",
+      "title": "Headless Development with Metadata Visualizer and Live Preview",
+      "url": "https://developer.salesforce.com/blogs/2026/11/headless-development-with-metadata-visualizer-and-live-preview",
+      "summary": "Learn how to combine the Headless Toolkit with Metadata Visualizer and Live Preview in VS Code. Explore how to visualize Salesforce metadata, preview UI changes, and streamline agent-driven development. The pos…",
+      "published_at": "2026-11-19T16:30:22Z",
+      "image_url": "https://d259t2jj6zp7qm.cloudfront.net/images/20261118075858/SingleHeadshot-16-e1795017556230.png?w=1000",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/541e6255fb68b4d7.jpg"
     }
   ],
   "sources_ok": [
