@@ -1,13 +1,25 @@
 {
-  "updated_at": "2026-12-24T23:33:32Z",
+  "updated_at": "2026-12-25T06:21:17Z",
   "articles": [
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "ChatGPT search recommendation, ranking, and personalization | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQXU5YTZQWG1iVmN2UlZkUDd2RkJWZUpjV1hLVlM2SVlGTy1tbDcwMmdkbE9GQndfRjl2YlcyY2VqTnh1RnpjeDNIQXh2akJIaS1ZMXJLU3FCTXBxUlRXbXBOU2ExVmxwLTVjM1NwQ1djVlNUZ1hKS18xZFJtbnFyMFpyekhHenhFLXI2eXkyZElSZkdJTWR4V2V1NkVmRkRYS2F1UA?oc=5",
+      "summary": "ChatGPT search recommendation, ranking, and personalization | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-12-25T02:54:06Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
     {
       "category": "AI",
       "source": "Google News · openai.com",
       "title": "Generating sound in ChatGPT and Codex | OpenAI Help Center - OpenAI Help Center",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbFl5UmhNWWNSWWZveXFwN1BfVVBqbkFmSTJTQm1FTnB1Z0ZkeGxjSkNlaktEYm5kNTRXYmlpd2QxU1hpUmEzVE5BWlc4YlEyM3U3NENXd3U3b3NZb0RobTJZYWlteFY3ejJsbXM3aGJYT3pLWmNmbHVzZXRPQ0MwYlJOM1dHQ212YXc?oc=5",
       "summary": "Generating sound in ChatGPT and Codex | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-24T22:34:50Z",
+      "published_at": "2026-12-25T01:44:42Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -26,18 +38,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b41c8903590a0cfe.jpg"
     },
     {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Using Skydive on Mac and Windows | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUUVQMGZXQWFfbnRvalV3NFdudG5wcnd5S0xqcUFRcmZ4OWd6Z2ZSUHVoV3RuZnlHOTJNOXFjYW9BN3dabHJsRldQQzRXd1JKS3dzeGhhLXB4Tm5LZjZRaUI2bnl3bk9qR0U0Y1FaY1hfMlN3dTJkdVQ0LUdPc0ZjbzlaZw?oc=5",
-      "summary": "Using Skydive on Mac and Windows | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-24T17:39:58Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
-    },
-    {
       "category": "Tech",
       "source": "Ars Technica",
       "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
@@ -48,6 +48,18 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/265d1ed8fd49278d.jpg"
+    },
+    {
+      "category": "Zoom",
+      "source": "Google News · zoom.com",
+      "title": "Official Zoom Support | Help Center - Zoom",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYjlUQkhUdmlRR3VmaFkzYUNER2c4RzdUVWJhRGNZNmpDWWNGMENXRnhnSXVtU1hNUXhUMGRCZUhsZVhQWUg4S0VqMlZZMVVaS0xaVTJDRDdSbkd2X1lhQkt3WldoN0dhTEFJd01tMHJtcy0xZ3BiRzdlc2dfRGgyTmZ0X1Y0TUFHSXFwU1FTNElmWTlHdWVMdE9hZnk4Qmp4WDd6cWI0WG9sZw?oc=5",
+      "summary": "Official Zoom Support | Help Center Zoom",
+      "published_at": "2026-12-24T14:51:12Z",
+      "image_url": "https://zoom.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
     },
     {
       "category": "Tech",
@@ -77,18 +89,6 @@
       "category": "Zoom",
       "source": "Google News · zoom.com",
       "title": "Official Zoom Support | Help Center - Zoom",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUFBsWTh0V2lqc2hST283ejhMOHpiMmpOTE9GRTJ6R1BsOG13SEVybkJyX1lFT1hSeEhWMDlQVWZqaU9hdG9pOU83V0M5VlF3cmJqaXFiLVV2aV9adzBxUTN0OHZSUDJoYXpPZ1JjdUFDNEtwUURsSUxUTVNXUW5qSHRWb2R0dUJPcWZQN1JyaFc0VW80OTRsVU0wRng0UlRiN0E4cDdmT0tmWmZrUWZCWm1heVU2anZTc3ZtWWJRQW5rQQ?oc=5",
-      "summary": "Official Zoom Support | Help Center Zoom",
-      "published_at": "2026-12-24T11:03:33Z",
-      "image_url": "https://zoom.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
-    },
-    {
-      "category": "Zoom",
-      "source": "Google News · zoom.com",
-      "title": "Official Zoom Support | Help Center - Zoom",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUnJOVTNualJleFhCMWluM1pUdVNEZEloTGZJT3lLdmNfYVlYR0FPM3F2MnVUeFpXdzAwb1RMcmJibDNrb1lUZUVMUWRBWGd0VWFacXFzUF94VUxZcDFFTFFPQWxiM0JiTlV2cWkxdDBXb2U5REZLdHJiZ3RiYmZXLXdIMnFpclZya2JCem92OUhmTHBTd0xZcF9XaXNMYWZSVzJmWXh0TWpfWnBKRGs1Rzk3eUhqaHdPUjhQRkNuZ1plckgwNEh3?oc=5",
       "summary": "Official Zoom Support | Help Center Zoom",
       "published_at": "2026-12-24T10:34:49Z",
@@ -112,6 +112,18 @@
     {
       "category": "AI",
       "source": "Google News · openai.com",
+      "title": "Using Skydive on Mac and Windows | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUUVQMGZXQWFfbnRvalV3NFdudG5wcnd5S0xqcUFRcmZ4OWd6Z2ZSUHVoV3RuZnlHOTJNOXFjYW9BN3dabHJsRldQQzRXd1JKS3dzeGhhLXB4Tm5LZjZRaUI2bnl3bk9qR0U0Y1FaY1hfMlN3dTJkdVQ0LUdPc0ZjbzlaZw?oc=5",
+      "summary": "Using Skydive on Mac and Windows | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-12-24T03:40:12Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
       "title": "Sound generation in ChatGPT and Codex - Announcements - OpenAI Developer Community",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYnFyUzlfcllFZk84MG5uSjRNOXZWNWdmeGJudU9pRnFLaUdlV0FIVW5yU1hSODJDSlpMeWV4TmpIQkZNdEItNFZ4Z0Zvd21BUUxpampaaVFRVktXYmxvMFhFRzhjT214cU5raHl2UHJMTmQ2czBNcFQ5QWNMUTlQWkV3?oc=5",
       "summary": "Sound generation in ChatGPT and Codex - Announcements OpenAI Developer Community",
@@ -124,10 +136,10 @@
     {
       "category": "AI",
       "source": "Google News · openai.com",
-      "title": "ChatGPT search recommendation, ranking, and personalization - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQXU5YTZQWG1iVmN2UlZkUDd2RkJWZUpjV1hLVlM2SVlGTy1tbDcwMmdkbE9GQndfRjl2YlcyY2VqTnh1RnpjeDNIQXh2akJIaS1ZMXJLU3FCTXBxUlRXbXBOU2ExVmxwLTVjM1NwQ1djVlNUZ1hKS18xZFJtbnFyMFpyekhHenhFLXI2eXkyZElSZkdJTWR4V2V1NkVmRkRYS2F1UA?oc=5",
-      "summary": "ChatGPT search recommendation, ranking, and personalization OpenAI Help Center",
-      "published_at": "2026-12-24T00:53:38Z",
+      "title": "Daughter · Poetry sampler - OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNV3BWQ1NqdzEtaHc1T0ViOVNLbFJ1T1hjWi0zM3VOUkUzMnNRMnRJb1NYZzQ3N052djFDb2ZkM3R4Q0RiTEt5M29hUGVYVkhGZmlma2tCSi0wczVKRUJlZjhKU2M2UTUyWEV4RTVPYTItcFRlTWtQbnB0cTNMZ09Lbm1wVG1UelpvbVI1TnhXYjhQWmFXUjAtbl9SUVU2QlVWVENScQ?oc=5",
+      "summary": "Daughter · Poetry sampler OpenAI",
+      "published_at": "2026-12-24T02:21:13Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -170,6 +182,18 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/127b55f12f521eae.jpg"
     },
     {
+      "category": "Business Analysis",
+      "source": "Google News · iiba.org",
+      "title": "Czech IIBA Chapter – Všechny Standardizované A4 Šablony - IIBA",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaGxDU1R5OU5wb3NYUzAzMEdLdFZKalRvU3Y2YUMzVEhacEt1WGdJT2stcTNiTVRZR3NHbTFaQnZsa3pEVDZEck5FdzdjZVRDc0Z5Y29BMjZuMzVtRmFrdDJVbkNhR2s4Y2UyTkJuUXJ6dDJUR04wVDM1TVdHcEY3cg?oc=5",
+      "summary": "Czech IIBA Chapter – Všechny Standardizované A4 Šablony IIBA",
+      "published_at": "2026-12-23T22:54:15Z",
+      "image_url": "https://iiba.org/favicon.ico",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
+    },
+    {
       "category": "Tech",
       "source": "Ars Technica",
       "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine - Ars Technica",
@@ -180,18 +204,6 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/1e4cbc3b5e3edd9d.jpg"
-    },
-    {
-      "category": "Zoom",
-      "source": "Google News · zoom.com",
-      "title": "Official Zoom Support | Help Center - Zoom",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWTRJemF0djBMNUpoMDJvZVRWWXVrNkV0UzBvY3V5WF93N0x6RW84dGtQRnh5bk9HR2lhRXR6MzlTcGRRYXhtLU9uNVNEZkU4VGs3eER4WThmMWQxMnM4d3NmNnhUdEZwUTlkYkpJVlRvUWhjSm1QSFFicjc2QzZEUFV2Mk56aHpVWUd1bUlkWXEwZUo3anJIc2NBZU5GU0lMRWxQRE1kUEF1UQ?oc=5",
-      "summary": "Official Zoom Support | Help Center Zoom",
-      "published_at": "2026-12-23T20:24:31Z",
-      "image_url": "https://zoom.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
     },
     {
       "category": "Tech",
@@ -292,9 +304,9 @@
     {
       "category": "Tech",
       "source": "Ars Technica",
-      "title": "US AI regulations, from principles to (a lack of) actions - Ars Technica",
+      "title": "US AI regulations, from principles to (a lack of) actions",
       "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
-      "summary": "US AI regulations, from principles to (a lack of) actions Ars Technica",
+      "summary": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
       "published_at": "2026-12-23T16:01:07Z",
       "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg",
       "video_url": "",
@@ -327,23 +339,11 @@
     },
     {
       "category": "Zoom",
-      "source": "Google News · zoom.com",
-      "title": "Official Zoom Support | Help Center - Zoom",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPN3Z2WHdPOURSNG5lS3ctenMweHB3eWdpRzhxZnZfRWlVMFgtQ1lqV0x3SHJNVlk2aWdybWFXM0FwZHdCbWtVdGg5aVFmNWNxblg2T2I1UG81Ul9wdW5nOVpZbV9XbnlIR1kyT2w2aGRTcFdYczRQdEZHSUtjMGlCSEx3UjYxOFJETF8yajVpZ3dfRV9YR3hwcVNVX2xLSTEwSHhjTFVRVXdJcWluZ0RmRktER29vWlB3UTBJaHNkSUlyc0NWaWlEZ1lJRHdUWkQ2VXBPaUUzVXhFTmVWNm1VUS1uYjhUNWNFOTc1ejJXMnpnaGNuUDA0OUln?oc=5",
-      "summary": "Official Zoom Support | Help Center Zoom",
-      "published_at": "2026-12-22T22:18:06Z",
-      "image_url": "https://zoom.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
-    },
-    {
-      "category": "Zoom",
       "source": "Zoom Blog",
-      "title": "Before your next renewal: what IT should consider - Zoom",
+      "title": "Before your next renewal: what IT should consider",
       "url": "https://www.zoom.com/en/blog/collaboration-contract-renewal-checklist/",
-      "summary": "Before your next renewal: what IT should consider Zoom",
-      "published_at": "2026-12-22T20:37:38Z",
+      "summary": "Use your renewal notice to review your contract, your usage data, and your options side by side.",
+      "published_at": "2026-12-22T19:43:55Z",
       "image_url": "https://media.zoom.com/images/assets/Before+your+next+renewal%3A+what+IT+should+consider/Zz02ZDE1N2UwOTE5ZjI0MjBkYmYzNWVlZTQ3YTdmMDE2MA==",
       "video_url": "",
       "image_kind": "article",
@@ -422,16 +422,16 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
-      "category": "AI",
-      "source": "OpenAI News",
-      "title": "Opening an OpenAI Office in Canada - OpenAI",
-      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
-      "summary": "Opening an OpenAI Office in Canada OpenAI",
-      "published_at": "2026-12-22T14:32:11Z",
-      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/5ji75NZ735JMfLrwVB0NE6/bad88d6bd802f6ddcbd2ab011268cef3/canada-office-social.png?w=1600&h=900&fit=fill",
+      "category": "Salesforce",
+      "source": "Salesforce Developers",
+      "title": "「今朝のサマリーを教えて」のひとことで朝の商談準備を自動化：Claude Code から Salesforce・Agentforce・Slack を MCP でつなぐ",
+      "url": "https://developer.salesforce.com/blogs/2026/12/jp-morning-sales-summary-with-claude-code-and-mcp",
+      "summary": "Claude Code に「今朝のサマリーを教えて」と入力するだけで、Salesforce の商談と ToDo、Agentforce のエージェントで探した関連ニュースを 1 枚の Slack Canvas にまとめる仕組みを、3 つの MCP サーバーの組み合わせで紹介します。 The post 「今朝のサマリーを教えて」のひとことで朝の商談準備を自動化：Claude Code から Salesforce・Agen…",
+      "published_at": "2026-12-22T08:24:11Z",
+      "image_url": "https://d259t2jj6zp7qm.cloudfront.net/images/20261222002609/jp-morning-sales-summary_featured.png?w=1118",
       "video_url": "",
-      "image_kind": "article",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/5b19711634b81f5d.jpg"
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/fe0056a4e81638ca.jpg"
     },
     {
       "category": "Business Analysis",
@@ -446,18 +446,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
     },
     {
-      "category": "Zoom",
-      "source": "Google News · zoom.com",
-      "title": "Grandstream GRP2624 Pro - Zoom",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9mVXVCOWpQN2hRclE4cllhemxSMDduc1Jwb2JlSlFNRnBpb0pvYWxpR243a0ZsRjB4bEVubTRTa2cwRXB5T09YVGF5OXlyQXcwRERZM01oTzNfMEdRU0ZZaHF6V3B4OTd6?oc=5",
-      "summary": "Grandstream GRP2624 Pro Zoom",
-      "published_at": "2026-12-21T21:12:01Z",
-      "image_url": "https://zoom.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
-    },
-    {
       "category": "Microsoft",
       "source": "Google News · techcommunity.microsoft.com",
       "title": "Claude Opus 5.6 and Claude Sonnet 5.6 now available in Microsoft Foundry - Microsoft Community Hub",
@@ -470,16 +458,16 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
     },
     {
-      "category": "Zoom",
-      "source": "Google News · zoom.com",
-      "title": "Latest Zoom Release Notes by Product | New Features and Fixes - Zoom",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOdlZzakl6c3g0c0w1WEZPaG9Ib0JILWdzVnFMUzVzSVozWXN5Wm1WVHYzRHlUdjhfaTdLdEo4YlhlRndJVWkzckJGS3E3YlNoRmM0ZEw0OFd1SjBBdXVMajAzT0toamN1d1N1TGEyMmRfTmtTbzhaaVlXQ2xINnQyeldvNkVkWWh1N1U4dmd1cTVtaUxWV0FGOVlpUDJZZGV5anN6V2hJNG9Kb0NLSTFhdWNTNEsyTTVNVWd4dmdYc2JxT0pwdE9WckxqXzZIZXJwc1JlckpPNVNidDhwX19ZRUEtVGstTlVCT3B1eEd6am93akRkVW8yZS05ZG12REJpX2c?oc=5",
-      "summary": "Latest Zoom Release Notes by Product | New Features and Fixes Zoom",
-      "published_at": "2026-12-21T16:41:43Z",
-      "image_url": "https://zoom.com/apple-touch-icon.png",
+      "category": "Business Analysis",
+      "source": "Google News · iiba.org",
+      "title": "Certified Business Analysis Professional™ • Quynh Anh Doan • IIBA Business Analysis Certifications - Emeritus",
+      "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPQU1pSWdSTU9sMktmTHdFbV9CeTNzakdJRHJSQWI1ak5GMWJGd3lzVVJTdnVsQnhLenc2b1hrelkzUENMd3VCVDY1X1FkMVFqalpRSVFxRjd5TU9NXzZ5SzlRVnZZNjNuU1RjdTAxX05PWl9hc1ZCQXhzM3lBSkxtM2JLZjM0dUNJdVlOcVJ1b2p6MWxIVVh6TEtIUDR0Qzd3M0NVclctclFuMTNlZ0JoN3JBNjFiYmdLRGpVekxMbkFBc1hoQTBhSlJjMHVibkUzMUxGbDhnLUtMaWpZeDVOc0pwOWlqRjI1Q0FONVVZNFliSkMzRENJQVVBMFpsdE1LUFhuMm1nUzVsNWkzZDNGRU5hRW1NRVBfd0dnM0lRZHNtOW9GYTR5WTBNV3l6NHRGTnBrZE5TaHRHWWFLalJPMS16d1NRUzdfN1RMWUYtZEk?oc=5",
+      "summary": "Certified Business Analysis Professional™ • Quynh Anh Doan • IIBA Business Analysis Certifications Emeritus",
+      "published_at": "2026-12-21T17:34:55Z",
+      "image_url": "https://iiba.org/favicon.ico",
       "video_url": "",
       "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
     },
     {
       "category": "Zoom",
@@ -494,16 +482,40 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/05c0a6ed5fba1126.jpg"
     },
     {
-      "category": "Microsoft",
-      "source": "Google News · techcommunity.microsoft.com",
-      "title": "GPT-Live-1.2 in Microsoft Foundry: Smarter, More Steerable Real-Time Voice - Microsoft Community Hub",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQU1adU9tc21LajBQRkdyQnRBZUY2bmF2U25wdTJ0OWtXMUg5YWFaQ1JGUTdSaTNqMWNkUENaWHp5aDFMZWY2UVA4ZEptYnRoS1BmSlRjcjNJaHN0WmRJaGlUcFFoWGthWExndS1DN1MweVUzUThNa3lzRUh3dnFMV2lJSmwwVFVKbm5QZjhOR0tmeVBnNVJud2x5X05pbXhQSVRhWThGVWUzdG4zYUYwMTFaSkdmUVhHaXdaajFFUVc3dmdGM0N2cnJJUkViMXR2WjBZeDMzU3BhMWs?oc=5",
-      "summary": "GPT-Live-1.2 in Microsoft Foundry: Smarter, More Steerable Real-Time Voice Microsoft Community Hub",
-      "published_at": "2026-12-21T08:00:00Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
+      "category": "Zoom",
+      "source": "Google News · zoom.com",
+      "title": "Deleted backgrounds :-( - Zoom Community",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9TQU1zeVlzQXoydFFMVHhVYzZSNmRZTjY1Vk5sX3VVUVRHWWNpdlNHYXJid3JPM255TzFGdnU2NkxUV0lldDhhbUJZczcteUROa2R3S2ZZQU1MdjR3dTBwcmxrSlpORDItRWhSUjNyQ18?oc=5",
+      "summary": "Deleted backgrounds :-( Zoom Community",
+      "published_at": "2026-12-21T15:41:33Z",
+      "image_url": "https://zoom.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
+    },
+    {
+      "category": "Zoom",
+      "source": "Google News · zoom.com",
+      "title": "Latest Zoom Release Notes by Product | New Features and Fixes - Zoom",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOT0VqSHdIenB3N1Y0ZGdTdThfNUV4UHZlU3RtRUowYmRDMHlwd1g5M2E4S2JheHRMV0tUTjlaQlQ0X1ZFWG9jQlZQY2hzQ3NiNWtULXNkUENoMVpheXFCTWNfa1ltMGw1ZVdaQkJCUzRSSFllWlVMdGF2LVA4MldPeVBCR0tIemY3UzF5dGJzX2pqSDNSVFlzSU1VOUxFUTVSVFVPa3VVMEQtUEs4VTVSVU15dGpzdGxaWVQ0Wm9MaVVHeVN4NjJ3am4tZXFSWTJSazVNb0VaM0JaVTV5UmZ1OU1hYXU0TUpsSkhwWEQxUzE3V2xpYnhGSGFURUdES05CNjRFR1Fn?oc=5",
+      "summary": "Latest Zoom Release Notes by Product | New Features and Fixes Zoom",
+      "published_at": "2026-12-21T14:13:29Z",
+      "image_url": "https://zoom.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
+    },
+    {
+      "category": "Zoom",
+      "source": "Google News · zoom.com",
+      "title": "Latest Zoom Release Notes by Product | New Features and Fixes - Zoom",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQbWJrZjNpdk9UWWRkc3NuZEhrWm84a2plWWV3VGNkdWhTWHJuLXZubmlVNTYycFRWZ01sQTUybFBHdEIxckxzVDZOc2JWY1drRW1HN3prSVhLSjh3bmVaN1l6cUJJcl9CZVBGamtjQ1FoUHZyY3dHSV9ic1VZeXRIM0drc3Y2TkZRcGlkamJ1S0EtSkxWZ2VnNVgySE5HdnAwTWtFbzRzTHpVQWtVSE90MFBqTVk5cW9MTzIzUUd1TGNuanZmN1ZWZ25lbmhWN0QxUzF2Z2tYelJ5SmF1SWtpT1JPcXVaMEFXQmNhWVl4WnRER1gybVJJZXBoYUNyZ0ZDV3dkb3hB?oc=5",
+      "summary": "Latest Zoom Release Notes by Product | New Features and Fixes Zoom",
+      "published_at": "2026-12-21T12:13:14Z",
+      "image_url": "https://zoom.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
     },
     {
       "category": "Business Analysis",
@@ -578,6 +590,18 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
     },
     {
+      "category": "Zoom",
+      "source": "Google News · zoom.com",
+      "title": "Official Zoom Support | Help Center - Zoom",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQMURXWkc4YlBXWldRM3pueEVWUHpjdG9xNk5NazZqYXE3eEdDZzNBSDlqRkFpYjFaaXYxWl8wSWNUeThOVXpFdGlnVnBjaVhrUzJEb2k2OGZIcm10cm9LSDVEaWhGd1VNVmpnUnVnaE4xR1JnTzNHUDNIS0N6VUdPQnBqbkJudUJJRW9YY01faWQ0c0IyS05QZWFyZWFLUGUtVzFOSGREWGtWRFdYQjdoLWZDaHFhdS1lblUyaC03bUItSkRhZFJfc2FxZzlCbUFmdW9rQ0s5d0JQYlJUZHhXYmJ0NDVoa1BNVmxCTTJZcTkwZ1hqM1JtNV9CLVk4ak54OFNPU0V3?oc=5",
+      "summary": "Official Zoom Support | Help Center Zoom",
+      "published_at": "2026-12-20T00:08:26Z",
+      "image_url": "https://zoom.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
+    },
+    {
       "category": "Salesforce",
       "source": "Salesforce Developers",
       "title": "Builder Central を Developer Edition で試す：日本語のプロンプトからアプリを作る流れ",
@@ -588,6 +612,18 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/ced2794d5473ad3e.jpg"
+    },
+    {
+      "category": "Microsoft",
+      "source": "Google News · techcommunity.microsoft.com",
+      "title": "GPT-Live-1.2 in Microsoft Foundry: Smarter, More Steerable Real-Time Voice - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQU1adU9tc21LajBQRkdyQnRBZUY2bmF2U25wdTJ0OWtXMUg5YWFaQ1JGUTdSaTNqMWNkUENaWHp5aDFMZWY2UVA4ZEptYnRoS1BmSlRjcjNJaHN0WmRJaGlUcFFoWGthWExndS1DN1MweVUzUThNa3lzRUh3dnFMV2lJSmwwVFVKbm5QZjhOR0tmeVBnNVJud2x5X05pbXhQSVRhWThGVWUzdG4zYUYwMTFaSkdmUVhHaXdaajFFUVc3dmdGM0N2cnJJUkViMXR2WjBZeDMzU3BhMWs?oc=5",
+      "summary": "GPT-Live-1.2 in Microsoft Foundry: Smarter, More Steerable Real-Time Voice Microsoft Community Hub",
+      "published_at": "2026-12-18T21:53:22Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
     },
     {
       "category": "Microsoft",
@@ -604,34 +640,22 @@
     {
       "category": "Microsoft",
       "source": "Google News · techcommunity.microsoft.com",
+      "title": "Driver Certification Requirements Are Changing: Attestation Signing for Testing, WHCP for Production - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSlhnVmtMaXRzMVpxZDhDa2VDdmVqSnIzR3kyamRqTkNkNWtESWE5Wm1XUWdHbHhuZmRjRG5RdmU0M1dCTG8xZEM3ZXlIcEJvUE05eHNlWFhmZFh4RmI2QUx0emgtb2IyNDY2YlZxcndJMnhIWjZ0Ym91RElveFFHQ0NnMWhkV2lpTWtFT21kYUNLNWQ2QUZpcWFnZVlSeGtaamg2TVBBS2ZhLXUtcThCZlRzT19nODgtMllhZGlOdUxpelp0OXozdk1ZaFJsMWxxalNOVmFLd1N5cnQyd3RyODM2Yw?oc=5",
+      "summary": "Driver Certification Requirements Are Changing: Attestation Signing for Testing, WHCP for Production Microsoft Community Hub",
+      "published_at": "2026-12-18T17:24:17Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
+    },
+    {
+      "category": "Microsoft",
+      "source": "Google News · techcommunity.microsoft.com",
       "title": "Available today: OpenAI's GPT-6.3 Astra in Microsoft Copilot - Microsoft Community Hub",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOck4wa1pMNnFSQnMwdjdpdmxLTzJaX1RqYXBsdzRjV0RZNm40ZjJJdTFqeGRrcXJlMVNmVmlUaFlTbks1a2I2R0VvU1pIWnJndEdkalNpTHBITnhfXzIwS3ZCS29ac3V2VE1udmFzeFJoeGZIUEhTX1RiYTZuQ2pBalFZcy1HUFdYMVZZdUVmYzFPRVM1R2VpOTVhcElIbnJnajRMeEFLaUJIaXQzcmljWXJ0bjlvZFJicWtBdVBrWnZYTG9HUUFDWU93?oc=5",
       "summary": "Available today: OpenAI's GPT-6.3 Astra in Microsoft Copilot Microsoft Community Hub",
       "published_at": "2026-12-18T00:18:58Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
-    },
-    {
-      "category": "Microsoft",
-      "source": "Google News · techcommunity.microsoft.com",
-      "title": "Protect against Agentic Offensive Frameworks with Microsoft Defender and Microsoft Perception - Microsoft Community Hub",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOMFRSYUZYNzZuNWxVTU9NZ2tqV01xZ3VzaGRCaDhaNnU4ZTYwd0EwRlZZUnpkRFdTeG1DSGNCQkVTYkZjX1RseUV3ZnVNWkRrYUZnVHdRWnlsSmUzOTdFY3Nja2FMLXBWVHEwLXp3Um9PNGxMRlNiVERVVUN6SWtFalBGMXBTVjgyZEc3TkdGVmoxVFpqSms1LTJxaWZhNEJmWlhUSTFITkVjVFhyMzJ0NDBtWUloUXA4U3p5WlBEWVgxejRRTFNZZG5nRFdUd1FRRVhtR1hVM2ZiWEhqVnRFNmxwLUpTTEFnaWlybk16LXg?oc=5",
-      "summary": "Protect against Agentic Offensive Frameworks with Microsoft Defender and Microsoft Perception Microsoft Community Hub",
-      "published_at": "2026-12-17T19:25:37Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
-    },
-    {
-      "category": "Microsoft",
-      "source": "Google News · techcommunity.microsoft.com",
-      "title": "Microsoft Credentials Roundup: December 2026 - Microsoft Community Hub",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOVAtS3ZVMTlwZTZROHVCcWFFT1VybWFES2pmV3RXYi11VU5UdW5ud0xibHpRREFQSzlVSkF4di02TVRyejVwekRaSnpMTmRja0M4RHFTNk1ZX3JEY01NcVg0eFFrRDBjUW83YWw3dnRxY3pNT1pxUEhCci1pbjBmR0wzdTZkamJsMHZDeklhMFlmZVN6akt0R2VsNV83WndqenpVZ3RneFdybjVx?oc=5",
-      "summary": "Microsoft Credentials Roundup: December 2026 Microsoft Community Hub",
-      "published_at": "2026-12-17T17:46:32Z",
       "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -770,12 +794,24 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
     },
     {
+      "category": "Microsoft",
+      "source": "Google News · techcommunity.microsoft.com",
+      "title": "Azure AI Gateway for Foundry Models with AzAPI - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORnZ6SUVHbTdQQkdpLW1reE5iWVBCVEI5RTEwYjNkNnZTZDBmeUVwUkNZbDBYMHExcDVrS1d6MEFOd3MwamVKQTdYV3VXYjZ0TGRYYzNEaFBFdU5UTXhFczZBRFVpYTY0TGNMUWhmVzhyaXlVSHdaenlYZ1oxcDNvNXhwWnJwWlVFamlkTVVSZ2VSQTBXbFFmLUxMZVRSZ0l4bjlPUngtbVozQi1Pc2tZeHdUaDVxbGNi?oc=5",
+      "summary": "Azure AI Gateway for Foundry Models with AzAPI Microsoft Community Hub",
+      "published_at": "2026-12-15T08:00:00Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
+    },
+    {
       "category": "Business Analysis",
       "source": "Google News · iiba.org",
-      "title": "Jennifer James Moothedan's Credentials wallet • International Institute of Business Analysis™ | IIBA® - Emeritus",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBTMzhKdDEzMzAzU3lfUmU5b19xYmxNMUVFeDZGSXZUOGw0cnE2dHljREYxNE9sNHFXbjNvZnZzUWV6X0JXaFFEZ1AtdEF1NUJwWDJwcDIzY0prTWJmazBKX2txdEhoZ19VdEl0bzZ2VHpDdUhTOEE?oc=5",
-      "summary": "Jennifer James Moothedan's Credentials wallet • International Institute of Business Analysis™ | IIBA® Emeritus",
-      "published_at": "2026-12-11T15:20:15Z",
+      "title": "IIBA-Phoenix Chapter 20th Anniversary Gala - IIBA-Phoenix",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZ3JfeWVTX1k3UW85MFgwZGJGRzdxeGlFUmlkcGlwY1JDd0NxbHB4Wm5MeXRWazdDd3U3SWxjLVFJb0JaZnlua0YycmRzNFlfS3BGYjNQdjJpbVNva3pwNjBhMU1DYkd1dW1BalBTbjhGMVdJdFc5ZUNjX2NIcEZPMg?oc=5",
+      "summary": "IIBA-Phoenix Chapter 20th Anniversary Gala IIBA-Phoenix",
+      "published_at": "2026-12-12T08:00:00Z",
       "image_url": "https://iiba.org/favicon.ico",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -783,35 +819,11 @@
     },
     {
       "category": "Business Analysis",
-      "source": "Adaptive US",
-      "title": "AI in Business Analysis: A Fad—or Here to Stay?",
-      "url": "https://www.adaptiveus.com/blog/ai-in-business-analysis-fad-or-future/",
-      "summary": "As a member of our wonderful business analysis community, I’ve been fortunate to attend IIBA workshops and explore everything from the profession’s current state to where it may be heading.",
-      "published_at": "2026-12-11T04:59:33Z",
-      "image_url": "https://7768311.fs1.hubspotusercontent-na1.net/hubfs/7768311/chub_backup/Blog%20Hero%20Header.webp",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/31b07726c4c74d72.jpg"
-    },
-    {
-      "category": "Business Analysis",
-      "source": "Adaptive US",
-      "title": "Having a Copilot with Business Analysis Planning and Monitoring",
-      "url": "https://www.adaptiveus.com/blog/copilot-business-analysis-planning-monitoring/",
-      "summary": "When business analysts aren’t brought into a project early, they’re often left trying to create a plan after the key decisions have already been made.",
-      "published_at": "2026-12-11T04:54:55Z",
-      "image_url": "https://7768311.fs1.hubspotusercontent-na1.net/hubfs/7768311/chub_backup/Blog%20Hero%20Header.webp",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/31b07726c4c74d72.jpg"
-    },
-    {
-      "category": "Business Analysis",
       "source": "Google News · iiba.org",
-      "title": "Four Perspectives on Certification in the AI Era - IIBA",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPako3VmVSZ01ueE4xRzlrbzRuSFM1aEhtdXU5Z3ZZQXFOb0U5U09CT1N3WHdtQ0htSmpEYXZhMjlsaHhfQzJYSVR0eTN2d3l0eGFyZXBtSUJNb1dIbmIxMmJoeDk4X0ZnSURoRnRER0lVRmREU20yMUZCRTlIeF9YdUxVQ1JYU3hMcnA1RFRJNXBCZVpyOUJOOXJR?oc=5",
-      "summary": "Four Perspectives on Certification in the AI Era IIBA",
-      "published_at": "2026-12-10T08:00:00Z",
+      "title": "Jennifer James Moothedan's Credentials wallet • International Institute of Business Analysis™ | IIBA® - Emeritus",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBTMzhKdDEzMzAzU3lfUmU5b19xYmxNMUVFeDZGSXZUOGw0cnE2dHljREYxNE9sNHFXbjNvZnZzUWV6X0JXaFFEZ1AtdEF1NUJwWDJwcDIzY0prTWJmazBKX2txdEhoZ19VdEl0bzZ2VHpDdUhTOEE?oc=5",
+      "summary": "Jennifer James Moothedan's Credentials wallet • International Institute of Business Analysis™ | IIBA® Emeritus",
+      "published_at": "2026-12-11T15:20:15Z",
       "image_url": "https://iiba.org/favicon.ico",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -852,18 +864,6 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/20e40b3b1ce53347.jpg"
-    },
-    {
-      "category": "Salesforce",
-      "source": "Google News · developer.salesforce.com",
-      "title": "PrivacyPolicyJob Class - Salesforce Developers",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVm9kT2dvT2FWaHhFenRzbTVfVzJtckUzX0QtbExPQ1ZrSHVYQUpWWEVfLWJJdC05djUxd2tjcHRxb095WDlvRktVbE9UUjMyMXRXcWlnOEx4X1Mwc2p1YVhKWnZzdURTSmdTY25acENwT1ZCVnd0X2pnYkdldk1jMU1PRXlON2pMTXVVS2RzODlKYXR1cTJJWENnSy1EYy12LTJIcjA0OWdId0ExUFdncHF3YzQ4UmxqODNGeTloWUotay1WU1Fv?oc=5",
-      "summary": "PrivacyPolicyJob Class Salesforce Developers",
-      "published_at": "2026-11-24T23:35:57Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
     }
   ],
   "sources_ok": [
