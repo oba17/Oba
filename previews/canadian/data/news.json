@@ -1,17 +1,29 @@
 {
-  "updated_at": "2026-12-26T14:57:27Z",
+  "updated_at": "2026-12-26T19:27:41Z",
   "articles": [
     {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "12 Days of Astra — Build something awesome in 3D and compete for $8.5k in OpenAI API credits - OpenAI Developer Community",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNnhqTlBOaFA4TVc4ZjFsd1ZvOTlZZmZZZFVKMG5WNnhNYlZOb3MyQmFVZ3p0c3NlWHp1N1Z6cFBOdXhzczdweHhRdE5TaVNwR21rWnhQMkwtTmo5RHFtU0V6blJSYXFoSHVEaDBJVVRTOVFCLXdBZEZxM2NDaTlsSmJIcjFlcThMOXI2OWVLNUFfQnJBVzA1dW1hZU1JZUpVUnFMMTNKb0VMX2QtbFEyeHpiVllVSHJJZFktbi1HVnZjOEE5bTlz?oc=5",
-      "summary": "12 Days of Astra — Build something awesome in 3D and compete for $8.5k in OpenAI API credits OpenAI Developer Community",
-      "published_at": "2026-12-25T20:05:52Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
+      "category": "Zoom",
+      "source": "Google News · zoom.com",
+      "title": "欢迎来到 Zoom 社区！ - Zoom Community",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPY0hUYmEyeFhvTHllVWpPSUNoeTY1SUQ2WHA2SzhlRWZWem56VTdEOURRbmVwV1hLazFHc3NxdEhRY3ZENmFlSDNYQjRhU1NuNTBjaG0xelE4V0ZEU1VpVXJlSGtQS3RRcGhYY0ZxZEVTWjlVUUVvRTk0S2doZ0hLbTRGdW1pRGJyZHhwRDFuOWJaWWV5NG9tZVNBUmhJRlJqZG04X204N21SX0toZ3UzdjQxNms?oc=5",
+      "summary": "欢迎来到 Zoom 社区！ Zoom Community",
+      "published_at": "2026-12-26T16:15:30Z",
+      "image_url": "https://zoom.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
+    },
+    {
+      "category": "Zoom",
+      "source": "Google News · zoom.com",
+      "title": "2027 Webinar Outlook: 11 Secrets You Need to Know Now - Zoom",
+      "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxNbndVYUYwUXFKaUhGTVBSQnFEaUNKSDlra1FoQVlzamJnT3AyVTlwTjFaQmF4dlBPODhzRW9FR3VlMlN2NUJXVVFrOGZSclhLcllZMlItdFd5S0I2LXNldHhFQ2o2NEgxSmx3WERlWmpqNGhiNVNYcEVXaVIyQjM5THdJeHliUW1lV1lkTzhHUUprYkc3QmlYRDFKQmVGREkweVllR01pelJYVmJUTUsxUWZJMU5vWXFhTGtkZGVCOEJ0c1EyNzctT3Z1TjRYRHJwR0xoV2lrUlljZE44d2dmM3AwRElyRlhsMGRzTXdiNWl6Z1U2dW1XTXVLN3pHT0xxZ0tSeF9WLVpGdHNYYUhhS05JVU5uVVBvRjAtQXp3MW8xOWxtb1JzanZfMmNqMS14ZWp1bEFaNzg5WUNybXZRWl9yMWFaWk9WQXBjQVRpQ0VMWHI4aVExU1Npc1ZoQQ?oc=5",
+      "summary": "2027 Webinar Outlook: 11 Secrets You Need to Know Now Zoom",
+      "published_at": "2026-12-26T14:33:46Z",
+      "image_url": "https://zoom.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
     },
     {
       "category": "AI",
@@ -19,7 +31,7 @@
       "title": "Using Skydive on Mac and Windows | OpenAI Help Center - OpenAI Help Center",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUUVQMGZXQWFfbnRvalV3NFdudG5wcnd5S0xqcUFRcmZ4OWd6Z2ZSUHVoV3RuZnlHOTJNOXFjYW9BN3dabHJsRldQQzRXd1JKS3dzeGhhLXB4Tm5LZjZRaUI2bnl3bk9qR0U0Y1FaY1hfMlN3dTJkdVQ0LUdPc0ZjbzlaZw?oc=5",
       "summary": "Using Skydive on Mac and Windows | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-25T18:46:00Z",
+      "published_at": "2026-12-26T12:48:22Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -28,22 +40,10 @@
     {
       "category": "AI",
       "source": "Google News · openai.com",
-      "title": "ChatGPT search recommendation, ranking, and personalization | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQXU5YTZQWG1iVmN2UlZkUDd2RkJWZUpjV1hLVlM2SVlGTy1tbDcwMmdkbE9GQndfRjl2YlcyY2VqTnh1RnpjeDNIQXh2akJIaS1ZMXJLU3FCTXBxUlRXbXBOU2ExVmxwLTVjM1NwQ1djVlNUZ1hKS18xZFJtbnFyMFpyekhHenhFLXI2eXkyZElSZkdJTWR4V2V1NkVmRkRYS2F1UA?oc=5",
-      "summary": "ChatGPT search recommendation, ranking, and personalization | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-25T14:22:06Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Generating sound in ChatGPT and Codex | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbFl5UmhNWWNSWWZveXFwN1BfVVBqbkFmSTJTQm1FTnB1Z0ZkeGxjSkNlaktEYm5kNTRXYmlpd2QxU1hpUmEzVE5BWlc4YlEyM3U3NENXd3U3b3NZb0RobTJZYWlteFY3ejJsbXM3aGJYT3pLWmNmbHVzZXRPQ0MwYlJOM1dHQ212YXc?oc=5",
-      "summary": "Generating sound in ChatGPT and Codex | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-25T13:40:53Z",
+      "title": "12 Days of Astra — Build something awesome in 3D and compete for $8.5k in OpenAI API credits - OpenAI Developer Community",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNnhqTlBOaFA4TVc4ZjFsd1ZvOTlZZmZZZFVKMG5WNnhNYlZOb3MyQmFVZ3p0c3NlWHp1N1Z6cFBOdXhzczdweHhRdE5TaVNwR21rWnhQMkwtTmo5RHFtU0V6blJSYXFoSHVEaDBJVVRTOVFCLXdBZEZxM2NDaTlsSmJIcjFlcThMOXI2OWVLNUFfQnJBVzA1dW1hZU1JZUpVUnFMMTNKb0VMX2QtbFEyeHpiVllVSHJJZFktbi1HVnZjOEE5bTlz?oc=5",
+      "summary": "12 Days of Astra — Build something awesome in 3D and compete for $8.5k in OpenAI API credits OpenAI Developer Community",
+      "published_at": "2026-12-25T20:05:52Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -98,23 +98,11 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
     },
     {
-      "category": "Zoom",
-      "source": "Google News · zoom.com",
-      "title": "Official Zoom Support | Help Center - Zoom",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTFFUWkRHQm92bmxqSzVXYkFDd3N6STNtZUx5SXdaa3hpRk5ZYTZBVjBuY19pdEJZYi1pRVoxOXhLcGxKbjE4d0oyYXJsbXBsczV4cHVwSklzN1BQMlVkdW1jWndSNTRtdWt3U1R5U0pCQ0V3WF9vTFJYSzVVbUxPOVhKTUFhejhXaVE3UXV1ZUFTcDBfVXpBRkxkMXBtaHFJLWlCbEpYNVBDNWt2ZEpDR2FCbDVsSVRNdDZaZk41UmppTlFvRDRZ?oc=5",
-      "summary": "Official Zoom Support | Help Center Zoom",
-      "published_at": "2026-12-24T19:46:50Z",
-      "image_url": "https://zoom.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
-    },
-    {
       "category": "Tech",
       "source": "Ars Technica",
-      "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+      "title": "Celebrate nature’s wild and wacky creatures with Animal Oddballs - Ars Technica",
       "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
-      "summary": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
+      "summary": "Celebrate nature’s wild and wacky creatures with Animal Oddballs Ars Technica",
       "published_at": "2026-12-24T18:44:38Z",
       "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/oddballs13-1152x648.jpg",
       "video_url": "",
@@ -183,6 +171,30 @@
     },
     {
       "category": "AI",
+      "source": "OpenAI News",
+      "title": "A Sonnet for Another Machine - OpenAI",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "summary": "A Sonnet for Another Machine OpenAI",
+      "published_at": "2026-12-24T02:03:54Z",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/5ruko0SDpbkDiAsQYB0iiu/9c0b3b6b1b53eaf3e156c00574593ecb/option-1-peach-violet-share-a-sonnet-for-another-machine.png?w=1600&h=900&fit=fill",
+      "video_url": "",
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/1cc6b365e0df248f.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Generating sound in ChatGPT and Codex | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbFl5UmhNWWNSWWZveXFwN1BfVVBqbkFmSTJTQm1FTnB1Z0ZkeGxjSkNlaktEYm5kNTRXYmlpd2QxU1hpUmEzVE5BWlc4YlEyM3U3NENXd3U3b3NZb0RobTJZYWlteFY3ejJsbXM3aGJYT3pLWmNmbHVzZXRPQ0MwYlJOM1dHQ212YXc?oc=5",
+      "summary": "Generating sound in ChatGPT and Codex | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-12-24T01:03:29Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
+    {
+      "category": "AI",
       "source": "Google News · openai.com",
       "title": "Sound System Card - OpenAI",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1nNGZNeVBzTThidVRENG9WTndYQlV5eUZHVlJjbHdOQlZnS1dsUkk5MUpRTzk5WUc0dlJFdWJJMURpY2o4QzluX200NFYtM1dLUGY4?oc=5",
@@ -242,18 +254,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
     },
     {
-      "category": "Zoom",
-      "source": "Google News · zoom.com",
-      "title": "Official Zoom Support | Help Center - Zoom",
-      "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxPVVZqY1FvVXhrZmE1c3BFcHg5eXZCdU1YZG5oTEt5SERXX0g1U2s0NVV5V3JjaWFEbGVDQmcyOUZodlZib1JKdVZjekoycElFNFFuNEJWR3UxMmViajJFLVFBYjU1TXgwVEJJUkJuWG8teU45QzRHcnNLTGh2SHlhLXMtX1pETE1VaHdncHBKdTJPb3RzNVNvOEdpQ2tUSXZLSFctVnFyaUhNa0d6eFI0OWM0eG0zZFhIOU1DRTl4bWJGTXJvc0ZQSlpyYnpUcjQ5OVVQV0xkYUtWTFIzc2xocEwtSWN2aUp2WDBKTVJkOVZ6Qk5qNmFtT2JhUmdRRlhOYjdFOV9sNDVXS1NuVnpWZERvSFRtWERKMUhya0FLQi1TWi1pRFFBVmJ6MGwwN1F2STdSQ1BNc2IxQm5XdTV5NnBOcHBlYmVFOUZlWlJTZnJ5elJudFE?oc=5",
-      "summary": "Official Zoom Support | Help Center Zoom",
-      "published_at": "2026-12-23T22:09:37Z",
-      "image_url": "https://zoom.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
-    },
-    {
       "category": "Tech",
       "source": "Ars Technica",
       "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine - Ars Technica",
@@ -276,6 +276,18 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/f89eb918b025c78a.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "ChatGPT search recommendation, ranking, and personalization | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQXU5YTZQWG1iVmN2UlZkUDd2RkJWZUpjV1hLVlM2SVlGTy1tbDcwMmdkbE9GQndfRjl2YlcyY2VqTnh1RnpjeDNIQXh2akJIaS1ZMXJLU3FCTXBxUlRXbXBOU2ExVmxwLTVjM1NwQ1djVlNUZ1hKS18xZFJtbnFyMFpyekhHenhFLXI2eXkyZElSZkdJTWR4V2V1NkVmRkRYS2F1UA?oc=5",
+      "summary": "ChatGPT search recommendation, ranking, and personalization | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-12-23T18:53:39Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
       "category": "Tech",
@@ -328,9 +340,9 @@
     {
       "category": "Tech",
       "source": "Ars Technica",
-      "title": "Roku's home screen is recommending Fox apps following acquisition",
+      "title": "Roku’s home screen is recommending Fox apps following acquisition - Ars Technica",
       "url": "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/",
-      "summary": "Users can opt out of recommendations.",
+      "summary": "Roku’s home screen is recommending Fox apps following acquisition Ars Technica",
       "published_at": "2026-12-23T17:20:38Z",
       "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2024/03/Roku-TV-1152x648.jpg",
       "video_url": "",
@@ -348,18 +360,6 @@
       "video_url": "",
       "image_kind": "article",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/05c0a6ed5fba1126.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "OpenAI News",
-      "title": "A Sonnet for Another Machine - OpenAI",
-      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-      "summary": "A Sonnet for Another Machine OpenAI",
-      "published_at": "2026-12-23T16:17:42Z",
-      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/5ruko0SDpbkDiAsQYB0iiu/9c0b3b6b1b53eaf3e156c00574593ecb/option-1-peach-violet-share-a-sonnet-for-another-machine.png?w=1600&h=900&fit=fill",
-      "video_url": "",
-      "image_kind": "article",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/1cc6b365e0df248f.jpg"
     },
     {
       "category": "Zoom",
@@ -604,6 +604,18 @@
     {
       "category": "Microsoft",
       "source": "Google News · techcommunity.microsoft.com",
+      "title": "Ask your Azure SRE Agent where the money goes: The new FinOps plugin - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdkZtakhBMnljQU5YWTlvdl9oYnNXYk1NZWUxUmI3X2paUTk1dHJIM2pHVTd0ZzRhUXRVcEF6SU9NcGVkQ09jVUNBTE9zY2UtTExXZ1JKNXNSc3pmWXJkVklzZkVybGI3RkFjVUVEOGhfemVwYTlRa0UzbWs0MlVtbVFXaExVbUFUNkdSaUJHMVc0Y0JLWWx6QUY2Y1IyX2RzZm1pU18wSV9yMzc3MDN2Wm9jTTJXUTd1SFJBR1pOUG13NmNqQ3l1T3dWb0M?oc=5",
+      "summary": "Ask your Azure SRE Agent where the money goes: The new FinOps plugin Microsoft Community Hub",
+      "published_at": "2026-12-19T02:17:02Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
+    },
+    {
+      "category": "Microsoft",
+      "source": "Google News · techcommunity.microsoft.com",
       "title": "Announcing availability of Muse models from Meta in Microsoft Foundry - Microsoft Community Hub",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUnIzZkJBVC0zLV9UWFp3aUxxdGpHTEw5anR0R0lCanVxWExQRVhyTk52LUJzUTZkOGVVMHlnT1Bpb28xSUtlSThqempJSUZFMHFKb3ctdWFXTGVGQmVtOFVkZlFJUzNWT0hBTE90aWZvOHY4ZjlUWjFUMXVFN2Q0NE54eF9wUTF6THZtUmxLQkVGOUhUaDAyVk1fcTROV183dlFoaHFnX1ZrMnlHajFkYWFXakxvX2drV3FxYWZHNnJGM2tRdmRZVlRwNHdQUzdLTzlzb0VsUQ?oc=5",
       "summary": "Announcing availability of Muse models from Meta in Microsoft Foundry Microsoft Community Hub",
@@ -703,18 +715,6 @@
       "title": "Reminder: SMTP AUTH Basic Authentication Will Be Disabled by Default Soon - Microsoft Community Hub",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSnkzTVlJNUc2VkdoR2picXY2NnMwQXYyeWVTSnJMRjJHeWJDUWF1TXJfM0xfaWRIWDZUX216aGNYMjlpczVaUnBodXNQcE5YYUJsM08zd2cxbGRmSUpuUjBkZjBSSVFqcGdINWk4UjUwekJpUlJhRzdMbUdrUnByaU5vVl9pdDFuNkotbml6d2RkWGZmYkt4QnkwRXM2TWkxLTc5Q1hIQXlZQkpWT09aMDNQX2h1TmNNUTctZ2lIS3A1TWlJNDRQRC1n?oc=5",
       "summary": "Reminder: SMTP AUTH Basic Authentication Will Be Disabled by Default Soon Microsoft Community Hub",
-      "published_at": "2026-12-16T08:00:00Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
-    },
-    {
-      "category": "Microsoft",
-      "source": "Google News · techcommunity.microsoft.com",
-      "title": "Now available: Work IQ context enhancements for agents - Microsoft Community Hub",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOS3BOejlOT3praW1VZHR0YUVFLUhZT0lwajNEUXlMejJQVnV1X3F2ZnlMSWJlMXJHY2UzMl82T1h6SElfQTdERXoybGZrNmhzVW1DQXp1NmpnRHZZNkduaURNM2Y4WXhhM0lNX0NJNENzUGtMd3N5bVNVaU1WYTJpb3NSbnNFSlBlcDFMRl9MdGJnT3ZVUXhxRDVuTzE1TzNGVnhaTG9WUktZQkV0VGd6NDJabU14Nmd0X2dpUGk4Q3FsRVU?oc=5",
-      "summary": "Now available: Work IQ context enhancements for agents Microsoft Community Hub",
       "published_at": "2026-12-16T08:00:00Z",
       "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
       "video_url": "",
