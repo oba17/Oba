@@ -1,25 +1,13 @@
 {
-  "updated_at": "2026-12-26T01:17:06Z",
+  "updated_at": "2026-12-26T07:26:16Z",
   "articles": [
-    {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Generating sound in ChatGPT and Codex | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbFl5UmhNWWNSWWZveXFwN1BfVVBqbkFmSTJTQm1FTnB1Z0ZkeGxjSkNlaktEYm5kNTRXYmlpd2QxU1hpUmEzVE5BWlc4YlEyM3U3NENXd3U3b3NZb0RobTJZYWlteFY3ejJsbXM3aGJYT3pLWmNmbHVzZXRPQ0MwYlJOM1dHQ212YXc?oc=5",
-      "summary": "Generating sound in ChatGPT and Codex | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-25T21:32:49Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
-    },
     {
       "category": "AI",
       "source": "Google News · openai.com",
       "title": "Using Skydive on Mac and Windows | OpenAI Help Center - OpenAI Help Center",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUUVQMGZXQWFfbnRvalV3NFdudG5wcnd5S0xqcUFRcmZ4OWd6Z2ZSUHVoV3RuZnlHOTJNOXFjYW9BN3dabHJsRldQQzRXd1JKS3dzeGhhLXB4Tm5LZjZRaUI2bnl3bk9qR0U0Y1FaY1hfMlN3dTJkdVQ0LUdPc0ZjbzlaZw?oc=5",
       "summary": "Using Skydive on Mac and Windows | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-25T18:44:01Z",
+      "published_at": "2026-12-26T00:45:37Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -52,10 +40,10 @@
     {
       "category": "AI",
       "source": "Google News · openai.com",
-      "title": "Usage limit problem in ChatGPT (Plus) - OpenAI Developer Community",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1PeHRkaFJaNXgxNjF4b0dDdjFOdS10MnZJOHBUUDZFLWZsSHhYRTBqR1g4OHM3T1ZaOWdaT1hmN2pDdk44cGJEUmRoaWhsMjdNcHdMdVlsbkM4MU5EV0UwWHpLTTVwaS1OdWo3eHd3MmgwSXpTNWN0ekxWZ2UzSEk?oc=5",
-      "summary": "Usage limit problem in ChatGPT (Plus) OpenAI Developer Community",
-      "published_at": "2026-12-25T06:28:31Z",
+      "title": "ChatGPT search recommendation, ranking, and personalization | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQXU5YTZQWG1iVmN2UlZkUDd2RkJWZUpjV1hLVlM2SVlGTy1tbDcwMmdkbE9GQndfRjl2YlcyY2VqTnh1RnpjeDNIQXh2akJIaS1ZMXJLU3FCTXBxUlRXbXBOU2ExVmxwLTVjM1NwQ1djVlNUZ1hKS18xZFJtbnFyMFpyekhHenhFLXI2eXkyZElSZkdJTWR4V2V1NkVmRkRYS2F1UA?oc=5",
+      "summary": "ChatGPT search recommendation, ranking, and personalization | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-12-25T04:10:36Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -72,30 +60,6 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "ChatGPT search recommendation, ranking, and personalization | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQXU5YTZQWG1iVmN2UlZkUDd2RkJWZUpjV1hLVlM2SVlGTy1tbDcwMmdkbE9GQndfRjl2YlcyY2VqTnh1RnpjeDNIQXh2akJIaS1ZMXJLU3FCTXBxUlRXbXBOU2ExVmxwLTVjM1NwQ1djVlNUZ1hKS18xZFJtbnFyMFpyekhHenhFLXI2eXkyZElSZkdJTWR4V2V1NkVmRkRYS2F1UA?oc=5",
-      "summary": "ChatGPT search recommendation, ranking, and personalization | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-25T02:01:58Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
-    },
-    {
-      "category": "Zoom",
-      "source": "Google News · zoom.com",
-      "title": "Official Zoom Support | Help Center - Zoom",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTFFUWkRHQm92bmxqSzVXYkFDd3N6STNtZUx5SXdaa3hpRk5ZYTZBVjBuY19pdEJZYi1pRVoxOXhLcGxKbjE4d0oyYXJsbXBsczV4cHVwSklzN1BQMlVkdW1jWndSNTRtdWt3U1R5U0pCQ0V3WF9vTFJYSzVVbUxPOVhKTUFhejhXaVE3UXV1ZUFTcDBfVXpBRkxkMXBtaHFJLWlCbEpYNVBDNWt2ZEpDR2FCbDVsSVRNdDZaZk41UmppTlFvRDRZ?oc=5",
-      "summary": "Official Zoom Support | Help Center Zoom",
-      "published_at": "2026-12-24T19:46:50Z",
-      "image_url": "https://zoom.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
     },
     {
       "category": "Tech",
@@ -160,18 +124,6 @@
     {
       "category": "AI",
       "source": "Google News · openai.com",
-      "title": "Sound generation in ChatGPT and Codex - Announcements - OpenAI Developer Community",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYnFyUzlfcllFZk84MG5uSjRNOXZWNWdmeGJudU9pRnFLaUdlV0FIVW5yU1hSODJDSlpMeWV4TmpIQkZNdEItNFZ4Z0Zvd21BUUxpampaaVFRVktXYmxvMFhFRzhjT214cU5raHl2UHJMTmQ2czBNcFQ5QWNMUTlQWkV3?oc=5",
-      "summary": "Sound generation in ChatGPT and Codex - Announcements OpenAI Developer Community",
-      "published_at": "2026-12-24T03:31:04Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "Google News · openai.com",
       "title": "Daughter · Poetry sampler - OpenAI",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNV3BWQ1NqdzEtaHc1T0ViOVNLbFJ1T1hjWi0zM3VOUkUzMnNRMnRJb1NYZzQ3N052djFDb2ZkM3R4Q0RiTEt5M29hUGVYVkhGZmlma2tCSi0wczVKRUJlZjhKU2M2UTUyWEV4RTVPYTItcFRlTWtQbnB0cTNMZ09Lbm1wVG1UelpvbVI1TnhXYjhQWmFXUjAtbl9SUVU2QlVWVENScQ?oc=5",
       "summary": "Daughter · Poetry sampler OpenAI",
@@ -188,6 +140,18 @@
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1nNGZNeVBzTThidVRENG9WTndYQlV5eUZHVlJjbHdOQlZnS1dsUkk5MUpRTzk5WUc0dlJFdWJJMURpY2o4QzluX200NFYtM1dLUGY4?oc=5",
       "summary": "Sound System Card OpenAI",
       "published_at": "2026-12-24T00:36:46Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Generating sound in ChatGPT and Codex | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbFl5UmhNWWNSWWZveXFwN1BfVVBqbkFmSTJTQm1FTnB1Z0ZkeGxjSkNlaktEYm5kNTRXYmlpd2QxU1hpUmEzVE5BWlc4YlEyM3U3NENXd3U3b3NZb0RobTJZYWlteFY3ejJsbXM3aGJYT3pLWmNmbHVzZXRPQ0MwYlJOM1dHQ212YXc?oc=5",
+      "summary": "Generating sound in ChatGPT and Codex | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-12-24T00:36:28Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -458,6 +422,18 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
+      "category": "AI",
+      "source": "OpenAI News",
+      "title": "Opening an OpenAI Office in Canada - OpenAI",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "summary": "Opening an OpenAI Office in Canada OpenAI",
+      "published_at": "2026-12-22T14:32:11Z",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/5ji75NZ735JMfLrwVB0NE6/bad88d6bd802f6ddcbd2ab011268cef3/canada-office-social.png?w=1600&h=900&fit=fill",
+      "video_url": "",
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/5b19711634b81f5d.jpg"
+    },
+    {
       "category": "Salesforce",
       "source": "Salesforce Developers",
       "title": "「今朝のサマリーを教えて」のひとことで朝の商談準備を自動化：Claude Code から Salesforce・Agentforce・Slack を MCP でつなぐ",
@@ -504,6 +480,18 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "OpenAI News",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak - OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "summary": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak OpenAI",
+      "published_at": "2026-12-21T20:37:25Z",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/5C62B5WttiYAEpHKVDuw3C/f6a54e387803ef737a81d1465a9a0cbd/gpt-6-2-cyber-open-graph.png?w=1600&h=900&fit=fill",
+      "video_url": "",
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b600ba88bd02049c.jpg"
     },
     {
       "category": "Microsoft",
@@ -591,30 +579,6 @@
     },
     {
       "category": "Salesforce",
-      "source": "Google News · developer.salesforce.com",
-      "title": "ProspectingAgentDataSource - Salesforce Developers",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRmk2YVIzaFNPNmxfdkhqOG01YzlRMGZsZFpBZk5iTHBfUXlhdENMRXJFS0RIMU00Y3lVdEZ3WUxacG5ocE85VzBERExkamZmWUFuNVlIUC1vVkxjLU1WbFdQdWU5ZEpuQnhtQi1HZjBqeTFPMnJlcUQ3YkVXMldTR2FWWDhJTVdMbXA0cUtsMVJrVHlva1lYZXJXNzQ4N2NITDZVUmRFR1Nqd0kxNEExQ1A2enVPRFZyMmx6YkhXTjMyNkFnQXhtb2FYTmVTOVZUbUE?oc=5",
-      "summary": "ProspectingAgentDataSource Salesforce Developers",
-      "published_at": "2026-12-20T20:06:22Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
-    },
-    {
-      "category": "Business Analysis",
-      "source": "Google News · iiba.org",
-      "title": "Entry Certificate in Business Analysis™ - Emeritus",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Zc3JrREk1c25XSXB0eUdxaFJKTHBNNU9EaUw3dTJFRGJ0bXktc1J3bEZOWHNhUFNZeDJTakt6ZW5vcGFnSjJVaDZSRWJNY3M0dHFpWnRhN2tjcktzZkZxT0pFMzljUnY5TWVkYg?oc=5",
-      "summary": "Entry Certificate in Business Analysis™ Emeritus",
-      "published_at": "2026-12-20T07:53:39Z",
-      "image_url": "https://iiba.org/favicon.ico",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
-    },
-    {
-      "category": "Salesforce",
       "source": "Salesforce Developers",
       "title": "Builder Central を Developer Edition で試す：日本語のプロンプトからアプリを作る流れ",
       "url": "https://developer.salesforce.com/blogs/2026/12/builder-central-developer-edition-jp",
@@ -640,18 +604,6 @@
     {
       "category": "Microsoft",
       "source": "Google News · techcommunity.microsoft.com",
-      "title": "GPT-Live-1.2 in Microsoft Foundry: Smarter, More Steerable Real-Time Voice - Microsoft Community Hub",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQU1adU9tc21LajBQRkdyQnRBZUY2bmF2U25wdTJ0OWtXMUg5YWFaQ1JGUTdSaTNqMWNkUENaWHp5aDFMZWY2UVA4ZEptYnRoS1BmSlRjcjNJaHN0WmRJaGlUcFFoWGthWExndS1DN1MweVUzUThNa3lzRUh3dnFMV2lJSmwwVFVKbm5QZjhOR0tmeVBnNVJud2x5X05pbXhQSVRhWThGVWUzdG4zYUYwMTFaSkdmUVhHaXdaajFFUVc3dmdGM0N2cnJJUkViMXR2WjBZeDMzU3BhMWs?oc=5",
-      "summary": "GPT-Live-1.2 in Microsoft Foundry: Smarter, More Steerable Real-Time Voice Microsoft Community Hub",
-      "published_at": "2026-12-18T21:53:22Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
-    },
-    {
-      "category": "Microsoft",
-      "source": "Google News · techcommunity.microsoft.com",
       "title": "Announcing availability of Muse models from Meta in Microsoft Foundry - Microsoft Community Hub",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUnIzZkJBVC0zLV9UWFp3aUxxdGpHTEw5anR0R0lCanVxWExQRVhyTk52LUJzUTZkOGVVMHlnT1Bpb28xSUtlSThqempJSUZFMHFKb3ctdWFXTGVGQmVtOFVkZlFJUzNWT0hBTE90aWZvOHY4ZjlUWjFUMXVFN2Q0NE54eF9wUTF6THZtUmxLQkVGOUhUaDAyVk1fcTROV183dlFoaHFnX1ZrMnlHajFkYWFXakxvX2drV3FxYWZHNnJGM2tRdmRZVlRwNHdQUzdLTzlzb0VsUQ?oc=5",
       "summary": "Announcing availability of Muse models from Meta in Microsoft Foundry Microsoft Community Hub",
@@ -662,24 +614,24 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
     },
     {
+      "category": "Zoom",
+      "source": "Zoom Blog",
+      "title": "From call to conversation: Why your phone should do more than just ring",
+      "url": "https://www.zoom.com/en/blog/ai-phone-answering-services-for-small-businesses/",
+      "summary": "Zoom Virtual Agent Receptionist can answer questions, book appointments, and pass callers to the right person with context, so your team can spend its time on the calls that need them.",
+      "published_at": "2026-12-18T18:00:00Z",
+      "image_url": "https://media.zoom.com/images/assets/OlderladyContactCenter.jpg/Zz1lZDUwY2UwYzg5MjUxMWYwOWE5NDc2ODdiOTZiYjJlYQ==",
+      "video_url": "",
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/8dca361108c95155.jpg"
+    },
+    {
       "category": "Microsoft",
       "source": "Google News · techcommunity.microsoft.com",
       "title": "Driver Certification Requirements Are Changing: Attestation Signing for Testing, WHCP for Production - Microsoft Community Hub",
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSlhnVmtMaXRzMVpxZDhDa2VDdmVqSnIzR3kyamRqTkNkNWtESWE5Wm1XUWdHbHhuZmRjRG5RdmU0M1dCTG8xZEM3ZXlIcEJvUE05eHNlWFhmZFh4RmI2QUx0emgtb2IyNDY2YlZxcndJMnhIWjZ0Ym91RElveFFHQ0NnMWhkV2lpTWtFT21kYUNLNWQ2QUZpcWFnZVlSeGtaamg2TVBBS2ZhLXUtcThCZlRzT19nODgtMllhZGlOdUxpelp0OXozdk1ZaFJsMWxxalNOVmFLd1N5cnQyd3RyODM2Yw?oc=5",
       "summary": "Driver Certification Requirements Are Changing: Attestation Signing for Testing, WHCP for Production Microsoft Community Hub",
       "published_at": "2026-12-18T17:24:17Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
-    },
-    {
-      "category": "Microsoft",
-      "source": "Google News · techcommunity.microsoft.com",
-      "title": "Available today: OpenAI's GPT-6.3 Astra in Microsoft Copilot - Microsoft Community Hub",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOck4wa1pMNnFSQnMwdjdpdmxLTzJaX1RqYXBsdzRjV0RZNm40ZjJJdTFqeGRrcXJlMVNmVmlUaFlTbks1a2I2R0VvU1pIWnJndEdkalNpTHBITnhfXzIwS3ZCS29ac3V2VE1udmFzeFJoeGZIUEhTX1RiYTZuQ2pBalFZcy1HUFdYMVZZdUVmYzFPRVM1R2VpOTVhcElIbnJnajRMeEFLaUJIaXQzcmljWXJ0bjlvZFJicWtBdVBrWnZYTG9HUUFDWU93?oc=5",
-      "summary": "Available today: OpenAI's GPT-6.3 Astra in Microsoft Copilot Microsoft Community Hub",
-      "published_at": "2026-12-18T00:18:58Z",
       "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -696,6 +648,30 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/12e572d91f90787c.jpg"
+    },
+    {
+      "category": "Microsoft",
+      "source": "Google News · techcommunity.microsoft.com",
+      "title": "Available today: OpenAI's GPT-6.3 Astra in Microsoft Copilot - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOck4wa1pMNnFSQnMwdjdpdmxLTzJaX1RqYXBsdzRjV0RZNm40ZjJJdTFqeGRrcXJlMVNmVmlUaFlTbks1a2I2R0VvU1pIWnJndEdkalNpTHBITnhfXzIwS3ZCS29ac3V2VE1udmFzeFJoeGZIUEhTX1RiYTZuQ2pBalFZcy1HUFdYMVZZdUVmYzFPRVM1R2VpOTVhcElIbnJnajRMeEFLaUJIaXQzcmljWXJ0bjlvZFJicWtBdVBrWnZYTG9HUUFDWU93?oc=5",
+      "summary": "Available today: OpenAI's GPT-6.3 Astra in Microsoft Copilot Microsoft Community Hub",
+      "published_at": "2026-12-17T08:00:00Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
+    },
+    {
+      "category": "Microsoft",
+      "source": "Google News · techcommunity.microsoft.com",
+      "title": "Protect against Agentic Offensive Frameworks with Microsoft Defender and Microsoft Perception - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOMFRSYUZYNzZuNWxVTU9NZ2tqV01xZ3VzaGRCaDhaNnU4ZTYwd0EwRlZZUnpkRFdTeG1DSGNCQkVTYkZjX1RseUV3ZnVNWkRrYUZnVHdRWnlsSmUzOTdFY3Nja2FMLXBWVHEwLXp3Um9PNGxMRlNiVERVVUN6SWtFalBGMXBTVjgyZEc3TkdGVmoxVFpqSms1LTJxaWZhNEJmWlhUSTFITkVjVFhyMzJ0NDBtWUloUXA4U3p5WlBEWVgxejRRTFNZZG5nRFdUd1FRRVhtR1hVM2ZiWEhqVnRFNmxwLUpTTEFnaWlybk16LXg?oc=5",
+      "summary": "Protect against Agentic Offensive Frameworks with Microsoft Defender and Microsoft Perception Microsoft Community Hub",
+      "published_at": "2026-12-17T08:00:00Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
     },
     {
       "category": "Microsoft",
@@ -806,6 +782,18 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
     },
     {
+      "category": "Business Analysis",
+      "source": "Google News · iiba.org",
+      "title": "Jennifer James Moothedan's Credentials wallet • International Institute of Business Analysis™ | IIBA® - Emeritus",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBTMzhKdDEzMzAzU3lfUmU5b19xYmxNMUVFeDZGSXZUOGw0cnE2dHljREYxNE9sNHFXbjNvZnZzUWV6X0JXaFFEZ1AtdEF1NUJwWDJwcDIzY0prTWJmazBKX2txdEhoZ19VdEl0bzZ2VHpDdUhTOEE?oc=5",
+      "summary": "Jennifer James Moothedan's Credentials wallet • International Institute of Business Analysis™ | IIBA® Emeritus",
+      "published_at": "2026-12-11T15:20:15Z",
+      "image_url": "https://iiba.org/favicon.ico",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
+    },
+    {
       "category": "Salesforce",
       "source": "Salesforce Developers",
       "title": "Design Agents for AI Skills in Coworker",
@@ -864,6 +852,18 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/541e6255fb68b4d7.jpg"
+    },
+    {
+      "category": "Salesforce",
+      "source": "Google News · developer.salesforce.com",
+      "title": "LearningRule - Salesforce Developers",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRGJZel9GMGVCU0Vqd0dzUnNxcUhNUjNHbUtSUXFIMWc4RTEzYXhOVkJ6X01TZ2Q5ZUlrdllLcFZKcnJQa1c0RUExSkJ6VUUzdFFyTlFEUl9VdF9mWjQxVlhDTjk4TDcxOXVWYktjZU9fQ20wdGp3bFMyTkFNQzFVY3QzRGlJV044SEhrb0xEaEJUMHBtSUw3YThrX2dWa1hSRGY2Q2FOVFkwUU85ZlVkUg?oc=5",
+      "summary": "LearningRule Salesforce Developers",
+      "published_at": "2026-11-07T00:32:39Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
     }
   ],
   "sources_ok": [
