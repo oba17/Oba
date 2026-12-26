@@ -1,13 +1,49 @@
 {
-  "updated_at": "2026-12-26T07:26:16Z",
+  "updated_at": "2026-12-26T14:57:27Z",
   "articles": [
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "12 Days of Astra — Build something awesome in 3D and compete for $8.5k in OpenAI API credits - OpenAI Developer Community",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNnhqTlBOaFA4TVc4ZjFsd1ZvOTlZZmZZZFVKMG5WNnhNYlZOb3MyQmFVZ3p0c3NlWHp1N1Z6cFBOdXhzczdweHhRdE5TaVNwR21rWnhQMkwtTmo5RHFtU0V6blJSYXFoSHVEaDBJVVRTOVFCLXdBZEZxM2NDaTlsSmJIcjFlcThMOXI2OWVLNUFfQnJBVzA1dW1hZU1JZUpVUnFMMTNKb0VMX2QtbFEyeHpiVllVSHJJZFktbi1HVnZjOEE5bTlz?oc=5",
+      "summary": "12 Days of Astra — Build something awesome in 3D and compete for $8.5k in OpenAI API credits OpenAI Developer Community",
+      "published_at": "2026-12-25T20:05:52Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
     {
       "category": "AI",
       "source": "Google News · openai.com",
       "title": "Using Skydive on Mac and Windows | OpenAI Help Center - OpenAI Help Center",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUUVQMGZXQWFfbnRvalV3NFdudG5wcnd5S0xqcUFRcmZ4OWd6Z2ZSUHVoV3RuZnlHOTJNOXFjYW9BN3dabHJsRldQQzRXd1JKS3dzeGhhLXB4Tm5LZjZRaUI2bnl3bk9qR0U0Y1FaY1hfMlN3dTJkdVQ0LUdPc0ZjbzlaZw?oc=5",
       "summary": "Using Skydive on Mac and Windows | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-26T00:45:37Z",
+      "published_at": "2026-12-25T18:46:00Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "ChatGPT search recommendation, ranking, and personalization | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQXU5YTZQWG1iVmN2UlZkUDd2RkJWZUpjV1hLVlM2SVlGTy1tbDcwMmdkbE9GQndfRjl2YlcyY2VqTnh1RnpjeDNIQXh2akJIaS1ZMXJLU3FCTXBxUlRXbXBOU2ExVmxwLTVjM1NwQ1djVlNUZ1hKS18xZFJtbnFyMFpyekhHenhFLXI2eXkyZElSZkdJTWR4V2V1NkVmRkRYS2F1UA?oc=5",
+      "summary": "ChatGPT search recommendation, ranking, and personalization | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-12-25T14:22:06Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Generating sound in ChatGPT and Codex | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbFl5UmhNWWNSWWZveXFwN1BfVVBqbkFmSTJTQm1FTnB1Z0ZkeGxjSkNlaktEYm5kNTRXYmlpd2QxU1hpUmEzVE5BWlc4YlEyM3U3NENXd3U3b3NZb0RobTJZYWlteFY3ejJsbXM3aGJYT3pLWmNmbHVzZXRPQ0MwYlJOM1dHQ212YXc?oc=5",
+      "summary": "Generating sound in ChatGPT and Codex | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-12-25T13:40:53Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -40,10 +76,10 @@
     {
       "category": "AI",
       "source": "Google News · openai.com",
-      "title": "ChatGPT search recommendation, ranking, and personalization | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQXU5YTZQWG1iVmN2UlZkUDd2RkJWZUpjV1hLVlM2SVlGTy1tbDcwMmdkbE9GQndfRjl2YlcyY2VqTnh1RnpjeDNIQXh2akJIaS1ZMXJLU3FCTXBxUlRXbXBOU2ExVmxwLTVjM1NwQ1djVlNUZ1hKS18xZFJtbnFyMFpyekhHenhFLXI2eXkyZElSZkdJTWR4V2V1NkVmRkRYS2F1UA?oc=5",
-      "summary": "ChatGPT search recommendation, ranking, and personalization | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-25T04:10:36Z",
+      "title": "Usage limit problem in ChatGPT (Plus) - OpenAI Developer Community",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1PeHRkaFJaNXgxNjF4b0dDdjFOdS10MnZJOHBUUDZFLWZsSHhYRTBqR1g4OHM3T1ZaOWdaT1hmN2pDdk44cGJEUmRoaWhsMjdNcHdMdVlsbkM4MU5EV0UwWHpLTTVwaS1OdWo3eHd3MmgwSXpTNWN0ekxWZ2UzSEk?oc=5",
+      "summary": "Usage limit problem in ChatGPT (Plus) OpenAI Developer Community",
+      "published_at": "2026-12-25T06:28:31Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -60,6 +96,18 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
+    },
+    {
+      "category": "Zoom",
+      "source": "Google News · zoom.com",
+      "title": "Official Zoom Support | Help Center - Zoom",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTFFUWkRHQm92bmxqSzVXYkFDd3N6STNtZUx5SXdaa3hpRk5ZYTZBVjBuY19pdEJZYi1pRVoxOXhLcGxKbjE4d0oyYXJsbXBsczV4cHVwSklzN1BQMlVkdW1jWndSNTRtdWt3U1R5U0pCQ0V3WF9vTFJYSzVVbUxPOVhKTUFhejhXaVE3UXV1ZUFTcDBfVXpBRkxkMXBtaHFJLWlCbEpYNVBDNWt2ZEpDR2FCbDVsSVRNdDZaZk41UmppTlFvRDRZ?oc=5",
+      "summary": "Official Zoom Support | Help Center Zoom",
+      "published_at": "2026-12-24T19:46:50Z",
+      "image_url": "https://zoom.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
     },
     {
       "category": "Tech",
@@ -146,18 +194,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Generating sound in ChatGPT and Codex | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbFl5UmhNWWNSWWZveXFwN1BfVVBqbkFmSTJTQm1FTnB1Z0ZkeGxjSkNlaktEYm5kNTRXYmlpd2QxU1hpUmEzVE5BWlc4YlEyM3U3NENXd3U3b3NZb0RobTJZYWlteFY3ejJsbXM3aGJYT3pLWmNmbHVzZXRPQ0MwYlJOM1dHQ212YXc?oc=5",
-      "summary": "Generating sound in ChatGPT and Codex | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-24T00:36:28Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
-    },
-    {
       "category": "Tech",
       "source": "Ars Technica",
       "title": "In Memoriam: Our top 12 Clint Eastwood films - Ars Technica",
@@ -200,6 +236,18 @@
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQUpBa3ZpMkR0cHB0ZzdfQTdRUlZYckhhSlZuT2daVEVhakFrQmFWcjROZG1nNDkzbVpHNHRsZWJZd18tY19LeUx1UHI2Q05UY1UtRUdmaTY3TUFKMnJjVS1qSGxOeWE0WlBRbW1weUtZMlF1azVLOFJfeTk5OVBFS1BQR1NTOHc?oc=5",
       "summary": "Zoom 52310095527 Zoom",
       "published_at": "2026-12-23T22:39:17Z",
+      "image_url": "https://zoom.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
+    },
+    {
+      "category": "Zoom",
+      "source": "Google News · zoom.com",
+      "title": "Official Zoom Support | Help Center - Zoom",
+      "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxPVVZqY1FvVXhrZmE1c3BFcHg5eXZCdU1YZG5oTEt5SERXX0g1U2s0NVV5V3JjaWFEbGVDQmcyOUZodlZib1JKdVZjekoycElFNFFuNEJWR3UxMmViajJFLVFBYjU1TXgwVEJJUkJuWG8teU45QzRHcnNLTGh2SHlhLXMtX1pETE1VaHdncHBKdTJPb3RzNVNvOEdpQ2tUSXZLSFctVnFyaUhNa0d6eFI0OWM0eG0zZFhIOU1DRTl4bWJGTXJvc0ZQSlpyYnpUcjQ5OVVQV0xkYUtWTFIzc2xocEwtSWN2aUp2WDBKTVJkOVZ6Qk5qNmFtT2JhUmdRRlhOYjdFOV9sNDVXS1NuVnpWZERvSFRtWERKMUhya0FLQi1TWi1pRFFBVmJ6MGwwN1F2STdSQ1BNc2IxQm5XdTV5NnBOcHBlYmVFOUZlWlJTZnJ5elJudFE?oc=5",
+      "summary": "Official Zoom Support | Help Center Zoom",
+      "published_at": "2026-12-23T22:09:37Z",
       "image_url": "https://zoom.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -352,18 +400,6 @@
     {
       "category": "AI",
       "source": "OpenAI News",
-      "title": "An update on OpenAI’s approach to safety cases - OpenAI",
-      "url": "https://openai.com/index/openai-safety-cases-update",
-      "summary": "An update on OpenAI’s approach to safety cases OpenAI",
-      "published_at": "2026-12-22T19:25:08Z",
-      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/7v0moGx7kByo8Yp7Huwmbm/37b1e951d2900a2f4ee865d0e97c2325/openai-safety-cases-update-social.png?w=1600&h=900&fit=fill",
-      "video_url": "",
-      "image_kind": "article",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/92ff1bdee95eb081.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "OpenAI News",
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra - OpenAI",
       "url": "https://openai.com/index/chatgpt-financial-services-updates",
       "summary": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra OpenAI",
@@ -482,18 +518,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
     },
     {
-      "category": "AI",
-      "source": "OpenAI News",
-      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak - OpenAI",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "summary": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak OpenAI",
-      "published_at": "2026-12-21T20:37:25Z",
-      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/5C62B5WttiYAEpHKVDuw3C/f6a54e387803ef737a81d1465a9a0cbd/gpt-6-2-cyber-open-graph.png?w=1600&h=900&fit=fill",
-      "video_url": "",
-      "image_kind": "article",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b600ba88bd02049c.jpg"
-    },
-    {
       "category": "Microsoft",
       "source": "Google News · techcommunity.microsoft.com",
       "title": "Claude Opus 5.6 and Claude Sonnet 5.6 now available in Microsoft Foundry - Microsoft Community Hub",
@@ -528,18 +552,6 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
-    },
-    {
-      "category": "Zoom",
-      "source": "Google News · zoom.com",
-      "title": "Latest Zoom Release Notes by Product | New Features and Fixes - Zoom",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOdlZzakl6c3g0c0w1WEZPaG9Ib0JILWdzVnFMUzVzSVozWXN5Wm1WVHYzRHlUdjhfaTdLdEo4YlhlRndJVWkzckJGS3E3YlNoRmM0ZEw0OFd1SjBBdXVMajAzT0toamN1d1N1TGEyMmRfTmtTbzhaaVlXQ2xINnQyeldvNkVkWWh1N1U4dmd1cTVtaUxWV0FGOVlpUDJZZGV5anN6V2hJNG9Kb0NLSTFhdWNTNEsyTTVNVWd4dmdYc2JxT0pwdE9WckxqXzZIZXJwc1JlckpPNVNidDhwX19ZRUEtVGstTlVCT3B1eEd6am93akRkVW8yZS05ZG12REJpX2c?oc=5",
-      "summary": "Latest Zoom Release Notes by Product | New Features and Fixes Zoom",
-      "published_at": "2026-12-21T16:41:43Z",
-      "image_url": "https://zoom.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
     },
     {
       "category": "Zoom",
@@ -592,18 +604,6 @@
     {
       "category": "Microsoft",
       "source": "Google News · techcommunity.microsoft.com",
-      "title": "Ask your Azure SRE Agent where the money goes: The new FinOps plugin - Microsoft Community Hub",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdkZtakhBMnljQU5YWTlvdl9oYnNXYk1NZWUxUmI3X2paUTk1dHJIM2pHVTd0ZzRhUXRVcEF6SU9NcGVkQ09jVUNBTE9zY2UtTExXZ1JKNXNSc3pmWXJkVklzZkVybGI3RkFjVUVEOGhfemVwYTlRa0UzbWs0MlVtbVFXaExVbUFUNkdSaUJHMVc0Y0JLWWx6QUY2Y1IyX2RzZm1pU18wSV9yMzc3MDN2Wm9jTTJXUTd1SFJBR1pOUG13NmNqQ3l1T3dWb0M?oc=5",
-      "summary": "Ask your Azure SRE Agent where the money goes: The new FinOps plugin Microsoft Community Hub",
-      "published_at": "2026-12-19T02:17:02Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
-    },
-    {
-      "category": "Microsoft",
-      "source": "Google News · techcommunity.microsoft.com",
       "title": "Announcing availability of Muse models from Meta in Microsoft Foundry - Microsoft Community Hub",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUnIzZkJBVC0zLV9UWFp3aUxxdGpHTEw5anR0R0lCanVxWExQRVhyTk52LUJzUTZkOGVVMHlnT1Bpb28xSUtlSThqempJSUZFMHFKb3ctdWFXTGVGQmVtOFVkZlFJUzNWT0hBTE90aWZvOHY4ZjlUWjFUMXVFN2Q0NE54eF9wUTF6THZtUmxLQkVGOUhUaDAyVk1fcTROV183dlFoaHFnX1ZrMnlHajFkYWFXakxvX2drV3FxYWZHNnJGM2tRdmRZVlRwNHdQUzdLTzlzb0VsUQ?oc=5",
       "summary": "Announcing availability of Muse models from Meta in Microsoft Foundry Microsoft Community Hub",
@@ -612,18 +612,6 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
-    },
-    {
-      "category": "Zoom",
-      "source": "Zoom Blog",
-      "title": "From call to conversation: Why your phone should do more than just ring",
-      "url": "https://www.zoom.com/en/blog/ai-phone-answering-services-for-small-businesses/",
-      "summary": "Zoom Virtual Agent Receptionist can answer questions, book appointments, and pass callers to the right person with context, so your team can spend its time on the calls that need them.",
-      "published_at": "2026-12-18T18:00:00Z",
-      "image_url": "https://media.zoom.com/images/assets/OlderladyContactCenter.jpg/Zz1lZDUwY2UwYzg5MjUxMWYwOWE5NDc2ODdiOTZiYjJlYQ==",
-      "video_url": "",
-      "image_kind": "article",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/8dca361108c95155.jpg"
     },
     {
       "category": "Microsoft",
@@ -652,9 +640,9 @@
     {
       "category": "Microsoft",
       "source": "Google News · techcommunity.microsoft.com",
-      "title": "Available today: OpenAI's GPT-6.3 Astra in Microsoft Copilot - Microsoft Community Hub",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOck4wa1pMNnFSQnMwdjdpdmxLTzJaX1RqYXBsdzRjV0RZNm40ZjJJdTFqeGRrcXJlMVNmVmlUaFlTbks1a2I2R0VvU1pIWnJndEdkalNpTHBITnhfXzIwS3ZCS29ac3V2VE1udmFzeFJoeGZIUEhTX1RiYTZuQ2pBalFZcy1HUFdYMVZZdUVmYzFPRVM1R2VpOTVhcElIbnJnajRMeEFLaUJIaXQzcmljWXJ0bjlvZFJicWtBdVBrWnZYTG9HUUFDWU93?oc=5",
-      "summary": "Available today: OpenAI's GPT-6.3 Astra in Microsoft Copilot Microsoft Community Hub",
+      "title": "Protect against Agentic Offensive Frameworks with Microsoft Defender and Microsoft Perception - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOMFRSYUZYNzZuNWxVTU9NZ2tqV01xZ3VzaGRCaDhaNnU4ZTYwd0EwRlZZUnpkRFdTeG1DSGNCQkVTYkZjX1RseUV3ZnVNWkRrYUZnVHdRWnlsSmUzOTdFY3Nja2FMLXBWVHEwLXp3Um9PNGxMRlNiVERVVUN6SWtFalBGMXBTVjgyZEc3TkdGVmoxVFpqSms1LTJxaWZhNEJmWlhUSTFITkVjVFhyMzJ0NDBtWUloUXA4U3p5WlBEWVgxejRRTFNZZG5nRFdUd1FRRVhtR1hVM2ZiWEhqVnRFNmxwLUpTTEFnaWlybk16LXg?oc=5",
+      "summary": "Protect against Agentic Offensive Frameworks with Microsoft Defender and Microsoft Perception Microsoft Community Hub",
       "published_at": "2026-12-17T08:00:00Z",
       "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
       "video_url": "",
@@ -664,9 +652,9 @@
     {
       "category": "Microsoft",
       "source": "Google News · techcommunity.microsoft.com",
-      "title": "Protect against Agentic Offensive Frameworks with Microsoft Defender and Microsoft Perception - Microsoft Community Hub",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOMFRSYUZYNzZuNWxVTU9NZ2tqV01xZ3VzaGRCaDhaNnU4ZTYwd0EwRlZZUnpkRFdTeG1DSGNCQkVTYkZjX1RseUV3ZnVNWkRrYUZnVHdRWnlsSmUzOTdFY3Nja2FMLXBWVHEwLXp3Um9PNGxMRlNiVERVVUN6SWtFalBGMXBTVjgyZEc3TkdGVmoxVFpqSms1LTJxaWZhNEJmWlhUSTFITkVjVFhyMzJ0NDBtWUloUXA4U3p5WlBEWVgxejRRTFNZZG5nRFdUd1FRRVhtR1hVM2ZiWEhqVnRFNmxwLUpTTEFnaWlybk16LXg?oc=5",
-      "summary": "Protect against Agentic Offensive Frameworks with Microsoft Defender and Microsoft Perception Microsoft Community Hub",
+      "title": "Available today: OpenAI's GPT-6.3 Astra in Microsoft Copilot - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOck4wa1pMNnFSQnMwdjdpdmxLTzJaX1RqYXBsdzRjV0RZNm40ZjJJdTFqeGRrcXJlMVNmVmlUaFlTbks1a2I2R0VvU1pIWnJndEdkalNpTHBITnhfXzIwS3ZCS29ac3V2VE1udmFzeFJoeGZIUEhTX1RiYTZuQ2pBalFZcy1HUFdYMVZZdUVmYzFPRVM1R2VpOTVhcElIbnJnajRMeEFLaUJIaXQzcmljWXJ0bjlvZFJicWtBdVBrWnZYTG9HUUFDWU93?oc=5",
+      "summary": "Available today: OpenAI's GPT-6.3 Astra in Microsoft Copilot Microsoft Community Hub",
       "published_at": "2026-12-17T08:00:00Z",
       "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
       "video_url": "",
@@ -715,6 +703,18 @@
       "title": "Reminder: SMTP AUTH Basic Authentication Will Be Disabled by Default Soon - Microsoft Community Hub",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSnkzTVlJNUc2VkdoR2picXY2NnMwQXYyeWVTSnJMRjJHeWJDUWF1TXJfM0xfaWRIWDZUX216aGNYMjlpczVaUnBodXNQcE5YYUJsM08zd2cxbGRmSUpuUjBkZjBSSVFqcGdINWk4UjUwekJpUlJhRzdMbUdrUnByaU5vVl9pdDFuNkotbml6d2RkWGZmYkt4QnkwRXM2TWkxLTc5Q1hIQXlZQkpWT09aMDNQX2h1TmNNUTctZ2lIS3A1TWlJNDRQRC1n?oc=5",
       "summary": "Reminder: SMTP AUTH Basic Authentication Will Be Disabled by Default Soon Microsoft Community Hub",
+      "published_at": "2026-12-16T08:00:00Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
+    },
+    {
+      "category": "Microsoft",
+      "source": "Google News · techcommunity.microsoft.com",
+      "title": "Now available: Work IQ context enhancements for agents - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOS3BOejlOT3praW1VZHR0YUVFLUhZT0lwajNEUXlMejJQVnV1X3F2ZnlMSWJlMXJHY2UzMl82T1h6SElfQTdERXoybGZrNmhzVW1DQXp1NmpnRHZZNkduaURNM2Y4WXhhM0lNX0NJNENzUGtMd3N5bVNVaU1WYTJpb3NSbnNFSlBlcDFMRl9MdGJnT3ZVUXhxRDVuTzE1TzNGVnhaTG9WUktZQkV0VGd6NDJabU14Nmd0X2dpUGk4Q3FsRVU?oc=5",
+      "summary": "Now available: Work IQ context enhancements for agents Microsoft Community Hub",
       "published_at": "2026-12-16T08:00:00Z",
       "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
       "video_url": "",
