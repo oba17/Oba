@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-27T18:55:47Z",
+  "updated_at": "2026-12-27T22:57:00Z",
   "articles": [
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Using Skydive on Mac and Windows | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUUVQMGZXQWFfbnRvalV3NFdudG5wcnd5S0xqcUFRcmZ4OWd6Z2ZSUHVoV3RuZnlHOTJNOXFjYW9BN3dabHJsRldQQzRXd1JKS3dzeGhhLXB4Tm5LZjZRaUI2bnl3bk9qR0U0Y1FaY1hfMlN3dTJkdVQ0LUdPc0ZjbzlaZw?oc=5",
+      "summary": "Using Skydive on Mac and Windows | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-12-27T00:52:51Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
     {
       "category": "Business Analysis",
       "source": "Adaptive US",
@@ -38,18 +50,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/1639fc664321309e.jpg"
     },
     {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Using Skydive on Mac and Windows | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUUVQMGZXQWFfbnRvalV3NFdudG5wcnd5S0xqcUFRcmZ4OWd6Z2ZSUHVoV3RuZnlHOTJNOXFjYW9BN3dabHJsRldQQzRXd1JKS3dzeGhhLXB4Tm5LZjZRaUI2bnl3bk9qR0U0Y1FaY1hfMlN3dTJkdVQ0LUdPc0ZjbzlaZw?oc=5",
-      "summary": "Using Skydive on Mac and Windows | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-26T18:52:09Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
-    },
-    {
       "category": "Zoom",
       "source": "Google News · zoom.com",
       "title": "Customer Story: Surrey and Sussex Healthcare NHS Trust - Zoom",
@@ -62,12 +62,24 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
     },
     {
+      "category": "Zoom",
+      "source": "Google News · zoom.com",
+      "title": "Virtual Agent How-To Guide ZVA-ZCX - Zoom",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaVc5SW5XX0pyOGRKU2Z2Y0x2dlp3SktRU0ZjdTZTSEhzU2lWQkFVYkdrMWZoWG5wZEQ0R29TTmd6SnVKQXJQenNkN0lmaV9oclNZSXRuVUVzM1BPUTlsODJKSUVqdjdlUXduWUVoTjV4cU5JMHhlbHE0MzlJU1ZLZkl2WjNvUEFMdVcxVkpWbm01a2lYeEhBbnM2RkJwajdfcWhVNGU5eTQ3Q05EVHlReE9pSUh4YlNJdmtPN3lrdk1nOS0wWDRENg?oc=5",
+      "summary": "Virtual Agent How-To Guide ZVA-ZCX Zoom",
+      "published_at": "2026-12-26T00:54:54Z",
+      "image_url": "https://zoom.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
+    },
+    {
       "category": "AI",
       "source": "Google News · openai.com",
-      "title": "12 Days of Astra — Build something awesome in 3D and compete for $8.5k in OpenAI API credits - Announcements - OpenAI Developer Communi…",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNnhqTlBOaFA4TVc4ZjFsd1ZvOTlZZmZZZFVKMG5WNnhNYlZOb3MyQmFVZ3p0c3NlWHp1N1Z6cFBOdXhzczdweHhRdE5TaVNwR21rWnhQMkwtTmo5RHFtU0V6blJSYXFoSHVEaDBJVVRTOVFCLXdBZEZxM2NDaTlsSmJIcjFlcThMOXI2OWVLNUFfQnJBVzA1dW1hZU1JZUpVUnFMMTNKb0VMX2QtbFEyeHpiVllVSHJJZFktbi1HVnZjOEE5bTlz?oc=5",
-      "summary": "12 Days of Astra — Build something awesome in 3D and compete for $8.5k in OpenAI API credits - Announcements OpenAI Developer Community",
-      "published_at": "2026-12-25T20:05:52Z",
+      "title": "ChatGPT search recommendation, ranking, and personalization | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQXU5YTZQWG1iVmN2UlZkUDd2RkJWZUpjV1hLVlM2SVlGTy1tbDcwMmdkbE9GQndfRjl2YlcyY2VqTnh1RnpjeDNIQXh2akJIaS1ZMXJLU3FCTXBxUlRXbXBOU2ExVmxwLTVjM1NwQ1djVlNUZ1hKS18xZFJtbnFyMFpyekhHenhFLXI2eXkyZElSZkdJTWR4V2V1NkVmRkRYS2F1UA?oc=5",
+      "summary": "ChatGPT search recommendation, ranking, and personalization | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-12-25T20:35:53Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -76,10 +88,10 @@
     {
       "category": "AI",
       "source": "Google News · openai.com",
-      "title": "ChatGPT search recommendation, ranking, and personalization | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQXU5YTZQWG1iVmN2UlZkUDd2RkJWZUpjV1hLVlM2SVlGTy1tbDcwMmdkbE9GQndfRjl2YlcyY2VqTnh1RnpjeDNIQXh2akJIaS1ZMXJLU3FCTXBxUlRXbXBOU2ExVmxwLTVjM1NwQ1djVlNUZ1hKS18xZFJtbnFyMFpyekhHenhFLXI2eXkyZElSZkdJTWR4V2V1NkVmRkRYS2F1UA?oc=5",
-      "summary": "ChatGPT search recommendation, ranking, and personalization | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-25T17:30:35Z",
+      "title": "12 Days of Astra — Build something awesome in 3D and compete for $8.5k in OpenAI API credits - Announcements - OpenAI Developer Communi…",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNnhqTlBOaFA4TVc4ZjFsd1ZvOTlZZmZZZFVKMG5WNnhNYlZOb3MyQmFVZ3p0c3NlWHp1N1Z6cFBOdXhzczdweHhRdE5TaVNwR21rWnhQMkwtTmo5RHFtU0V6blJSYXFoSHVEaDBJVVRTOVFCLXdBZEZxM2NDaTlsSmJIcjFlcThMOXI2OWVLNUFfQnJBVzA1dW1hZU1JZUpVUnFMMTNKb0VMX2QtbFEyeHpiVllVSHJJZFktbi1HVnZjOEE5bTlz?oc=5",
+      "summary": "12 Days of Astra — Build something awesome in 3D and compete for $8.5k in OpenAI API credits - Announcements OpenAI Developer Community",
+      "published_at": "2026-12-25T20:05:52Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -110,6 +122,18 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
     },
     {
+      "category": "Business Analysis",
+      "source": "Google News · iiba.org",
+      "title": "The Strategic Change Agent: Human Intelligence in an AI World - IIBA South Africa",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQM2M3R1h0YTNHT3dyenVNVFdGejZjZnBjSlhpd21EMlFnbkZYVGdFSzltTnhmRUxMZkVzbmFYX0FFOUZISVVuaUtNYTFPVTlaYlRpOG44N2xHS3M1NzY2eUlVYlBXbWVQci1CU0RVTC1rSGZVaTlKUll1WjNLd2c0cUtWWjI2RkxFWm5LOFFPQ0xSdE55NS1KRTdFOW5zVmphUk40?oc=5",
+      "summary": "The Strategic Change Agent: Human Intelligence in an AI World IIBA South Africa",
+      "published_at": "2026-12-25T02:23:46Z",
+      "image_url": "https://iiba.org/favicon.ico",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
+    },
+    {
       "category": "Zoom",
       "source": "Google News · zoom.com",
       "title": "Official Zoom Support | Help Center - Zoom",
@@ -132,6 +156,18 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b41c8903590a0cfe.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Support for ChatGPT and Codex usage on personal plans - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVXBwQ0lKZzFqRGQ1OER1ZnhYRlVxNnI4akxhSm11Q1YxZ2lJV3J4bzBxV2s0MG9HZjJpVExPUXNvbnJsakFDR3l2S21GTXpVWW1FNjFFcmQ2MG13M0Y0SkpaNUh3c2VJbk5hU2VQNnJBRUo2TGloWl9Kd0c3RzJnLVhtRXBLMEFSd01KazF1SjBKeHdtek9OXzVJQm4tRk0?oc=5",
+      "summary": "Support for ChatGPT and Codex usage on personal plans OpenAI Help Center",
+      "published_at": "2026-12-24T18:00:58Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
       "category": "Tech",
@@ -194,18 +230,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
     },
     {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Support for ChatGPT and Codex usage on personal plans - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVXBwQ0lKZzFqRGQ1OER1ZnhYRlVxNnI4akxhSm11Q1YxZ2lJV3J4bzBxV2s0MG9HZjJpVExPUXNvbnJsakFDR3l2S21GTXpVWW1FNjFFcmQ2MG13M0Y0SkpaNUh3c2VJbk5hU2VQNnJBRUo2TGloWl9Kd0c3RzJnLVhtRXBLMEFSd01KazF1SjBKeHdtek9OXzVJQm4tRk0?oc=5",
-      "summary": "Support for ChatGPT and Codex usage on personal plans OpenAI Help Center",
-      "published_at": "2026-12-24T06:49:48Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
-    },
-    {
       "category": "Business Analysis",
       "source": "Adaptive US",
       "title": "Evaluation Criteria Explained with a Weighted Scoring Example",
@@ -266,16 +290,16 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/127b55f12f521eae.jpg"
     },
     {
-      "category": "Zoom",
-      "source": "Google News · zoom.com",
-      "title": "Official Zoom Support | Help Center - Zoom",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNRkVqZldzRlh3cXY4eDNJREJZNzdfMFllUTVLSnNoN0VVd1o5OFl6YzJfVDFuTURCNC1ra2pQUWlHVXoweGhrd09KdmpPRWZ0ZjRxRV9tRkJURnZHa3ozU2ZId05NS0d0d2tOUTJSR0g0S1QxQ3JIbkNBZm5GejdGc1VwY0J1WnlvMEMxQzlpN2VkNlRyYW5wVURsYkFtc2tYZW5XYnNhSFhYR2pRdXFlVDh1ZEQybkhtb0RqNVRmd1ZUYmdzclZ1bUNzZjRnVVlwanBGVjRIeXZPTkMzcmtSWk94QnJ0M2Q1cUpnWE5COHRtSDJkd2RtUFJGdURSMnJ3Yk81M2dR?oc=5",
-      "summary": "Official Zoom Support | Help Center Zoom",
-      "published_at": "2026-12-23T22:43:55Z",
-      "image_url": "https://zoom.com/apple-touch-icon.png",
+      "category": "Business Analysis",
+      "source": "Google News · iiba.org",
+      "title": "Czech IIBA Chapter – Všechny Standardizované A4 Šablony - IIBA",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaGxDU1R5OU5wb3NYUzAzMEdLdFZKalRvU3Y2YUMzVEhacEt1WGdJT2stcTNiTVRZR3NHbTFaQnZsa3pEVDZEck5FdzdjZVRDc0Z5Y29BMjZuMzVtRmFrdDJVbkNhR2s4Y2UyTkJuUXJ6dDJUR04wVDM1TVdHcEY3cg?oc=5",
+      "summary": "Czech IIBA Chapter – Všechny Standardizované A4 Šablony IIBA",
+      "published_at": "2026-12-23T22:54:15Z",
+      "image_url": "https://iiba.org/favicon.ico",
       "video_url": "",
       "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
     },
     {
       "category": "Zoom",
@@ -328,9 +352,9 @@
     {
       "category": "Tech",
       "source": "Ars Technica",
-      "title": "Hundreds of papers include randomly generated data - Ars Technica",
+      "title": "Hundreds of papers include randomly generated data",
       "url": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
-      "summary": "Hundreds of papers include randomly generated data Ars Technica",
+      "summary": "Only a subset of cases present the random data as genuine, though.",
       "published_at": "2026-12-23T17:50:51Z",
       "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2243365827-1152x648.jpg",
       "video_url": "",
@@ -568,6 +592,18 @@
     {
       "category": "Business Analysis",
       "source": "Google News · iiba.org",
+      "title": "Certified Business Analysis Professional™ • Quynh Anh Doan • IIBA Business Analysis Certifications - Emeritus",
+      "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPQU1pSWdSTU9sMktmTHdFbV9CeTNzakdJRHJSQWI1ak5GMWJGd3lzVVJTdnVsQnhLenc2b1hrelkzUENMd3VCVDY1X1FkMVFqalpRSVFxRjd5TU9NXzZ5SzlRVnZZNjNuU1RjdTAxX05PWl9hc1ZCQXhzM3lBSkxtM2JLZjM0dUNJdVlOcVJ1b2p6MWxIVVh6TEtIUDR0Qzd3M0NVclctclFuMTNlZ0JoN3JBNjFiYmdLRGpVekxMbkFBc1hoQTBhSlJjMHVibkUzMUxGbDhnLUtMaWpZeDVOc0pwOWlqRjI1Q0FONVVZNFliSkMzRENJQVVBMFpsdE1LUFhuMm1nUzVsNWkzZDNGRU5hRW1NRVBfd0dnM0lRZHNtOW9GYTR5WTBNV3l6NHRGTnBrZE5TaHRHWWFLalJPMS16d1NRUzdfN1RMWUYtZEk?oc=5",
+      "summary": "Certified Business Analysis Professional™ • Quynh Anh Doan • IIBA Business Analysis Certifications Emeritus",
+      "published_at": "2026-12-21T17:34:55Z",
+      "image_url": "https://iiba.org/favicon.ico",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
+    },
+    {
+      "category": "Business Analysis",
+      "source": "Google News · iiba.org",
       "title": "IIBA® Member • Timothy Wentworth • IIBA Business Analysis Certifications - Emeritus",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1yQUx1d1hIMjdQQzdIOFI2UURkUWpGaWYzd1JfSVFPOVZ6RGNHR0lEUUxPcGNZRlR4Wl9KVWJiT3d3Q1BfS2c2SXRmVk9PMk5mMnRXbkJPSlY2MnFmdWp0RlNSME9weVdPUWd1ag?oc=5",
       "summary": "IIBA® Member • Timothy Wentworth • IIBA Business Analysis Certifications Emeritus",
@@ -746,18 +782,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/38a8e881355e3d86.jpg"
     },
     {
-      "category": "Business Analysis",
-      "source": "Adaptive US",
-      "title": "CBAP Corporate Training USA: 2027 Guide and Top 5 Providers",
-      "url": "https://www.adaptiveus.com/blog/cbap-corporate-training-usa/",
-      "summary": "Corporate CBAP training in the US is group exam preparation that helps a company's senior business analysts earn IIBA's Certified Business Analysis Professional credential. A good program supplies the 35 profes…",
-      "published_at": "2026-12-15T09:23:23Z",
-      "image_url": "https://7768311.fs1.hubspotusercontent-na1.net/hubfs/7768311/chub_backup/Blog%20Hero%20Header.webp",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/31b07726c4c74d72.jpg"
-    },
-    {
       "category": "Microsoft",
       "source": "Google News · techcommunity.microsoft.com",
       "title": "What’s new in Microsoft Intune – December - Microsoft Community Hub",
@@ -768,30 +792,6 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
-    },
-    {
-      "category": "Business Analysis",
-      "source": "Google News · iiba.org",
-      "title": "Jennifer James Moothedan's Credentials wallet • International Institute of Business Analysis™ | IIBA® - Emeritus",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBTMzhKdDEzMzAzU3lfUmU5b19xYmxNMUVFeDZGSXZUOGw0cnE2dHljREYxNE9sNHFXbjNvZnZzUWV6X0JXaFFEZ1AtdEF1NUJwWDJwcDIzY0prTWJmazBKX2txdEhoZ19VdEl0bzZ2VHpDdUhTOEE?oc=5",
-      "summary": "Jennifer James Moothedan's Credentials wallet • International Institute of Business Analysis™ | IIBA® Emeritus",
-      "published_at": "2026-12-11T15:20:15Z",
-      "image_url": "https://iiba.org/favicon.ico",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
-    },
-    {
-      "category": "Business Analysis",
-      "source": "Adaptive US",
-      "title": "AI in Business Analysis: A Fad—or Here to Stay?",
-      "url": "https://www.adaptiveus.com/blog/ai-in-business-analysis-fad-or-future/",
-      "summary": "As a member of our wonderful business analysis community, I’ve been fortunate to attend IIBA workshops and explore everything from the profession’s current state to where it may be heading.",
-      "published_at": "2026-12-11T04:59:33Z",
-      "image_url": "https://7768311.fs1.hubspotusercontent-na1.net/hubfs/7768311/chub_backup/Blog%20Hero%20Header.webp",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/31b07726c4c74d72.jpg"
     },
     {
       "category": "Salesforce",
