@@ -1,6 +1,42 @@
 {
-  "updated_at": "2026-12-29T04:41:51Z",
+  "updated_at": "2026-12-29T13:39:53Z",
   "articles": [
+    {
+      "category": "Tech",
+      "source": "Ars Technica",
+      "title": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
+      "url": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
+      "summary": "There's plenty to look forward to, despite RFK Jr.'s anti-vaccine agenda.",
+      "published_at": "2026-12-29T13:00:18Z",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305778434-1152x648.jpg",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/a2a48b0bfa360363.jpg"
+    },
+    {
+      "category": "Tech",
+      "source": "Ars Technica",
+      "title": "Film Technica: Our top picks for the best films of 2026 - Ars Technica",
+      "url": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/",
+      "summary": "Film Technica: Our top picks for the best films of 2026 Ars Technica",
+      "published_at": "2026-12-29T12:00:15Z",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-movies-2026-1152x648.jpg",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/7262877dd89909b5.jpg"
+    },
+    {
+      "category": "Microsoft",
+      "source": "Google News · techcommunity.microsoft.com",
+      "title": "Consent Management under India's DPDP Act: Introduction, Requirements and Reference Architecture - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOU3poNnRIQVBNLXpabHF1ZVdzOGRmbmZvemdOdmRZTnhOMkpVa2JvTm45ZnltRmltU0ZKa3ZPYTRoeEZZVnJYaFFJR2NnNlRzamI2TXBuWTVEd2RzbkVoZzNfREcxdUsxWm5XM0h4OTllc19sYThQVXByMmFKOFRZTWdHUGNJNW9UV2hGMDlCOVBycWQtS3hGTHVGOXJnbVBqRmIyRkM5dTUxdFJ4ZUgwTXc0V3BKZk1rNHctSEJEaWZPMkJpN1pDcWJzUmZTa0FfVzJkR2VSWXlEbzBwRjRuQ3NtX19VTFRCYm5mbWpsdGNCOF84d2c?oc=5",
+      "summary": "Consent Management under India's DPDP Act: Introduction, Requirements and Reference Architecture Microsoft Community Hub",
+      "published_at": "2026-12-29T05:44:54Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
+    },
     {
       "category": "Salesforce",
       "source": "Salesforce Developers",
@@ -12,6 +48,18 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/de9d92b8d5db994b.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Support for ChatGPT and Codex usage on personal plans - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVXBwQ0lKZzFqRGQ1OER1ZnhYRlVxNnI4akxhSm11Q1YxZ2lJV3J4bzBxV2s0MG9HZjJpVExPUXNvbnJsakFDR3l2S21GTXpVWW1FNjFFcmQ2MG13M0Y0SkpaNUh3c2VJbk5hU2VQNnJBRUo2TGloWl9Kd0c3RzJnLVhtRXBLMEFSd01KazF1SjBKeHdtek9OXzVJQm4tRk0?oc=5",
+      "summary": "Support for ChatGPT and Codex usage on personal plans OpenAI Help Center",
+      "published_at": "2026-12-29T00:48:48Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
       "category": "Tech",
@@ -64,34 +112,10 @@
     {
       "category": "AI",
       "source": "Google News · openai.com",
-      "title": "Bringing Chat and Work together in ChatGPT | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYzBXNXM5OXgycHIwQ3oxeTZJckZmOWRkYjlrb1ZZbDZ3QXJHUkdBbnNyZnVMZXB1WWQwSmdBZEZoMi1IR2lVaHI2TG1oQVFuOV9JTFpJZFlZN2dTcTlFbDJjcnFhU1RBQ3g3LVJIMTM4cjlCRHI1Z1BmX1BnckFiSGV4T0tFNElFaU96T0xLZkE?oc=5",
-      "summary": "Bringing Chat and Work together in ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-28T18:58:39Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "Google News · openai.com",
       "title": "Using Skydive on Mac and Windows | OpenAI Help Center - OpenAI Help Center",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUUVQMGZXQWFfbnRvalV3NFdudG5wcnd5S0xqcUFRcmZ4OWd6Z2ZSUHVoV3RuZnlHOTJNOXFjYW9BN3dabHJsRldQQzRXd1JKS3dzeGhhLXB4Tm5LZjZRaUI2bnl3bk9qR0U0Y1FaY1hfMlN3dTJkdVQ0LUdPc0ZjbzlaZw?oc=5",
       "summary": "Using Skydive on Mac and Windows | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-28T18:58:14Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Generating sound in ChatGPT and Codex | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbFl5UmhNWWNSWWZveXFwN1BfVVBqbkFmSTJTQm1FTnB1Z0ZkeGxjSkNlaktEYm5kNTRXYmlpd2QxU1hpUmEzVE5BWlc4YlEyM3U3NENXd3U3b3NZb0RobTJZYWlteFY3ejJsbXM3aGJYT3pLWmNmbHVzZXRPQ0MwYlJOM1dHQ212YXc?oc=5",
-      "summary": "Generating sound in ChatGPT and Codex | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-28T18:54:17Z",
+      "published_at": "2026-12-28T18:59:42Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -103,7 +127,19 @@
       "title": "ChatGPT search recommendation, ranking, and personalization | OpenAI Help Center - OpenAI Help Center",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQXU5YTZQWG1iVmN2UlZkUDd2RkJWZUpjV1hLVlM2SVlGTy1tbDcwMmdkbE9GQndfRjl2YlcyY2VqTnh1RnpjeDNIQXh2akJIaS1ZMXJLU3FCTXBxUlRXbXBOU2ExVmxwLTVjM1NwQ1djVlNUZ1hKS18xZFJtbnFyMFpyekhHenhFLXI2eXkyZElSZkdJTWR4V2V1NkVmRkRYS2F1UA?oc=5",
       "summary": "ChatGPT search recommendation, ranking, and personalization | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-28T18:51:23Z",
+      "published_at": "2026-12-28T18:56:07Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Bringing Chat and Work together in ChatGPT | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYzBXNXM5OXgycHIwQ3oxeTZJckZmOWRkYjlrb1ZZbDZ3QXJHUkdBbnNyZnVMZXB1WWQwSmdBZEZoMi1IR2lVaHI2TG1oQVFuOV9JTFpJZFlZN2dTcTlFbDJjcnFhU1RBQ3g3LVJIMTM4cjlCRHI1Z1BmX1BnckFiSGV4T0tFNElFaU96T0xLZkE?oc=5",
+      "summary": "Bringing Chat and Work together in ChatGPT | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-12-28T18:56:07Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -115,7 +151,19 @@
       "title": "Understanding ChatGPT and Codex shared usage limits | OpenAI Help Center - OpenAI Help Center",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSHdwbU1oc3pOYzR6ZGFfTEg3R2FUNW1ENnBVa1M4bGxiS2dUNk1RRTZyenUydlRnU2laRktXT0N3am5BalkxeVh6OWdTSlh0VFdlMURZRm1LbkhaT01TUFByMUk5MUdxUkFNU2ZxS25teFdwMVB0TUFtTXB0S3Y4akFuV3RqRFoyREdMcHlBT3hONzVQb000eVVCdGU?oc=5",
       "summary": "Understanding ChatGPT and Codex shared usage limits | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-28T18:49:43Z",
+      "published_at": "2026-12-28T18:47:59Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Generating sound in ChatGPT and Codex | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbFl5UmhNWWNSWWZveXFwN1BfVVBqbkFmSTJTQm1FTnB1Z0ZkeGxjSkNlaktEYm5kNTRXYmlpd2QxU1hpUmEzVE5BWlc4YlEyM3U3NENXd3U3b3NZb0RobTJZYWlteFY3ejJsbXM3aGJYT3pLWmNmbHVzZXRPQ0MwYlJOM1dHQ212YXc?oc=5",
+      "summary": "Generating sound in ChatGPT and Codex | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-12-28T18:20:42Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -127,7 +175,7 @@
       "title": "Skydive holiday promo | OpenAI Help Center - OpenAI Help Center",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE05d25JTHNjbUtoLXllQ0ZON0lJQjMwdGsxbE1CeXJ6TnpKTVRKWlc5aE54QW5ybXlzWGpKcnFzWUdUeVhGakl3ZzY2bGFwTlYwTVpQVkVJT2dReFlXSFR3YlFXTHRkVzdTQ1VGQTNxM2kwei03?oc=5",
       "summary": "Skydive holiday promo | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-28T18:02:45Z",
+      "published_at": "2026-12-28T18:05:48Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -362,30 +410,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/265d1ed8fd49278d.jpg"
     },
     {
-      "category": "Tech",
-      "source": "Ars Technica",
-      "title": "The best tech of 2026 wasn’t the stuff companies wanted me to buy - Ars Technica",
-      "url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
-      "summary": "The best tech of 2026 wasn’t the stuff companies wanted me to buy Ars Technica",
-      "published_at": "2026-12-24T13:00:41Z",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/FM-1_Kindle_Surface_EOY_Feature-1152x648.jpg",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/3f205ef31f40f5ce.jpg"
-    },
-    {
-      "category": "Tech",
-      "source": "Ars Technica",
-      "title": "We made some big predictions for 2026 in spaceflight. How did we do? - Ars Technica",
-      "url": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
-      "summary": "We made some big predictions for 2026 in spaceflight. How did we do? Ars Technica",
-      "published_at": "2026-12-24T12:00:10Z",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/art2_sm_sep_1-1152x648.jpg",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/8027441014ba70af.jpg"
-    },
-    {
       "category": "Zoom",
       "source": "Google News · zoom.com",
       "title": "Official Zoom Support | Help Center - Zoom",
@@ -396,18 +420,6 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
-    },
-    {
-      "category": "Microsoft",
-      "source": "Google News · techcommunity.microsoft.com",
-      "title": "Azure SRE Agent expands inference options with Anthropic EU data zone and OpenAI Direct - Microsoft Community Hub",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxObmtNbnVQWUJNUHRuT1k0dkZSYWM5Wi1MTjAxZFRmTU55dTIyVHRyY2JaeGE2VUdEcEdnZVgyVncxZGFUQjBsVXFGa0NhVkFJekRkNUhWOV9nd3ZtQ1NVdnRjTFdJM3hhNUtOQlJ2RlVDQjRXS2VwTUZBZHVoa0ljVlVWZm42MVFKUFh3X1diU1RqSWlJSk5WZXhTSWE4NFBQNGp2R0NodnBnZmlYSlVTOFhiRE1fdDVxZ2ZDLWl1NFpva1RvT2JzLXg4SWZEUjdWWUt0aHNmbXZQMWEybXc?oc=5",
-      "summary": "Azure SRE Agent expands inference options with Anthropic EU data zone and OpenAI Direct Microsoft Community Hub",
-      "published_at": "2026-12-24T07:16:09Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
     },
     {
       "category": "Business Analysis",
@@ -432,6 +444,18 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "OpenAI News",
+      "title": "A Sonnet for Another Machine - OpenAI",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "summary": "A Sonnet for Another Machine OpenAI",
+      "published_at": "2026-12-24T02:03:54Z",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/5ruko0SDpbkDiAsQYB0iiu/9c0b3b6b1b53eaf3e156c00574593ecb/option-1-peach-violet-share-a-sonnet-for-another-machine.png?w=1600&h=900&fit=fill",
+      "video_url": "",
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/1cc6b365e0df248f.jpg"
     },
     {
       "category": "AI",
@@ -494,18 +518,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/05c0a6ed5fba1126.jpg"
     },
     {
-      "category": "AI",
-      "source": "OpenAI News",
-      "title": "A Sonnet for Another Machine - OpenAI",
-      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-      "summary": "A Sonnet for Another Machine OpenAI",
-      "published_at": "2026-12-23T16:17:42Z",
-      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/5ruko0SDpbkDiAsQYB0iiu/9c0b3b6b1b53eaf3e156c00574593ecb/option-1-peach-violet-share-a-sonnet-for-another-machine.png?w=1600&h=900&fit=fill",
-      "video_url": "",
-      "image_kind": "article",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/1cc6b365e0df248f.jpg"
-    },
-    {
       "category": "Zoom",
       "source": "Google News · zoom.com",
       "title": "Official Zoom Support | Help Center - Zoom",
@@ -528,18 +540,6 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "OpenAI News",
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra - OpenAI",
-      "url": "https://openai.com/index/chatgpt-financial-services-updates",
-      "summary": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra OpenAI",
-      "published_at": "2026-12-22T19:03:18Z",
-      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/7grEDs8TbEn0oohKk5BL6v/557f45a869cbd24edbaeea72e960d4c0/chatgpt-financial-services-updates-social.png?w=1600&h=900&fit=fill",
-      "video_url": "",
-      "image_kind": "article",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/72ef0aa444eed394.jpg"
     },
     {
       "category": "Microsoft",
@@ -592,18 +592,6 @@
     {
       "category": "Microsoft",
       "source": "Google News · techcommunity.microsoft.com",
-      "title": "Holiday how-to, Part 2: Swap your VPN for Zero Trust access with Microsoft Entra Suite - Microsoft Community Hub",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPVFg5UWFNTi1HZHNrNnc2VkVhRnBqMlk5YlRtVHk0UF9CN1ctZl9HXzBHTVJqbnpkbW9MLWVfOHVGX0NXdTlkdTZBclRRNnpnNXZIVF9nM2FLM0hxeENUM1IwbVNjZXowUVNMMWJ1cGhhcExyeTBpVHNGdjZFbkhIODlWc1FoOE9QZ0pDYVpBdTBkcllMVUVjdTNVN0NsUl9OMzhUWXZDbHo4bG5rNGxtYnJMT3BkMEotLUhzd1YwSi1PdTZGVE5UaG84ejJEMDVERW5TT0pXN2lJaE44eUdFVGFDVEk?oc=5",
-      "summary": "Holiday how-to, Part 2: Swap your VPN for Zero Trust access with Microsoft Entra Suite Microsoft Community Hub",
-      "published_at": "2026-12-21T23:40:10Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
-    },
-    {
-      "category": "Microsoft",
-      "source": "Google News · techcommunity.microsoft.com",
       "title": "Claude Opus 5.6 and Claude Sonnet 5.6 now available in Microsoft Foundry - Microsoft Community Hub",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSE00VjdxbjJiWVJNWXlCQlZ4VlZvWU9EamItd0ZaTjhfODRiNXgwWWJBY19GdG5fZ1JFTXJ5WXp2dkpuQjNHRGlCN3M5dC1OMUV0cXY2a3dxNjg5Rml4UG52RVZkV2dpek1PODBRbmFqclRxV3JlRkd2dlMxWVY4QWNDd3Y5WnYxUnZ6VUw2SW4teG5yYk1LUG9ETk1MNEZZenVINGc3LVZkVVNvTFdyMk4tR1VtTTRscTg3ZXNlSEpRUEhrcS1oVFZJQlBWeTYtRFh4X05vM1dlbmM?oc=5",
       "summary": "Claude Opus 5.6 and Claude Sonnet 5.6 now available in Microsoft Foundry Microsoft Community Hub",
@@ -638,6 +626,18 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
     },
     {
+      "category": "Microsoft",
+      "source": "Google News · techcommunity.microsoft.com",
+      "title": "Holiday how-to, Part 2: Swap your VPN for Zero Trust access with Microsoft Entra Suite - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPVFg5UWFNTi1HZHNrNnc2VkVhRnBqMlk5YlRtVHk0UF9CN1ctZl9HXzBHTVJqbnpkbW9MLWVfOHVGX0NXdTlkdTZBclRRNnpnNXZIVF9nM2FLM0hxeENUM1IwbVNjZXowUVNMMWJ1cGhhcExyeTBpVHNGdjZFbkhIODlWc1FoOE9QZ0pDYVpBdTBkcllMVUVjdTNVN0NsUl9OMzhUWXZDbHo4bG5rNGxtYnJMT3BkMEotLUhzd1YwSi1PdTZGVE5UaG84ejJEMDVERW5TT0pXN2lJaE44eUdFVGFDVEk?oc=5",
+      "summary": "Holiday how-to, Part 2: Swap your VPN for Zero Trust access with Microsoft Entra Suite Microsoft Community Hub",
+      "published_at": "2026-12-21T08:00:00Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
+    },
+    {
       "category": "Business Analysis",
       "source": "Google News · iiba.org",
       "title": "IIBA® Member • Timothy Wentworth • IIBA Business Analysis Certifications - Emeritus",
@@ -663,6 +663,18 @@
     },
     {
       "category": "Salesforce",
+      "source": "Google News · developer.salesforce.com",
+      "title": "Relative Date Time | Components | Lightning Component Reference - Salesforce Developers",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeW4yUnNRdmozUlN3cWxjakVGSW9ua210enVLbjV1TjltY3o0Rnd2M0dQZU9nbnlkdDNyREltNUx2QUtsUkt0X1VNUVFJZjlucEN1YmdUTFlxeGd0YVdUeS1mRkNvcjBFcUwzY2NqdTVCRkctNDY0THVleTlqMlhhaXBTOUFRcF9rdThyLUNQSDM0YjByR00xUF9Ld2xXM19GR3pxOVN4MV82ZnJybS1OaDRQbWNqb1E?oc=5",
+      "summary": "Relative Date Time | Components | Lightning Component Reference Salesforce Developers",
+      "published_at": "2026-12-19T17:13:36Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
+    },
+    {
+      "category": "Salesforce",
       "source": "Salesforce Developers",
       "title": "Builder Central を Developer Edition で試す：日本語のプロンプトからアプリを作る流れ",
       "url": "https://developer.salesforce.com/blogs/2026/12/builder-central-developer-edition-jp",
@@ -672,6 +684,18 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/ced2794d5473ad3e.jpg"
+    },
+    {
+      "category": "Microsoft",
+      "source": "Google News · techcommunity.microsoft.com",
+      "title": "Driver Certification Requirements Are Changing: Attestation Signing for Testing, WHCP for Production - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSlhnVmtMaXRzMVpxZDhDa2VDdmVqSnIzR3kyamRqTkNkNWtESWE5Wm1XUWdHbHhuZmRjRG5RdmU0M1dCTG8xZEM3ZXlIcEJvUE05eHNlWFhmZFh4RmI2QUx0emgtb2IyNDY2YlZxcndJMnhIWjZ0Ym91RElveFFHQ0NnMWhkV2lpTWtFT21kYUNLNWQ2QUZpcWFnZVlSeGtaamg2TVBBS2ZhLXUtcThCZlRzT19nODgtMllhZGlOdUxpelp0OXozdk1ZaFJsMWxxalNOVmFLd1N5cnQyd3RyODM2Yw?oc=5",
+      "summary": "Driver Certification Requirements Are Changing: Attestation Signing for Testing, WHCP for Production Microsoft Community Hub",
+      "published_at": "2026-12-18T17:24:17Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
     },
     {
       "category": "Microsoft",
@@ -712,9 +736,9 @@
     {
       "category": "Microsoft",
       "source": "Google News · techcommunity.microsoft.com",
-      "title": "Microsoft Credentials Roundup: December 2026 - Microsoft Community Hub",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOVAtS3ZVMTlwZTZROHVCcWFFT1VybWFES2pmV3RXYi11VU5UdW5ud0xibHpRREFQSzlVSkF4di02TVRyejVwekRaSnpMTmRja0M4RHFTNk1ZX3JEY01NcVg0eFFrRDBjUW83YWw3dnRxY3pNT1pxUEhCci1pbjBmR0wzdTZkamJsMHZDeklhMFlmZVN6akt0R2VsNV83WndqenpVZ3RneFdybjVx?oc=5",
-      "summary": "Microsoft Credentials Roundup: December 2026 Microsoft Community Hub",
+      "title": "Available today: OpenAI's GPT-6.3 Astra in Microsoft Copilot - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOck4wa1pMNnFSQnMwdjdpdmxLTzJaX1RqYXBsdzRjV0RZNm40ZjJJdTFqeGRrcXJlMVNmVmlUaFlTbks1a2I2R0VvU1pIWnJndEdkalNpTHBITnhfXzIwS3ZCS29ac3V2VE1udmFzeFJoeGZIUEhTX1RiYTZuQ2pBalFZcy1HUFdYMVZZdUVmYzFPRVM1R2VpOTVhcElIbnJnajRMeEFLaUJIaXQzcmljWXJ0bjlvZFJicWtBdVBrWnZYTG9HUUFDWU93?oc=5",
+      "summary": "Available today: OpenAI's GPT-6.3 Astra in Microsoft Copilot Microsoft Community Hub",
       "published_at": "2026-12-17T08:00:00Z",
       "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
       "video_url": "",
@@ -735,6 +759,18 @@
     },
     {
       "category": "Microsoft",
+      "source": "Google News · techcommunity.microsoft.com",
+      "title": "Microsoft Credentials Roundup: December 2026 - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOVAtS3ZVMTlwZTZROHVCcWFFT1VybWFES2pmV3RXYi11VU5UdW5ud0xibHpRREFQSzlVSkF4di02TVRyejVwekRaSnpMTmRja0M4RHFTNk1ZX3JEY01NcVg0eFFrRDBjUW83YWw3dnRxY3pNT1pxUEhCci1pbjBmR0wzdTZkamJsMHZDeklhMFlmZVN6akt0R2VsNV83WndqenpVZ3RneFdybjVx?oc=5",
+      "summary": "Microsoft Credentials Roundup: December 2026 Microsoft Community Hub",
+      "published_at": "2026-12-17T08:00:00Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
+    },
+    {
+      "category": "Microsoft",
       "source": "Microsoft Tech Community",
       "title": "How to Build the Enterprise Learning Loop",
       "url": "https://techcommunity.microsoft.com/t5/microsoft-365-blog/how-to-build-the-enterprise-learning-loop/ba-p/4582543",
@@ -744,42 +780,6 @@
       "video_url": "",
       "image_kind": "article",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/0dcd5cf9aaceba85.jpg"
-    },
-    {
-      "category": "Business Analysis",
-      "source": "Google News · iiba.org",
-      "title": "Events In Florida - IIBA",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE83WU0za21LYWoxM3JGTFEtZmlRMlNSZjBuSmhINW9RdHZLWGh5a0lsMGNxY0Y0SzROd1B5UDE2eGlpR0ZuQjRmeGRkYW5rX201V0tGMGpOSTNtYVU?oc=5",
-      "summary": "Events In Florida IIBA",
-      "published_at": "2026-12-16T17:58:26Z",
-      "image_url": "https://iiba.org/favicon.ico",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
-    },
-    {
-      "category": "Microsoft",
-      "source": "Google News · techcommunity.microsoft.com",
-      "title": "Reminder: SMTP AUTH Basic Authentication Will Be Disabled by Default Soon - Microsoft Community Hub",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSnkzTVlJNUc2VkdoR2picXY2NnMwQXYyeWVTSnJMRjJHeWJDUWF1TXJfM0xfaWRIWDZUX216aGNYMjlpczVaUnBodXNQcE5YYUJsM08zd2cxbGRmSUpuUjBkZjBSSVFqcGdINWk4UjUwekJpUlJhRzdMbUdrUnByaU5vVl9pdDFuNkotbml6d2RkWGZmYkt4QnkwRXM2TWkxLTc5Q1hIQXlZQkpWT09aMDNQX2h1TmNNUTctZ2lIS3A1TWlJNDRQRC1n?oc=5",
-      "summary": "Reminder: SMTP AUTH Basic Authentication Will Be Disabled by Default Soon Microsoft Community Hub",
-      "published_at": "2026-12-16T08:00:00Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
-    },
-    {
-      "category": "Microsoft",
-      "source": "Google News · techcommunity.microsoft.com",
-      "title": "Now available: Work IQ context enhancements for agents - Microsoft Community Hub",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOS3BOejlOT3praW1VZHR0YUVFLUhZT0lwajNEUXlMejJQVnV1X3F2ZnlMSWJlMXJHY2UzMl82T1h6SElfQTdERXoybGZrNmhzVW1DQXp1NmpnRHZZNkduaURNM2Y4WXhhM0lNX0NJNENzUGtMd3N5bVNVaU1WYTJpb3NSbnNFSlBlcDFMRl9MdGJnT3ZVUXhxRDVuTzE1TzNGVnhaTG9WUktZQkV0VGd6NDJabU14Nmd0X2dpUGk4Q3FsRVU?oc=5",
-      "summary": "Now available: Work IQ context enhancements for agents Microsoft Community Hub",
-      "published_at": "2026-12-16T08:00:00Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
     },
     {
       "category": "Salesforce",
@@ -818,6 +818,30 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/31b07726c4c74d72.jpg"
     },
     {
+      "category": "Business Analysis",
+      "source": "Google News · iiba.org",
+      "title": "Using AI to Turn Meetings into Living BA Knowledge | Analyst Catalyst Blog - IIBA",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNU2ZmQlpFSHJxcERlTjR0ZGVrZTRrUi03TlpyWUZULWt0Tmoya3YwYW9peXplbWFURW05Q2JWNjJjY0RUZ0RiVlB0ejBPNjF4VWlBMllkOTJuaUZNOUlnSUNsTXQxSFRZQktsMGxkSE5HUUtzaGwwbk1ad2VHY254N0lwSmJYYXZRbll3VUM5YTY1a2dJS05rbzlYZHFZT3lUTDc4d0psQklKakRaSzhySg?oc=5",
+      "summary": "Using AI to Turn Meetings into Living BA Knowledge | Analyst Catalyst Blog IIBA",
+      "published_at": "2026-12-15T08:00:00Z",
+      "image_url": "https://iiba.org/favicon.ico",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
+    },
+    {
+      "category": "Salesforce",
+      "source": "Google News · developer.salesforce.com",
+      "title": "Universal Commerce Protocol (UCP) Integration - Salesforce Developers",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUU8wV3M2U1JUSEVGWWJhVFM4Ulc3OXpfSFVCNFNVTGRZUnlUTXdYd2dRNEFHYmdhcm9kb3BZbENkWmFwUmRybGZDTkVjMmZNcUo3YzJzYVNLejBHazZ2Ulc3dDI4SDhac2M2VV9zUnQ0ejVkM0lTTWxhb1VPU1QwMDJtYWQ1TU0?oc=5",
+      "summary": "Universal Commerce Protocol (UCP) Integration Salesforce Developers",
+      "published_at": "2026-12-13T09:30:05Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
+    },
+    {
       "category": "Salesforce",
       "source": "Salesforce Developers",
       "title": "Design Agents for AI Skills in Coworker",
@@ -840,30 +864,6 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
-    },
-    {
-      "category": "Salesforce",
-      "source": "Salesforce Developers",
-      "title": "Code Extensions: Call Generative Models from Scripts and Functions",
-      "url": "https://developer.salesforce.com/blogs/2026/12/code-extensions-call-generative-models-from-scripts-and-functions",
-      "summary": "Learn how to use generative model callouts in Data 360 code extension scripts and functions to enrich data, summarize support cases, and customize search index chunking. The post Code Extensions: Call Generativ…",
-      "published_at": "2026-12-03T16:00:41Z",
-      "image_url": "https://d259t2jj6zp7qm.cloudfront.net/images/20261203070559/Generic-C-10-e1796310371501.png?w=1000",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/20e40b3b1ce53347.jpg"
-    },
-    {
-      "category": "Salesforce",
-      "source": "Google News · developer.salesforce.com",
-      "title": "LearningRule - Salesforce Developers",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRGJZel9GMGVCU0Vqd0dzUnNxcUhNUjNHbUtSUXFIMWc4RTEzYXhOVkJ6X01TZ2Q5ZUlrdllLcFZKcnJQa1c0RUExSkJ6VUUzdFFyTlFEUl9VdF9mWjQxVlhDTjk4TDcxOXVWYktjZU9fQ20wdGp3bFMyTkFNQzFVY3QzRGlJV044SEhrb0xEaEJUMHBtSUw3YThrX2dWa1hSRGY2Q2FOVFkwUU85ZlVkUg?oc=5",
-      "summary": "LearningRule Salesforce Developers",
-      "published_at": "2026-11-07T00:32:39Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
     }
   ],
   "sources_ok": [
@@ -872,7 +872,6 @@
     "AI",
     "Zoom",
     "Tech",
-    "Business Analysis",
     "Business Analysis",
     "Business Analysis",
     "Salesforce",
