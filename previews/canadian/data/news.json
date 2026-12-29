@@ -1,17 +1,53 @@
 {
-  "updated_at": "2026-12-28T22:38:22Z",
+  "updated_at": "2026-12-29T04:41:51Z",
   "articles": [
+    {
+      "category": "Salesforce",
+      "source": "Salesforce Developers",
+      "title": "ヘッドレス時代のケース対応を支える AI ハーネス設計入門",
+      "url": "https://developer.salesforce.com/blogs/2026/12/jp-ai-harness-for-case-handling",
+      "summary": "AI と Salesforce の間に「ハーネス」を挟み、ケースの調査は AI に任せつつ、ケースへの投稿のような書き込みは人が承認してから実行する、サポート業務の AI エージェントの作り方を紹介します。 The post ヘッドレス時代のケース対応を支える AI ハーネス設計入門 appeared first on Salesforce Developers Blog .",
+      "published_at": "2026-12-29T03:05:17Z",
+      "image_url": "https://d259t2jj6zp7qm.cloudfront.net/images/20261222010750/jp-ai-harness-for-case-handling_featured.png?w=1118",
+      "video_url": "",
+      "image_kind": "",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/de9d92b8d5db994b.jpg"
+    },
     {
       "category": "Tech",
       "source": "Ars Technica",
-      "title": "Trump's attempts to prop up coal aren't working - Ars Technica",
+      "title": "Trump’s attempts to prop up coal aren’t working - Ars Technica",
       "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
-      "summary": "Trump's attempts to prop up coal aren't working Ars Technica",
+      "summary": "Trump’s attempts to prop up coal aren’t working Ars Technica",
       "published_at": "2026-12-28T21:06:04Z",
       "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2210570481-1152x648.jpg",
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/f0c570cb0d92349f.jpg"
+    },
+    {
+      "category": "Zoom",
+      "source": "Google News · zoom.com",
+      "title": "Official Zoom Support | Help Center - Zoom",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPYXVKMkNNYTRkRzZ2QWpzYzZYaEFnVjhXUDlBRTk4aWZ4emhZeFpBTGdjSnVVWTZ1eklJc2s0RmZIQ21aUE1uamRQY3NVV2JfVi1mNzV4SXN5cGdLVWhLWjhkN3QwdFZmVWtRdVVsbF8wSk5GMHVGT0pPdDNKdzlRLW1IYVJmb19HTjJhY2lGdnp1ZTlPZmlsS1V0QXMxeE5XZ18zc0hXQWhOenRRRTlwUkEyXzdNa25QdWRER3JHMGQwc2VreW9temxOeFYwYVVwUkItOS1ITmlEbTExSUdZZVpYWlU5elJYX3JoVUlENzV5elBOZ2tfdVpndnEtMTZX?oc=5",
+      "summary": "Official Zoom Support | Help Center Zoom",
+      "published_at": "2026-12-28T20:35:24Z",
+      "image_url": "https://zoom.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Build and preview iPhone apps from your iPhone - OpenAI Developer Community",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMGpCcU5QajNzTVB2NGZvUDR4dFdZWVFCZWI1MEhmS0haeDl1alVTd3h5OWhmbGxzdWVnOS1oNTQtZVlVdHhGaHV2SndDWHNWXzlGN0FiOHVBMXc3YllpZFJ2bHFIaTJfTDBBRnFSQlh5alZ2am9MVk9vWG1RQXI2M3VScnJzQmpMMFUzVlRR?oc=5",
+      "summary": "Build and preview iPhone apps from your iPhone OpenAI Developer Community",
+      "published_at": "2026-12-28T20:16:05Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
       "category": "Tech",
@@ -28,10 +64,34 @@
     {
       "category": "AI",
       "source": "Google News · openai.com",
-      "title": "Understanding ChatGPT and Codex shared usage limits | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSHdwbU1oc3pOYzR6ZGFfTEg3R2FUNW1ENnBVa1M4bGxiS2dUNk1RRTZyenUydlRnU2laRktXT0N3am5BalkxeVh6OWdTSlh0VFdlMURZRm1LbkhaT01TUFByMUk5MUdxUkFNU2ZxS25teFdwMVB0TUFtTXB0S3Y4akFuV3RqRFoyREdMcHlBT3hONzVQb000eVVCdGU?oc=5",
-      "summary": "Understanding ChatGPT and Codex shared usage limits | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-28T18:57:40Z",
+      "title": "Bringing Chat and Work together in ChatGPT | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYzBXNXM5OXgycHIwQ3oxeTZJckZmOWRkYjlrb1ZZbDZ3QXJHUkdBbnNyZnVMZXB1WWQwSmdBZEZoMi1IR2lVaHI2TG1oQVFuOV9JTFpJZFlZN2dTcTlFbDJjcnFhU1RBQ3g3LVJIMTM4cjlCRHI1Z1BmX1BnckFiSGV4T0tFNElFaU96T0xLZkE?oc=5",
+      "summary": "Bringing Chat and Work together in ChatGPT | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-12-28T18:58:39Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Using Skydive on Mac and Windows | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUUVQMGZXQWFfbnRvalV3NFdudG5wcnd5S0xqcUFRcmZ4OWd6Z2ZSUHVoV3RuZnlHOTJNOXFjYW9BN3dabHJsRldQQzRXd1JKS3dzeGhhLXB4Tm5LZjZRaUI2bnl3bk9qR0U0Y1FaY1hfMlN3dTJkdVQ0LUdPc0ZjbzlaZw?oc=5",
+      "summary": "Using Skydive on Mac and Windows | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-12-28T18:58:14Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Generating sound in ChatGPT and Codex | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbFl5UmhNWWNSWWZveXFwN1BfVVBqbkFmSTJTQm1FTnB1Z0ZkeGxjSkNlaktEYm5kNTRXYmlpd2QxU1hpUmEzVE5BWlc4YlEyM3U3NENXd3U3b3NZb0RobTJZYWlteFY3ejJsbXM3aGJYT3pLWmNmbHVzZXRPQ0MwYlJOM1dHQ212YXc?oc=5",
+      "summary": "Generating sound in ChatGPT and Codex | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-12-28T18:54:17Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -43,7 +103,19 @@
       "title": "ChatGPT search recommendation, ranking, and personalization | OpenAI Help Center - OpenAI Help Center",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQXU5YTZQWG1iVmN2UlZkUDd2RkJWZUpjV1hLVlM2SVlGTy1tbDcwMmdkbE9GQndfRjl2YlcyY2VqTnh1RnpjeDNIQXh2akJIaS1ZMXJLU3FCTXBxUlRXbXBOU2ExVmxwLTVjM1NwQ1djVlNUZ1hKS18xZFJtbnFyMFpyekhHenhFLXI2eXkyZElSZkdJTWR4V2V1NkVmRkRYS2F1UA?oc=5",
       "summary": "ChatGPT search recommendation, ranking, and personalization | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-28T18:49:38Z",
+      "published_at": "2026-12-28T18:51:23Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Understanding ChatGPT and Codex shared usage limits | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSHdwbU1oc3pOYzR6ZGFfTEg3R2FUNW1ENnBVa1M4bGxiS2dUNk1RRTZyenUydlRnU2laRktXT0N3am5BalkxeVh6OWdTSlh0VFdlMURZRm1LbkhaT01TUFByMUk5MUdxUkFNU2ZxS25teFdwMVB0TUFtTXB0S3Y4akFuV3RqRFoyREdMcHlBT3hONzVQb000eVVCdGU?oc=5",
+      "summary": "Understanding ChatGPT and Codex shared usage limits | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-12-28T18:49:43Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -55,7 +127,7 @@
       "title": "Skydive holiday promo | OpenAI Help Center - OpenAI Help Center",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE05d25JTHNjbUtoLXllQ0ZON0lJQjMwdGsxbE1CeXJ6TnpKTVRKWlc5aE54QW5ybXlzWGpKcnFzWUdUeVhGakl3ZzY2bGFwTlYwTVpQVkVJT2dReFlXSFR3YlFXTHRkVzdTQ1VGQTNxM2kwei03?oc=5",
       "summary": "Skydive holiday promo | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-28T18:01:07Z",
+      "published_at": "2026-12-28T18:02:45Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -122,18 +194,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/7b088d978d0f935f.jpg"
     },
     {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Using Skydive on Mac and Windows | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUUVQMGZXQWFfbnRvalV3NFdudG5wcnd5S0xqcUFRcmZ4OWd6Z2ZSUHVoV3RuZnlHOTJNOXFjYW9BN3dabHJsRldQQzRXd1JKS3dzeGhhLXB4Tm5LZjZRaUI2bnl3bk9qR0U0Y1FaY1hfMlN3dTJkdVQ0LUdPc0ZjbzlaZw?oc=5",
-      "summary": "Using Skydive on Mac and Windows | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-28T03:58:21Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
-    },
-    {
       "category": "Salesforce",
       "source": "Salesforce Developers",
       "title": "Slack × Claude Code × Salesforce で作る、AIforce を活用した業務依頼・調整エージェント",
@@ -156,18 +216,6 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Generating sound in ChatGPT and Codex | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbFl5UmhNWWNSWWZveXFwN1BfVVBqbkFmSTJTQm1FTnB1Z0ZkeGxjSkNlaktEYm5kNTRXYmlpd2QxU1hpUmEzVE5BWlc4YlEyM3U3NENXd3U3b3NZb0RobTJZYWlteFY3ejJsbXM3aGJYT3pLWmNmbHVzZXRPQ0MwYlJOM1dHQ212YXc?oc=5",
-      "summary": "Generating sound in ChatGPT and Codex | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-28T02:14:04Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
       "category": "Business Analysis",
@@ -218,16 +266,16 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
     },
     {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "12 Days of Astra — Build something awesome in 3D and compete for $8.5k in OpenAI API credits - Announcements - OpenAI Developer Communi…",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNnhqTlBOaFA4TVc4ZjFsd1ZvOTlZZmZZZFVKMG5WNnhNYlZOb3MyQmFVZ3p0c3NlWHp1N1Z6cFBOdXhzczdweHhRdE5TaVNwR21rWnhQMkwtTmo5RHFtU0V6blJSYXFoSHVEaDBJVVRTOVFCLXdBZEZxM2NDaTlsSmJIcjFlcThMOXI2OWVLNUFfQnJBVzA1dW1hZU1JZUpVUnFMMTNKb0VMX2QtbFEyeHpiVllVSHJJZFktbi1HVnZjOEE5bTlz?oc=5",
-      "summary": "12 Days of Astra — Build something awesome in 3D and compete for $8.5k in OpenAI API credits - Announcements OpenAI Developer Community",
-      "published_at": "2026-12-25T20:05:52Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
+      "category": "Zoom",
+      "source": "Google News · zoom.com",
+      "title": "Virtual Agent How-To Guide ZVA-ZCX - Zoom",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaVc5SW5XX0pyOGRKU2Z2Y0x2dlp3SktRU0ZjdTZTSEhzU2lWQkFVYkdrMWZoWG5wZEQ0R29TTmd6SnVKQXJQenNkN0lmaV9oclNZSXRuVUVzM1BPUTlsODJKSUVqdjdlUXduWUVoTjV4cU5JMHhlbHE0MzlJU1ZLZkl2WjNvUEFMdVcxVkpWbm01a2lYeEhBbnM2RkJwajdfcWhVNGU5eTQ3Q05EVHlReE9pSUh4YlNJdmtPN3lrdk1nOS0wWDRENg?oc=5",
+      "summary": "Virtual Agent How-To Guide ZVA-ZCX Zoom",
+      "published_at": "2026-12-26T00:54:54Z",
+      "image_url": "https://zoom.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
     },
     {
       "category": "Tech",
@@ -254,16 +302,16 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
     },
     {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Usage limit problem in ChatGPT (Plus) - OpenAI Developer Community",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1PeHRkaFJaNXgxNjF4b0dDdjFOdS10MnZJOHBUUDZFLWZsSHhYRTBqR1g4OHM3T1ZaOWdaT1hmN2pDdk44cGJEUmRoaWhsMjdNcHdMdVlsbkM4MU5EV0UwWHpLTTVwaS1OdWo3eHd3MmgwSXpTNWN0ekxWZ2UzSEk?oc=5",
-      "summary": "Usage limit problem in ChatGPT (Plus) OpenAI Developer Community",
-      "published_at": "2026-12-25T06:28:31Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
+      "category": "Zoom",
+      "source": "Google News · zoom.com",
+      "title": "More on \"Webinars & Events\" - Zoom",
+      "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQU09TZGhjb3hWdTlEdmROUjBVc1hJb3ppaENlOGJ5OTYyM2lqYlJ5VzRZT2NjVXBxRWZFaWtTOUxZSU1UYmw1MmtJb19SVlkyOTh0UU9pSmxsTnR2bEtnRGhraEMyRExxMUVXVms5VVB4SWJtcUgtc1NKUlpORXpuTm1xa0d0Qm5XVVE3QXdaS3NiLVpxTk1ZdS1WbGIzSlV0TVJqZU53WnUzRzNPdno0UEo1eW82SjNaNFZPU2ZWTS1xSzBZMWloVkpHVHRSOW82OXZZbHJCcWdSY2JoLTYxNnlJTFE0Y01mcWF5Q0FEWERIWi0zYjFETEtzSXV2QWozYi1GUDhhd056YWpmd0xsWi1qb0hfM194b0s5aGhhU0xrcEh5TWZLczhGZ1ZDOGh4ZDF5NUxvVnhHR25HQU1YbTVXZmtQZzhFUWhhdlpUcVM3MXNuUlBaMQ?oc=5",
+      "summary": "More on \"Webinars & Events\" Zoom",
+      "published_at": "2026-12-25T02:40:38Z",
+      "image_url": "https://zoom.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
     },
     {
       "category": "Business Analysis",
@@ -387,18 +435,6 @@
     },
     {
       "category": "AI",
-      "source": "OpenAI News",
-      "title": "A Sonnet for Another Machine - OpenAI",
-      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-      "summary": "A Sonnet for Another Machine OpenAI",
-      "published_at": "2026-12-24T02:03:54Z",
-      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/5ruko0SDpbkDiAsQYB0iiu/9c0b3b6b1b53eaf3e156c00574593ecb/option-1-peach-violet-share-a-sonnet-for-another-machine.png?w=1600&h=900&fit=fill",
-      "video_url": "",
-      "image_kind": "article",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/1cc6b365e0df248f.jpg"
-    },
-    {
-      "category": "AI",
       "source": "Google News · openai.com",
       "title": "Sound System Card - OpenAI",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1nNGZNeVBzTThidVRENG9WTndYQlV5eUZHVlJjbHdOQlZnS1dsUkk5MUpRTzk5WUc0dlJFdWJJMURpY2o4QzluX200NFYtM1dLUGY4?oc=5",
@@ -420,18 +456,6 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
-    },
-    {
-      "category": "Zoom",
-      "source": "Google News · zoom.com",
-      "title": "Official Zoom Support | Help Center - Zoom",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNRkVqZldzRlh3cXY4eDNJREJZNzdfMFllUTVLSnNoN0VVd1o5OFl6YzJfVDFuTURCNC1ra2pQUWlHVXoweGhrd09KdmpPRWZ0ZjRxRV9tRkJURnZHa3ozU2ZId05NS0d0d2tOUTJSR0g0S1QxQ3JIbkNBZm5GejdGc1VwY0J1WnlvMEMxQzlpN2VkNlRyYW5wVURsYkFtc2tYZW5XYnNhSFhYR2pRdXFlVDh1ZEQybkhtb0RqNVRmd1ZUYmdzclZ1bUNzZjRnVVlwanBGVjRIeXZPTkMzcmtSWk94QnJ0M2Q1cUpnWE5COHRtSDJkd2RtUFJGdURSMnJ3Yk81M2dR?oc=5",
-      "summary": "Official Zoom Support | Help Center Zoom",
-      "published_at": "2026-12-23T22:43:55Z",
-      "image_url": "https://zoom.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
     },
     {
       "category": "Zoom",
@@ -470,6 +494,18 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/05c0a6ed5fba1126.jpg"
     },
     {
+      "category": "AI",
+      "source": "OpenAI News",
+      "title": "A Sonnet for Another Machine - OpenAI",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "summary": "A Sonnet for Another Machine OpenAI",
+      "published_at": "2026-12-23T16:17:42Z",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/5ruko0SDpbkDiAsQYB0iiu/9c0b3b6b1b53eaf3e156c00574593ecb/option-1-peach-violet-share-a-sonnet-for-another-machine.png?w=1600&h=900&fit=fill",
+      "video_url": "",
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/1cc6b365e0df248f.jpg"
+    },
+    {
       "category": "Zoom",
       "source": "Google News · zoom.com",
       "title": "Official Zoom Support | Help Center - Zoom",
@@ -484,26 +520,14 @@
     {
       "category": "Zoom",
       "source": "Google News · zoom.com",
-      "title": "Official Zoom Support | Help Center - Zoom",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZ3FMWXRBWVhFQVB5Vlc1bWI1Znd6SlpvZElqTU1rMG5SREhLZTFtUWhic0hTNkQ3SVhwakRnTng1c084ZmZLdHhET3ptbVAyeE8zRFc1S3Y4dUJtMk1GN3A1dF95OUR0Uy1namc4WE5Sd2R3ZEVrRENMVmZXbndjcndZSHRGOXZ4SlFGaTJ1TUtDMWM5V0lSLUtaRDBDOE1ZSG9kQWZvcXNQcmFGbXBuTWpfM09TVGNKUGZVSWVtbTFKOXIyQy00?oc=5",
-      "summary": "Official Zoom Support | Help Center Zoom",
-      "published_at": "2026-12-23T08:36:14Z",
+      "title": "How do I use Zoom for the first time? - Zoom Community",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVFA5UjBMZ0JLRUZMcDJ2SWpXQ0pEM0NIeEk5STlFbFc4ZTk5aWY3QndxeTlsa0duTTdYeGE5cm55a2hsX0tHeVBDRzA0cXd2TmVjNGx2VmJCZTlNVzVOMGc0LXNicXpxUUpUMHRKR2hSR19MdktjTC1uWEl4XzFabTlIYkdHYmc?oc=5",
+      "summary": "How do I use Zoom for the first time? Zoom Community",
+      "published_at": "2026-12-23T09:43:56Z",
       "image_url": "https://zoom.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
-    },
-    {
-      "category": "Zoom",
-      "source": "Zoom Blog",
-      "title": "Before your next renewal: what IT should consider - Zoom",
-      "url": "https://www.zoom.com/en/blog/collaboration-contract-renewal-checklist/",
-      "summary": "Before your next renewal: what IT should consider Zoom",
-      "published_at": "2026-12-22T20:37:38Z",
-      "image_url": "https://media.zoom.com/images/assets/Before+your+next+renewal%3A+what+IT+should+consider/Zz02ZDE1N2UwOTE5ZjI0MjBkYmYzNWVlZTQ3YTdmMDE2MA==",
-      "video_url": "",
-      "image_kind": "article",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/6eadd2dc9fd28ab5.jpg"
     },
     {
       "category": "AI",
@@ -528,18 +552,6 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
-    },
-    {
-      "category": "Zoom",
-      "source": "Zoom Blog",
-      "title": "The IT challenge of growing call volumes (and lean teams to match)",
-      "url": "https://www.zoom.com/en/blog/growing-call-volumes-lean-it-teams/",
-      "summary": "Hiring and tools both cost something. Here's how lean IT and front-desk teams can decide which calls need a person and which just need a good answer.",
-      "published_at": "2026-12-22T17:20:43Z",
-      "image_url": "https://media.zoom.com/images/assets/The+IT+challenge+of+growing+call+volumes+%28and+lean+teams+to+match%29/Zz02ZDZhYjMyODk2ODI0MWIzYjNlNmQ1N2EyNDEzYzg0Ng==",
-      "video_url": "",
-      "image_kind": "article",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/6289d1397f7b2136.jpg"
     },
     {
       "category": "Salesforce",
@@ -840,18 +852,6 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/20e40b3b1ce53347.jpg"
-    },
-    {
-      "category": "Salesforce",
-      "source": "Salesforce Developers",
-      "title": "Bring Salesforce Developer Docs into Your AI Tools",
-      "url": "https://developer.salesforce.com/blogs/2026/11/bring-salesforce-developer-docs-into-your-ai-tools",
-      "summary": "Bring Salesforce Developer docs into your AI workflow with new page actions. Copy documentation as Markdown, open pages in ChatGPT or Claude, and use llms.txt to help AI agents find the right information. The p…",
-      "published_at": "2026-11-24T16:00:44Z",
-      "image_url": "https://d259t2jj6zp7qm.cloudfront.net/images/20261119121043/Generic-B-9-e1795119054922.png?w=1000",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e3b68edb7f9c182c.jpg"
     },
     {
       "category": "Salesforce",
