@@ -1,12 +1,36 @@
 {
-  "updated_at": "2026-12-31T15:24:41Z",
+  "updated_at": "2026-12-31T21:55:34Z",
   "articles": [
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Understanding ChatGPT and Codex shared usage limits | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSHdwbU1oc3pOYzR6ZGFfTEg3R2FUNW1ENnBVa1M4bGxiS2dUNk1RRTZyenUydlRnU2laRktXT0N3am5BalkxeVh6OWdTSlh0VFdlMURZRm1LbkhaT01TUFByMUk5MUdxUkFNU2ZxS25teFdwMVB0TUFtTXB0S3Y4akFuV3RqRFoyREdMcHlBT3hONzVQb000eVVCdGU?oc=5",
+      "summary": "Understanding ChatGPT and Codex shared usage limits | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-12-31T19:45:23Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Bringing Chat and Work together in ChatGPT | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYzBXNXM5OXgycHIwQ3oxeTZJckZmOWRkYjlrb1ZZbDZ3QXJHUkdBbnNyZnVMZXB1WWQwSmdBZEZoMi1IR2lVaHI2TG1oQVFuOV9JTFpJZFlZN2dTcTlFbDJjcnFhU1RBQ3g3LVJIMTM4cjlCRHI1Z1BmX1BnckFiSGV4T0tFNElFaU96T0xLZkE?oc=5",
+      "summary": "Bringing Chat and Work together in ChatGPT | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-12-31T18:35:14Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
     {
       "category": "Tech",
       "source": "Ars Technica",
-      "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread - Ars Technica",
+      "title": "Amazon’s “indigenous breads,” thought to be a fungus, were actually bread - Ars Technica",
       "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
-      "summary": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread Ars Technica",
+      "summary": "Amazon’s “indigenous breads,” thought to be a fungus, were actually bread Ars Technica",
       "published_at": "2026-12-31T13:00:55Z",
       "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1486128235-1152x648.jpg",
       "video_url": "",
@@ -24,18 +48,6 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b7aed97ead003bd8.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "ChatGPT search recommendation, ranking, and personalization | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQXU5YTZQWG1iVmN2UlZkUDd2RkJWZUpjV1hLVlM2SVlGTy1tbDcwMmdkbE9GQndfRjl2YlcyY2VqTnh1RnpjeDNIQXh2akJIaS1ZMXJLU3FCTXBxUlRXbXBOU2ExVmxwLTVjM1NwQ1djVlNUZ1hKS18xZFJtbnFyMFpyekhHenhFLXI2eXkyZElSZkdJTWR4V2V1NkVmRkRYS2F1UA?oc=5",
-      "summary": "ChatGPT search recommendation, ranking, and personalization | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-31T09:30:03Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
       "category": "Zoom",
@@ -62,6 +74,18 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
     },
     {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "ChatGPT search recommendation, ranking, and personalization | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQXU5YTZQWG1iVmN2UlZkUDd2RkJWZUpjV1hLVlM2SVlGTy1tbDcwMmdkbE9GQndfRjl2YlcyY2VqTnh1RnpjeDNIQXh2akJIaS1ZMXJLU3FCTXBxUlRXbXBOU2ExVmxwLTVjM1NwQ1djVlNUZ1hKS18xZFJtbnFyMFpyekhHenhFLXI2eXkyZElSZkdJTWR4V2V1NkVmRkRYS2F1UA?oc=5",
+      "summary": "ChatGPT search recommendation, ranking, and personalization | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-12-31T03:33:01Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
+    {
       "category": "Zoom",
       "source": "Google News · zoom.com",
       "title": "How can I remove this section from the home screen? - Zoom Community",
@@ -76,10 +100,10 @@
     {
       "category": "AI",
       "source": "Google News · openai.com",
-      "title": "Bringing Chat and Work together in ChatGPT | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYzBXNXM5OXgycHIwQ3oxeTZJckZmOWRkYjlrb1ZZbDZ3QXJHUkdBbnNyZnVMZXB1WWQwSmdBZEZoMi1IR2lVaHI2TG1oQVFuOV9JTFpJZFlZN2dTcTlFbDJjcnFhU1RBQ3g3LVJIMTM4cjlCRHI1Z1BmX1BnckFiSGV4T0tFNElFaU96T0xLZkE?oc=5",
-      "summary": "Bringing Chat and Work together in ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-31T00:25:25Z",
+      "title": "ChatGPT Plus and Pro plugin credit promotions - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZ2ZCRU5Ob2twWFZJcFRaeVJqQ3RaR3NUSFZkV2pMLUJ6UkZmci1kbE1OYmpLZWxUOXZHRFdjRHY2ZHBRYnJLMEtranVwQWZxQXo2YkljVF8xSDh4RHcxbE5JdDR0RWFJMzhSWGVTdElWSUg3YS1md1p0VXVfLTZrSVNKZXYycVZaSnRhbXZIMGFOVE1m?oc=5",
+      "summary": "ChatGPT Plus and Pro plugin credit promotions OpenAI Help Center",
+      "published_at": "2026-12-31T00:45:29Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -91,7 +115,7 @@
       "title": "Skydive holiday promo | OpenAI Help Center - OpenAI Help Center",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE05d25JTHNjbUtoLXllQ0ZON0lJQjMwdGsxbE1CeXJ6TnpKTVRKWlc5aE54QW5ybXlzWGpKcnFzWUdUeVhGakl3ZzY2bGFwTlYwTVpQVkVJT2dReFlXSFR3YlFXTHRkVzdTQ1VGQTNxM2kwei03?oc=5",
       "summary": "Skydive holiday promo | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-31T00:16:47Z",
+      "published_at": "2026-12-31T00:19:20Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -112,22 +136,10 @@
     {
       "category": "AI",
       "source": "Google News · openai.com",
-      "title": "Understanding ChatGPT and Codex shared usage limits | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSHdwbU1oc3pOYzR6ZGFfTEg3R2FUNW1ENnBVa1M4bGxiS2dUNk1RRTZyenUydlRnU2laRktXT0N3am5BalkxeVh6OWdTSlh0VFdlMURZRm1LbkhaT01TUFByMUk5MUdxUkFNU2ZxS25teFdwMVB0TUFtTXB0S3Y4akFuV3RqRFoyREdMcHlBT3hONzVQb000eVVCdGU?oc=5",
-      "summary": "Understanding ChatGPT and Codex shared usage limits | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-31T00:03:08Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "Google News · openai.com",
       "title": "Using Skydive on Mac and Windows | OpenAI Help Center - OpenAI Help Center",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUUVQMGZXQWFfbnRvalV3NFdudG5wcnd5S0xqcUFRcmZ4OWd6Z2ZSUHVoV3RuZnlHOTJNOXFjYW9BN3dabHJsRldQQzRXd1JKS3dzeGhhLXB4Tm5LZjZRaUI2bnl3bk9qR0U0Y1FaY1hfMlN3dTJkdVQ0LUdPc0ZjbzlaZw?oc=5",
       "summary": "Using Skydive on Mac and Windows | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-30T23:08:21Z",
+      "published_at": "2026-12-30T23:09:02Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -160,10 +172,10 @@
     {
       "category": "Salesforce",
       "source": "Google News · developer.salesforce.com",
-      "title": "ContentVersion - Salesforce Developers",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZDNTSXhMS2kxbXpLWWlqLTlPYUxLdEVObWg5aS1UNk4wdTV4Y2kza0g1NkFLUHduOHRRSEVXWW5GWTlrQTZkU2dSTFd5TlRtWXdaQmlabDQyaW5lZTk0YWtmYnB6SXZsYVpOSzJVa25LcHhULUROZmkzdGRQVUhDSDVVMndSdWdod2hFTVNpNU5HdWtGeGV0VHJ6elA5aHhRYm9ISHZvVmFjRTU4YVJCU0IwdElWS1NoWDQ2N2ZocFdMUXFGM3ZNWGU2NERFU1dKbFBpcFc3T1ZibXBINHNYdA?oc=5",
-      "summary": "ContentVersion Salesforce Developers",
-      "published_at": "2026-12-30T20:43:08Z",
+      "title": "AssortmentProdtListMdl - Salesforce Developers",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQdV9fejdOM0tCUkIxaUZrT0o0RVpyMFpTUjFkdzNZOUdRNkVyRTQteU9hM1NCQ3dpTDlhRlBJTUc3UXp3VGV0R0tyNGZzdDUtSl83WEJVaS03OUZyRGQwVDRPd2h6U2VpX19NTXhRbVZSX1hpV0sxV2wwSmlWa05meDlCUF9RTDNZWXFoaVdxNjVuY1BHTkliaU5DZjdvLTk0aEVlbXRuT3hnU1ZwZFMzeHFZSU11a3IzcDF6VXRvTjU2bFZIcU5MZnFlc3BxTmhJSmVJVzdnVDFtRDd1MFNuVEw5UExXY3d0QlF3?oc=5",
+      "summary": "AssortmentProdtListMdl Salesforce Developers",
+      "published_at": "2026-12-30T21:00:09Z",
       "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -470,18 +482,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/7262877dd89909b5.jpg"
     },
     {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "ChatGPT Pro ($200/mo) multi-month subscriber: GPT-6.3 Astra silently downgraded to June 2024 on both Web & Codex CLI — Support refuses…",
-      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPdHRfVmh4a3V2bmFxbF9raUhNZ1NFOHVfMVNMRUstRDZNaHlHem5kclBhV1gzb2YxcGNwclctMUdMY1lDSzBoTGNON2drNlFiUHN1WFA5YVV6U2xTQTF6bEItb1p3TG9uYVVVQ1FOM3hTdUpBRHFCSmxmZWY0Y2Fjc2dLcDBGOVAxWXhPa0NCSXllVHhta3N2SmphSTZCZmZ2QV9tWGlUckFwTm52N08xN0xwRHNBV1VBQTZoVHZpUUF2SVg4LW9BdzBHU2JNR1JzbjR0OXIyUGE5REhlelVNNjRWVTdoYV9ndVhyekZIblYzbV9rNXRNMl8teFNPU2dDWVM4YlVsSk9uSXJmZ18tRDBSRVpNVUw1VHpoMWhn?oc=5",
-      "summary": "ChatGPT Pro ($200/mo) multi-month subscriber: GPT-6.3 Astra silently downgraded to June 2024 on both Web & Codex CLI — Support refuses backend check (Case #24428495) OpenAI Developer Community",
-      "published_at": "2026-12-29T03:37:39Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
-    },
-    {
       "category": "Tech",
       "source": "Ars Technica",
       "title": "Trump’s attempts to prop up coal aren’t working - Ars Technica",
@@ -492,18 +492,6 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/f0c570cb0d92349f.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Build and preview iPhone apps from your iPhone - OpenAI Developer Community",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMGpCcU5QajNzTVB2NGZvUDR4dFdZWVFCZWI1MEhmS0haeDl1alVTd3h5OWhmbGxzdWVnOS1oNTQtZVlVdHhGaHV2SndDWHNWXzlGN0FiOHVBMXc3YllpZFJ2bHFIaTJfTDBBRnFSQlh5alZ2am9MVk9vWG1RQXI2M3VScnJzQmpMMFUzVlRR?oc=5",
-      "summary": "Build and preview iPhone apps from your iPhone OpenAI Developer Community",
-      "published_at": "2026-12-28T20:16:05Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
       "category": "Tech",
@@ -614,18 +602,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/81c3d1b21284ee15.jpg"
     },
     {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Daughter · Poetry sampler - OpenAI",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNV3BWQ1NqdzEtaHc1T0ViOVNLbFJ1T1hjWi0zM3VOUkUzMnNRMnRJb1NYZzQ3N052djFDb2ZkM3R4Q0RiTEt5M29hUGVYVkhGZmlma2tCSi0wczVKRUJlZjhKU2M2UTUyWEV4RTVPYTItcFRlTWtQbnB0cTNMZ09Lbm1wVG1UelpvbVI1TnhXYjhQWmFXUjAtbl9SUVU2QlVWVENScQ?oc=5",
-      "summary": "Daughter · Poetry sampler OpenAI",
-      "published_at": "2026-12-24T02:21:13Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
-    },
-    {
       "category": "Zoom",
       "source": "Google News · zoom.com",
       "title": "Zoom 52310095527 - Zoom",
@@ -674,6 +650,18 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
+      "category": "AI",
+      "source": "OpenAI News",
+      "title": "Animating worlds",
+      "url": "https://openai.com/index/animating-worlds",
+      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "published_at": "2026-12-23T00:00:00Z",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/4fkgI8MlzFFryqVQCCAc1A/af99f0ac925586101e0e5c5b899cbf85/animating-worlds-social.jpg?w=1600&h=900&fit=fill",
+      "video_url": "",
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/a41dc536eb931947.jpg"
+    },
+    {
       "category": "Zoom",
       "source": "Zoom Blog",
       "title": "Before your next renewal: what IT should consider",
@@ -684,6 +672,18 @@
       "video_url": "",
       "image_kind": "article",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/6eadd2dc9fd28ab5.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "OpenAI News",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "published_at": "2026-12-22T12:00:00Z",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/7v0moGx7kByo8Yp7Huwmbm/37b1e951d2900a2f4ee865d0e97c2325/openai-safety-cases-update-social.png?w=1600&h=900&fit=fill",
+      "video_url": "",
+      "image_kind": "article",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/92ff1bdee95eb081.jpg"
     },
     {
       "category": "Microsoft",
@@ -722,18 +722,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
     },
     {
-      "category": "Business Analysis",
-      "source": "Google News · iiba.org",
-      "title": "Certified Business Analysis Professional™ • Quynh Anh Doan • IIBA Business Analysis Certifications - Emeritus",
-      "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPQU1pSWdSTU9sMktmTHdFbV9CeTNzakdJRHJSQWI1ak5GMWJGd3lzVVJTdnVsQnhLenc2b1hrelkzUENMd3VCVDY1X1FkMVFqalpRSVFxRjd5TU9NXzZ5SzlRVnZZNjNuU1RjdTAxX05PWl9hc1ZCQXhzM3lBSkxtM2JLZjM0dUNJdVlOcVJ1b2p6MWxIVVh6TEtIUDR0Qzd3M0NVclctclFuMTNlZ0JoN3JBNjFiYmdLRGpVekxMbkFBc1hoQTBhSlJjMHVibkUzMUxGbDhnLUtMaWpZeDVOc0pwOWlqRjI1Q0FONVVZNFliSkMzRENJQVVBMFpsdE1LUFhuMm1nUzVsNWkzZDNGRU5hRW1NRVBfd0dnM0lRZHNtOW9GYTR5WTBNV3l6NHRGTnBrZE5TaHRHWWFLalJPMS16d1NRUzdfN1RMWUYtZEk?oc=5",
-      "summary": "Certified Business Analysis Professional™ • Quynh Anh Doan • IIBA Business Analysis Certifications Emeritus",
-      "published_at": "2026-12-21T17:34:55Z",
-      "image_url": "https://iiba.org/favicon.ico",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
-    },
-    {
       "category": "Microsoft",
       "source": "Google News · techcommunity.microsoft.com",
       "title": "Claude Opus 5.6 and Claude Sonnet 5.6 now available in Microsoft Foundry - Microsoft Community Hub",
@@ -756,18 +744,6 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
-    },
-    {
-      "category": "Business Analysis",
-      "source": "Google News · iiba.org",
-      "title": "IIBA® Member • Timothy Wentworth • IIBA Business Analysis Certifications - Emeritus",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1yQUx1d1hIMjdQQzdIOFI2UURkUWpGaWYzd1JfSVFPOVZ6RGNHR0lEUUxPcGNZRlR4Wl9KVWJiT3d3Q1BfS2c2SXRmVk9PMk5mMnRXbkJPSlY2MnFmdWp0RlNSME9weVdPUWd1ag?oc=5",
-      "summary": "IIBA® Member • Timothy Wentworth • IIBA Business Analysis Certifications Emeritus",
-      "published_at": "2026-12-21T06:36:07Z",
-      "image_url": "https://iiba.org/favicon.ico",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
     },
     {
       "category": "Business Analysis",
@@ -864,6 +840,30 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/31b07726c4c74d72.jpg"
+    },
+    {
+      "category": "Business Analysis",
+      "source": "Google News · iiba.org",
+      "title": "Using AI to Turn Meetings into Living BA Knowledge | Analyst Catalyst Blog - IIBA",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNU2ZmQlpFSHJxcERlTjR0ZGVrZTRrUi03TlpyWUZULWt0Tmoya3YwYW9peXplbWFURW05Q2JWNjJjY0RUZ0RiVlB0ejBPNjF4VWlBMllkOTJuaUZNOUlnSUNsTXQxSFRZQktsMGxkSE5HUUtzaGwwbk1ad2VHY254N0lwSmJYYXZRbll3VUM5YTY1a2dJS05rbzlYZHFZT3lUTDc4d0psQklKakRaSzhySg?oc=5",
+      "summary": "Using AI to Turn Meetings into Living BA Knowledge | Analyst Catalyst Blog IIBA",
+      "published_at": "2026-12-15T08:00:00Z",
+      "image_url": "https://iiba.org/favicon.ico",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
+    },
+    {
+      "category": "Business Analysis",
+      "source": "Google News · iiba.org",
+      "title": "IIBA-Phoenix Chapter 20th Anniversary Gala - IIBA-Phoenix",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRSENhWWVPZUpDQzRDcW1hOE14UFd0cVpwdWdoQm5jSlBJSkNUTlBwVklzRkVOMmJfM01mYnBhY0Z1NWpMekVDV1JMbDVUQkp0Z0t5dEg4dWxQOURjWmxyQWJSVmVwLTVHM2tNWVRCN1p1eXlrZnJSNzhVMVd4NnM?oc=5",
+      "summary": "IIBA-Phoenix Chapter 20th Anniversary Gala IIBA-Phoenix",
+      "published_at": "2026-12-12T08:00:00Z",
+      "image_url": "https://iiba.org/favicon.ico",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
     }
   ],
   "sources_ok": [
