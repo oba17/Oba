@@ -1,6 +1,66 @@
 {
-  "updated_at": "2026-12-30T23:43:50Z",
+  "updated_at": "2026-12-31T06:42:01Z",
   "articles": [
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Bringing Chat and Work together in ChatGPT | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYzBXNXM5OXgycHIwQ3oxeTZJckZmOWRkYjlrb1ZZbDZ3QXJHUkdBbnNyZnVMZXB1WWQwSmdBZEZoMi1IR2lVaHI2TG1oQVFuOV9JTFpJZFlZN2dTcTlFbDJjcnFhU1RBQ3g3LVJIMTM4cjlCRHI1Z1BmX1BnckFiSGV4T0tFNElFaU96T0xLZkE?oc=5",
+      "summary": "Bringing Chat and Work together in ChatGPT | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-12-31T05:58:40Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "ChatGPT search recommendation, ranking, and personalization | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQXU5YTZQWG1iVmN2UlZkUDd2RkJWZUpjV1hLVlM2SVlGTy1tbDcwMmdkbE9GQndfRjl2YlcyY2VqTnh1RnpjeDNIQXh2akJIaS1ZMXJLU3FCTXBxUlRXbXBOU2ExVmxwLTVjM1NwQ1djVlNUZ1hKS18xZFJtbnFyMFpyekhHenhFLXI2eXkyZElSZkdJTWR4V2V1NkVmRkRYS2F1UA?oc=5",
+      "summary": "ChatGPT search recommendation, ranking, and personalization | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-12-31T03:27:31Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Skydive holiday promo | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE05d25JTHNjbUtoLXllQ0ZON0lJQjMwdGsxbE1CeXJ6TnpKTVRKWlc5aE54QW5ybXlzWGpKcnFzWUdUeVhGakl3ZzY2bGFwTlYwTVpQVkVJT2dReFlXSFR3YlFXTHRkVzdTQ1VGQTNxM2kwei03?oc=5",
+      "summary": "Skydive holiday promo | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-12-31T01:53:33Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Understanding ChatGPT and Codex shared usage limits | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSHdwbU1oc3pOYzR6ZGFfTEg3R2FUNW1ENnBVa1M4bGxiS2dUNk1RRTZyenUydlRnU2laRktXT0N3am5BalkxeVh6OWdTSlh0VFdlMURZRm1LbkhaT01TUFByMUk5MUdxUkFNU2ZxS25teFdwMVB0TUFtTXB0S3Y4akFuV3RqRFoyREdMcHlBT3hONzVQb000eVVCdGU?oc=5",
+      "summary": "Understanding ChatGPT and Codex shared usage limits | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-12-31T00:59:34Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Using Skydive on Mac and Windows | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUUVQMGZXQWFfbnRvalV3NFdudG5wcnd5S0xqcUFRcmZ4OWd6Z2ZSUHVoV3RuZnlHOTJNOXFjYW9BN3dabHJsRldQQzRXd1JKS3dzeGhhLXB4Tm5LZjZRaUI2bnl3bk9qR0U0Y1FaY1hfMlN3dTJkdVQ0LUdPc0ZjbzlaZw?oc=5",
+      "summary": "Using Skydive on Mac and Windows | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-12-30T23:06:33Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
     {
       "category": "Tech",
       "source": "Ars Technica",
@@ -36,18 +96,6 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "ChatGPT search recommendation, ranking, and personalization | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQXU5YTZQWG1iVmN2UlZkUDd2RkJWZUpjV1hLVlM2SVlGTy1tbDcwMmdkbE9GQndfRjl2YlcyY2VqTnh1RnpjeDNIQXh2akJIaS1ZMXJLU3FCTXBxUlRXbXBOU2ExVmxwLTVjM1NwQ1djVlNUZ1hKS18xZFJtbnFyMFpyekhHenhFLXI2eXkyZElSZkdJTWR4V2V1NkVmRkRYS2F1UA?oc=5",
-      "summary": "ChatGPT search recommendation, ranking, and personalization | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-30T15:16:43Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
       "category": "Tech",
@@ -110,28 +158,16 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/31b07726c4c74d72.jpg"
     },
     {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Understanding ChatGPT and Codex shared usage limits | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSHdwbU1oc3pOYzR6ZGFfTEg3R2FUNW1ENnBVa1M4bGxiS2dUNk1RRTZyenUydlRnU2laRktXT0N3am5BalkxeVh6OWdTSlh0VFdlMURZRm1LbkhaT01TUFByMUk5MUdxUkFNU2ZxS25teFdwMVB0TUFtTXB0S3Y4akFuV3RqRFoyREdMcHlBT3hONzVQb000eVVCdGU?oc=5",
-      "summary": "Understanding ChatGPT and Codex shared usage limits | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-29T22:58:05Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
+      "category": "Microsoft",
+      "source": "Google News · techcommunity.microsoft.com",
+      "title": "Action required: Prepare Database Mail for upcoming Exchange Online authentication changes - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQaFc3VlBjUEdmMUo3TFVtMkhuV3lwSEc5QVlBSmlYVkt3dWpZUzNzOVdtakhhWldTcm1IbXcta3NuYVFuVmd5S293UTkwTGd4anRaV3kzeXp2N0dydnNYbldISUhQZXYxVVVnZHhHMXVtSGFOZGdubFBlcHlYaTVxSzd6elVNNWtSd2l3QTlub040U3d4eVRmLWZ5bm1RSnBJak5yOGVGY2NBemR6cEpFNnV3ZmlCZ0ZJVWVTdUpzakdiTlRJOVpaWW9VbkNFUHotWkUtdnBHaGk4Y2hKMXFTcno1TnV0MWozZENCVFdsYw?oc=5",
+      "summary": "Action required: Prepare Database Mail for upcoming Exchange Online authentication changes Microsoft Community Hub",
+      "published_at": "2026-12-29T22:43:52Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
       "video_url": "",
       "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Using Skydive on Mac and Windows | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUUVQMGZXQWFfbnRvalV3NFdudG5wcnd5S0xqcUFRcmZ4OWd6Z2ZSUHVoV3RuZnlHOTJNOXFjYW9BN3dabHJsRldQQzRXd1JKS3dzeGhhLXB4Tm5LZjZRaUI2bnl3bk9qR0U0Y1FaY1hfMlN3dTJkdVQ0LUdPc0ZjbzlaZw?oc=5",
-      "summary": "Using Skydive on Mac and Windows | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-29T22:06:59Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
     },
     {
       "category": "Zoom",
@@ -156,6 +192,18 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/7a18ec9414807e79.jpg"
+    },
+    {
+      "category": "Microsoft",
+      "source": "Google News · techcommunity.microsoft.com",
+      "title": "Combining two email accounts in Outlook with the same name. - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNmZka0hJMnBhWjJDVDlldmVFcUFMWHJXdFZzUmJSWW96dVRqWHhoTHZ1MUw3R3JwOTNKOS0zLU1Ba1pvdjY3QjQyanBKcFFiVm9PY0hsYVJKbTRXWEIzeWtQWDA4b2ZzT0pveU5xYm5rS0dSbTAyMzA0Ty1YSUpxTFhHWThrVkxtN2VEMlBVMGRqdFFwbkhBdWJXa2pwMmt3Z1cwYjBpMTc1MUN5M2xDX29NZFMxUHlEY0psY2JyM2hBM3NLRUFfVnZB?oc=5",
+      "summary": "Combining two email accounts in Outlook with the same name. Microsoft Community Hub",
+      "published_at": "2026-12-29T19:03:45Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
     },
     {
       "category": "AI",
@@ -230,18 +278,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/7262877dd89909b5.jpg"
     },
     {
-      "category": "Microsoft",
-      "source": "Google News · techcommunity.microsoft.com",
-      "title": "Consent Management under India's DPDP Act: Introduction, Requirements and Reference Architecture - Microsoft Community Hub",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOU3poNnRIQVBNLXpabHF1ZVdzOGRmbmZvemdOdmRZTnhOMkpVa2JvTm45ZnltRmltU0ZKa3ZPYTRoeEZZVnJYaFFJR2NnNlRzamI2TXBuWTVEd2RzbkVoZzNfREcxdUsxWm5XM0h4OTllc19sYThQVXByMmFKOFRZTWdHUGNJNW9UV2hGMDlCOVBycWQtS3hGTHVGOXJnbVBqRmIyRkM5dTUxdFJ4ZUgwTXc0V3BKZk1rNHctSEJEaWZPMkJpN1pDcWJzUmZTa0FfVzJkR2VSWXlEbzBwRjRuQ3NtX19VTFRCYm5mbWpsdGNCOF84d2c?oc=5",
-      "summary": "Consent Management under India's DPDP Act: Introduction, Requirements and Reference Architecture Microsoft Community Hub",
-      "published_at": "2026-12-29T05:44:54Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
-    },
-    {
       "category": "AI",
       "source": "Google News · openai.com",
       "title": "ChatGPT Pro ($200/mo) multi-month subscriber: GPT-6.3 Astra silently downgraded to June 2024 on both Web & Codex CLI — Support refuses…",
@@ -268,22 +304,10 @@
     {
       "category": "AI",
       "source": "Google News · openai.com",
-      "title": "Skydive holiday promo | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE05d25JTHNjbUtoLXllQ0ZON0lJQjMwdGsxbE1CeXJ6TnpKTVRKWlc5aE54QW5ybXlzWGpKcnFzWUdUeVhGakl3ZzY2bGFwTlYwTVpQVkVJT2dReFlXSFR3YlFXTHRkVzdTQ1VGQTNxM2kwei03?oc=5",
-      "summary": "Skydive holiday promo | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-28T23:14:32Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Bringing Chat and Work together in ChatGPT | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYzBXNXM5OXgycHIwQ3oxeTZJckZmOWRkYjlrb1ZZbDZ3QXJHUkdBbnNyZnVMZXB1WWQwSmdBZEZoMi1IR2lVaHI2TG1oQVFuOV9JTFpJZFlZN2dTcTlFbDJjcnFhU1RBQ3g3LVJIMTM4cjlCRHI1Z1BmX1BnckFiSGV4T0tFNElFaU96T0xLZkE?oc=5",
-      "summary": "Bringing Chat and Work together in ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-28T21:19:38Z",
+      "title": "Analyze uploaded videos with Video Understanding | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNU2otU3JaVDc4SFNUNTNCbEdab2tWMXFuMXh0aF9EZDdCX01QZGViSWJYczM0ekg1dldpQ1RHREN6Z3FrSGZOUHJFRXNrWWpyTHRfMnZaTW1fZHpnU3VZcDQ3TVRnOWlIQWx0SFhEMjRtS0tQWTBJSVYxQ3dtSy0wdE1DeW5xWFgwcktSUlBkUUxwUHhfLVc0RQ?oc=5",
+      "summary": "Analyze uploaded videos with Video Understanding | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-12-29T00:02:47Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -324,18 +348,6 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/bfb801080d596f53.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Analyze uploaded videos with Video Understanding | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNU2otU3JaVDc4SFNUNTNCbEdab2tWMXFuMXh0aF9EZDdCX01QZGViSWJYczM0ekg1dldpQ1RHREN6Z3FrSGZOUHJFRXNrWWpyTHRfMnZaTW1fZHpnU3VZcDQ3TVRnOWlIQWx0SFhEMjRtS0tQWTBJSVYxQ3dtSy0wdE1DeW5xWFgwcktSUlBkUUxwUHhfLVc0RQ?oc=5",
-      "summary": "Analyze uploaded videos with Video Understanding | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-28T18:00:12Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
       "category": "Tech",
@@ -434,12 +446,36 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
     },
     {
+      "category": "Salesforce",
+      "source": "Google News · developer.salesforce.com",
+      "title": "CustomOneTimePasswordDeliveryHandler Interface - Salesforce Developers",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZmN5ajdxal9scEFvSFJMbUVxMFRKNDhrRUJaeEd2ZTBfV05ES0JwQmhTamdCSXUwVDc3cUZOOVotbG04enNETXZYd1JPQmpCUGs2UFV3NkxEQnRFUDJ4MGZhX0o4RnYyaFYzRHRTWHJlMEdrb1hBdUw5eHJMNS10ZWJESURQb0FJdUZBX0FBOV9xR3d1bDdTSWJZZ29zZ0FhaVFWdFhNNnVRWFJlM3RLZG4wR0w5WU15YkNNRG5qV0xhTm9RVjlScnhjT3RWX1I5VVRpODBXMHBCdjQ?oc=5",
+      "summary": "CustomOneTimePasswordDeliveryHandler Interface Salesforce Developers",
+      "published_at": "2026-12-25T08:32:28Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
+    },
+    {
       "category": "Zoom",
       "source": "Google News · zoom.com",
       "title": "Official Zoom Support | Help Center - Zoom",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObUppNDBQWlE1aVNWNUFBN2xfZ05WSTgyaFE2NkpkMTgxREFpUkhoc3E2WnUzV2pYSmY0MUtQOGxGUzBiUEJyeUJteFpPRHBoT0t0V1IyZmU3WGJwYzktWnp5OGRMbGU0d2o4ajBZZGhvS1dZVXg5cWN4Qi1hTDh2SW43STFXTklRWGhQRTltM19PTklIX3pkaHl6SGE5OU9jaUtuX2NzUEVhUQ?oc=5",
       "summary": "Official Zoom Support | Help Center Zoom",
       "published_at": "2026-12-25T07:03:11Z",
+      "image_url": "https://zoom.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
+    },
+    {
+      "category": "Zoom",
+      "source": "Google News · zoom.com",
+      "title": "More on \"Webinars & Events\" - Zoom",
+      "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQU09TZGhjb3hWdTlEdmROUjBVc1hJb3ppaENlOGJ5OTYyM2lqYlJ5VzRZT2NjVXBxRWZFaWtTOUxZSU1UYmw1MmtJb19SVlkyOTh0UU9pSmxsTnR2bEtnRGhraEMyRExxMUVXVms5VVB4SWJtcUgtc1NKUlpORXpuTm1xa0d0Qm5XVVE3QXdaS3NiLVpxTk1ZdS1WbGIzSlV0TVJqZU53WnUzRzNPdno0UEo1eW82SjNaNFZPU2ZWTS1xSzBZMWloVkpHVHRSOW82OXZZbHJCcWdSY2JoLTYxNnlJTFE0Y01mcWF5Q0FEWERIWi0zYjFETEtzSXV2QWozYi1GUDhhd056YWpmd0xsWi1qb0hfM194b0s5aGhhU0xrcEh5TWZLczhGZ1ZDOGh4ZDF5NUxvVnhHR25HQU1YbTVXZmtQZzhFUWhhdlpUcVM3MXNuUlBaMQ?oc=5",
+      "summary": "More on \"Webinars & Events\" Zoom",
+      "published_at": "2026-12-25T02:40:38Z",
       "image_url": "https://zoom.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -531,35 +567,11 @@
     },
     {
       "category": "Zoom",
-      "source": "Google News · zoom.com",
-      "title": "Official Zoom Support | Help Center - Zoom",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZ3FMWXRBWVhFQVB5Vlc1bWI1Znd6SlpvZElqTU1rMG5SREhLZTFtUWhic0hTNkQ3SVhwakRnTng1c084ZmZLdHhET3ptbVAyeE8zRFc1S3Y4dUJtMk1GN3A1dF95OUR0Uy1namc4WE5Sd2R3ZEVrRENMVmZXbndjcndZSHRGOXZ4SlFGaTJ1TUtDMWM5V0lSLUtaRDBDOE1ZSG9kQWZvcXNQcmFGbXBuTWpfM09TVGNKUGZVSWVtbTFKOXIyQy00?oc=5",
-      "summary": "Official Zoom Support | Help Center Zoom",
-      "published_at": "2026-12-23T08:36:14Z",
-      "image_url": "https://zoom.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
-    },
-    {
-      "category": "Microsoft",
-      "source": "Google News · techcommunity.microsoft.com",
-      "title": "Proactive Readiness Guide for ARTEX and Agentic Cyberattacks - Microsoft Community Hub",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPalZkSjQyTjhQdmloYWtENmJfSjdnR2xWZlJKVElkYWtVUkY2bm1FRXNQX0FNMnJHZ3hmQlFJOTVDMzJPQkh3d2VYM1BKMVpFb3gxN3RnRGlHYXBuZUZvajdXemU1Y0I4OGp1V00zSkJtYlhMV3RTT2gtUVhTVXNOMVNGSTZJMXUxSGZiajdlY2dkeUM0NWY3VldVN2h2NGQ3TlZtMGhZYzNMbVBoVi1JQ290WlE2WV9EYjhjRVN0WjJRaV9YLUdyMjRIa25IM0ZpZW8ybw?oc=5",
-      "summary": "Proactive Readiness Guide for ARTEX and Agentic Cyberattacks Microsoft Community Hub",
-      "published_at": "2026-12-22T21:53:32Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
-    },
-    {
-      "category": "Zoom",
       "source": "Zoom Blog",
-      "title": "Before your next renewal: what IT should consider - Zoom",
+      "title": "Before your next renewal: what IT should consider",
       "url": "https://www.zoom.com/en/blog/collaboration-contract-renewal-checklist/",
-      "summary": "Before your next renewal: what IT should consider Zoom",
-      "published_at": "2026-12-22T20:37:38Z",
+      "summary": "Use your renewal notice to review your contract, your usage data, and your options side by side.",
+      "published_at": "2026-12-22T19:43:55Z",
       "image_url": "https://media.zoom.com/images/assets/Before+your+next+renewal%3A+what+IT+should+consider/Zz02ZDE1N2UwOTE5ZjI0MjBkYmYzNWVlZTQ3YTdmMDE2MA==",
       "video_url": "",
       "image_kind": "article",
@@ -686,18 +698,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/31b07726c4c74d72.jpg"
     },
     {
-      "category": "Salesforce",
-      "source": "Google News · developer.salesforce.com",
-      "title": "TrialMaster - Salesforce Developers",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZjZPTFRqSWFpVmo0UEtGYy1MLWhkaEllQ1ZSel91c01wNG4zR29fM0o1N2pGNFFUMWZiQkxGcVYyREdseUc2OUVtVEFxRnVVTEFaSXRwUHpLNDRiNzZlRkFrMHFCeTVKVmhhSllpWi1rU1dpWGRQZG1vUmNVM1ZvXzhmRHc3NG5Pa1NVYlEzYnc4T0ZJanFVRS1FTzdWbHpmU3paM081TlZHMHBYZnduQ1VWWHNyU2pkYkZxZjln?oc=5",
-      "summary": "TrialMaster Salesforce Developers",
-      "published_at": "2026-12-20T20:17:11Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
-    },
-    {
       "category": "Microsoft",
       "source": "Google News · techcommunity.microsoft.com",
       "title": "Excel Data -> Picture File or Clipboard loading fails - Microsoft Community Hub",
@@ -732,6 +732,18 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/ced2794d5473ad3e.jpg"
+    },
+    {
+      "category": "Salesforce",
+      "source": "Google News · developer.salesforce.com",
+      "title": "ChatterSettings - Salesforce Developers",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTkZnenh5YUNBeC1hSGwzd1Q0T0FCMy05QzNCOWZzQlFxcmhNRlJUb09VUXU3SnBZOGFmM1JnRDUxOUZnejU5QmhVY3M0UkdNLXFjVjBjQzFURXg2emhGY1JMU05WMkJub3RzMHAwN2lUaHpIX0lTMlYwQ05fSFNEVFE5UUtlZ2hpRWxjNUtoNjZqYWE0LUh6MnRDR0xtUU80Nlo4RnA5UVNUZFlXM1FZaw?oc=5",
+      "summary": "ChatterSettings Salesforce Developers",
+      "published_at": "2026-12-18T19:11:40Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
     },
     {
       "category": "Microsoft",
@@ -852,18 +864,6 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/1d7b8bf5c4c043d9.jpg"
-    },
-    {
-      "category": "Salesforce",
-      "source": "Google News · developer.salesforce.com",
-      "title": "Introduction to AIforce Workshop - Salesforce Developers",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBEeXBTVTV3RlhCSTlSMTlkWXFwMTBhcTNqTlN6TktyVHhMcXkwalV5OC1VWDF4SmJVTW5FQWFScWZ0N1NMU2FfZTZRaVNEZHVKcFdDbWE0MU5KUFFaMWVseHh4QzdON1FjM2JfUWo3Yjd0SzQ?oc=5",
-      "summary": "Introduction to AIforce Workshop Salesforce Developers",
-      "published_at": "2026-12-04T22:37:49Z",
-      "image_url": "https://www.google.com/s2/favicons?domain=developer.salesforce.com&sz=256",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/b74d6a86ecb3a3a5.jpg"
     }
   ],
   "sources_ok": [
