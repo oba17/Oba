@@ -1,13 +1,85 @@
 {
-  "updated_at": "2027-01-02T01:15:23Z",
+  "updated_at": "2027-01-02T07:52:26Z",
   "articles": [
+    {
+      "category": "Zoom",
+      "source": "Google News · zoom.com",
+      "title": "HIMSS 2026 Recap: What’s New & What’s Next in Healthcare - Zoom",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQaERxbkV1d19MMzVVbkFNOGU2QWFZN3lDcEVPb3ltSUFWbm1MUktCSl9iN2Y1UWZvZzBZTUUteEljV1NHUWozc3I2WnVyQnZJeFN6dU9NYTBQWG15TTlodEVnQkhJSmtlbExKdFBya0pwOGF2ZFFoWlBHQkY5MmxRYTdZdy12WE1PUmJBLXcwLVFyRzFZOWd5a2FJejMtTGszdktZV2FRT1ZiN3hYVC1GT2xqQ3RnRF92TjZBOF9QazUxZGx3eFRqRktfUjFCOHpNSGZEOW5EMng2ODZ1TWVLX3lFXzlHcXA4b0FwZEc0MW9IRGVRNE1F?oc=5",
+      "summary": "HIMSS 2026 Recap: What’s New & What’s Next in Healthcare Zoom",
+      "published_at": "2027-01-02T07:03:24Z",
+      "image_url": "https://zoom.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
+    },
+    {
+      "category": "Zoom",
+      "source": "Google News · zoom.com",
+      "title": "Official Zoom Support | Help Center - Zoom",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPY21FbXNrVG1tOVYydUZYR2NqYlE2UEVKUF9XMWNHS2FMVy1jb1c4blBncVNLM1BfOUhsZWNKMUQ0d3ZvOVpzeXBJdF9yemgzM25zbWp4VUlPb0xaUFI4cm1Fd1ZqbDJhVmc0Uy13Y1lUYldIcGNfR0dKVVMwV3hYZlJYZENkdTRHRWk1TE8xOU10WHEza3Bmd3pwbUJPSkRjYm5SSGF5b2tMZw?oc=5",
+      "summary": "Official Zoom Support | Help Center Zoom",
+      "published_at": "2027-01-02T06:37:24Z",
+      "image_url": "https://zoom.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Analyze uploaded videos with Video Understanding | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNU2otU3JaVDc4SFNUNTNCbEdab2tWMXFuMXh0aF9EZDdCX01QZGViSWJYczM0ekg1dldpQ1RHREN6Z3FrSGZOUHJFRXNrWWpyTHRfMnZaTW1fZHpnU3VZcDQ3TVRnOWlIQWx0SFhEMjRtS0tQWTBJSVYxQ3dtSy0wdE1DeW5xWFgwcktSUlBkUUxwUHhfLVc0RQ?oc=5",
+      "summary": "Analyze uploaded videos with Video Understanding | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2027-01-02T02:31:51Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
+    {
+      "category": "Business Analysis",
+      "source": "Google News · iiba.org",
+      "title": "Certified Business Analysis Professional™ • Niloufar Farhang • IIBA Business Analysis Certifications - Emeritus",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdXBPQ1htNkhGWHY3U01yUi1GTnFpODlLREFxa2pJTDNJZVhSbE5feUhRT1FSQjJuT3lwNE1wQ1BCUGlxNndnTG12dmtWVDBQSGdyTkw2VmdPNnNiWWdvbXRyMGJsd0hFdTZ2VXE2R1EzcGdESW5YM1JwYi1yNFV2cWhIelpoZWtUdWpMSTdBV1lmY1hQb29uN0RMOGV0SlU?oc=5",
+      "summary": "Certified Business Analysis Professional™ • Niloufar Farhang • IIBA Business Analysis Certifications Emeritus",
+      "published_at": "2027-01-02T02:29:54Z",
+      "image_url": "https://iiba.org/favicon.ico",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
+    },
+    {
+      "category": "Zoom",
+      "source": "Google News · zoom.com",
+      "title": "Zoom Communications, Inc - Zoom Community",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWXRpM0x1Tm81R2FrNVh0Y3haUlVzTkFtZXI2YmJpYnBKV0FrcnBmYlFBWnVERngwNHV4WTVGTGtRbWFLRnJuVTI5dXlrYWMxODJRZFU5VzZhQXFNVTNEY2JTeEZzdC12dXU1VFJ5ZlVTODFJeEVUNEZmQThyUEZSbHFTNjBuUkUtUW9jeU9KNmZtNEMtd05HclJob2pmcjZmdlBFRml2d3l0Qy1HUGtkeQ?oc=5",
+      "summary": "Zoom Communications, Inc Zoom Community",
+      "published_at": "2027-01-02T01:34:10Z",
+      "image_url": "https://zoom.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
+    },
+    {
+      "category": "Zoom",
+      "source": "Google News · zoom.com",
+      "title": "More on \"Phone System\" - Zoom",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYnFuWEo2eFJmZ1FRT1AwaGFqNjJhMlpNUUtXbG54bVhmM1RzT1h1ajlySU1iVTRMOFE2dzVnTmJrMXJMOUg3eTJ4WWo2djBlOFdvZWNsYXZKcW5GaFZRUEVwSl8yaE1Gc3FNa0ZCM0RmOV9uMUppcktUYTlSUGpncTd5NktweklzTzNUa3J2T3ZxUlR4YUFDUmZUV1Q?oc=5",
+      "summary": "More on \"Phone System\" Zoom",
+      "published_at": "2027-01-02T01:02:02Z",
+      "image_url": "https://zoom.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
+    },
     {
       "category": "AI",
       "source": "Google News · openai.com",
       "title": "Bringing Chat and Work together in ChatGPT | OpenAI Help Center - OpenAI Help Center",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYzBXNXM5OXgycHIwQ3oxeTZJckZmOWRkYjlrb1ZZbDZ3QXJHUkdBbnNyZnVMZXB1WWQwSmdBZEZoMi1IR2lVaHI2TG1oQVFuOV9JTFpJZFlZN2dTcTlFbDJjcnFhU1RBQ3g3LVJIMTM4cjlCRHI1Z1BmX1BnckFiSGV4T0tFNElFaU96T0xLZkE?oc=5",
       "summary": "Bringing Chat and Work together in ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2027-01-01T19:55:07Z",
+      "published_at": "2027-01-01T19:59:25Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -19,7 +91,7 @@
       "title": "Using Skydive on Mac and Windows | OpenAI Help Center - OpenAI Help Center",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUUVQMGZXQWFfbnRvalV3NFdudG5wcnd5S0xqcUFRcmZ4OWd6Z2ZSUHVoV3RuZnlHOTJNOXFjYW9BN3dabHJsRldQQzRXd1JKS3dzeGhhLXB4Tm5LZjZRaUI2bnl3bk9qR0U0Y1FaY1hfMlN3dTJkdVQ0LUdPc0ZjbzlaZw?oc=5",
       "summary": "Using Skydive on Mac and Windows | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2027-01-01T19:16:14Z",
+      "published_at": "2027-01-01T19:17:28Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -62,6 +134,18 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/33d84dfa66a69fcd.jpg"
     },
     {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Understanding ChatGPT and Codex shared usage limits | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSHdwbU1oc3pOYzR6ZGFfTEg3R2FUNW1ENnBVa1M4bGxiS2dUNk1RRTZyenUydlRnU2laRktXT0N3am5BalkxeVh6OWdTSlh0VFdlMURZRm1LbkhaT01TUFByMUk5MUdxUkFNU2ZxS25teFdwMVB0TUFtTXB0S3Y4akFuV3RqRFoyREdMcHlBT3hONzVQb000eVVCdGU?oc=5",
+      "summary": "Understanding ChatGPT and Codex shared usage limits | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2027-01-01T16:13:00Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
+    {
       "category": "Tech",
       "source": "Ars Technica",
       "title": "Disney rings in the new year with full trailer for Ahsoka S2",
@@ -86,18 +170,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/abe732a696efa71b.jpg"
     },
     {
-      "category": "Business Analysis",
-      "source": "Google News · iiba.org",
-      "title": "Entry Certificate in Business Analysis™ - Emeritus",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jNGExSDV6d2R6X2ZNQkQ0QjNVVzZuXzY1bGhnTDk0aXROYjQ5S2dyYzN0NkVuZXJKVDJKcGRwS1B0Q3VaWUNZcXV1ZWZLV0k3bHBwYURGNUt6YU1pZTN2Q2dGRWNaQUZWSWJWYQ?oc=5",
-      "summary": "Entry Certificate in Business Analysis™ Emeritus",
-      "published_at": "2027-01-01T12:28:55Z",
-      "image_url": "https://iiba.org/favicon.ico",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
-    },
-    {
       "category": "Tech",
       "source": "Ars Technica",
       "title": "Physical AI’s big year came with warning signs of a possible slowdown - Ars Technica",
@@ -110,28 +182,40 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/6e2cf79d0bfc6955.jpg"
     },
     {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Understanding ChatGPT and Codex shared usage limits | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSHdwbU1oc3pOYzR6ZGFfTEg3R2FUNW1ENnBVa1M4bGxiS2dUNk1RRTZyenUydlRnU2laRktXT0N3am5BalkxeVh6OWdTSlh0VFdlMURZRm1LbkhaT01TUFByMUk5MUdxUkFNU2ZxS25teFdwMVB0TUFtTXB0S3Y4akFuV3RqRFoyREdMcHlBT3hONzVQb000eVVCdGU?oc=5",
-      "summary": "Understanding ChatGPT and Codex shared usage limits | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2027-01-01T11:09:36Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
-    },
-    {
       "category": "Zoom",
       "source": "Google News · zoom.com",
-      "title": "More on \"Meeting & Chat\" - Zoom",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQXVENmJqRVhNa01ZMTEzNlVCcXFVbmNmQmxzX0VDcjN4cXk2WDVmcTRpRnRDN2cydzhfS2FUR0x0YmtQQnZhanpYV0F4cllXcHhVV2NOZ0pWcTVRSEhNS2RBaDJmcmJLT0NzS2ZSYzZ5SUhCSTZZN0pQRWNaQnZ1QXl5M3drSmh2b3c?oc=5",
-      "summary": "More on \"Meeting & Chat\" Zoom",
-      "published_at": "2027-01-01T04:29:38Z",
+      "title": "Comprehensive Telehealth Platform for Providers - Zoom",
+      "url": "https://news.google.com/rss/articles/CBMizgNBVV95cUxNdUZrN09RX2s1RW5hcmVBS3JWdmFjY0NNaW1QR0VZYXp3eXFETzFSWjRBd1BKbFhzOXRuWUIzeHRvMk15em42dkxxdExBalVEM1V3QUEwbThGMkYxelA5ZW1jSHN1am5oWDIwSzZ0bllWX3hzYlRZeGFERjdSVTh1N0M3NzZGLW1Ma3BpYlZmZFMySE95MnpfVm5MZk02N2hKT2thalE4X3lXVWJBNXEtazc1VHZ4RGtLSVlUYUxCRDNTdnNFWWFPQUJqbVhyRzN3S2t0azlpaExnbm5hbkxyTUlmc3JQZVhiMmFLUDhqcUdPUmlvQlpuZ3JaNjVKS2VjRVA0bkQzVDVjN3RuSHgtcHNFanJWUGo5Rl9EZUZPMVZFSTdsZHdNWHZBcGdIVVZTaEt6OWRPR29qOUo5QlpZZXFZMkpWeVVvWTlta1J4RmozZHlRWXZKbS1TVF9iRU1QR0tWN1ptX2hWcHhJSVVlU2tPbDJjb25xMlBWWTBnLXVVOEpCMXBXcWM4b19SaXI5ZzJNU3U3NldPWWZGZVowRmtjRnViTkE0M2RGcHdPeGdZbzZnX2hxU1BxWWxnc2RKZjA0MjJubFQ2Q2tsT1E?oc=5",
+      "summary": "Comprehensive Telehealth Platform for Providers Zoom",
+      "published_at": "2027-01-01T08:54:19Z",
       "image_url": "https://zoom.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
+    },
+    {
+      "category": "Zoom",
+      "source": "Google News · zoom.com",
+      "title": "Getting Help from Zoom Support | Contact Us - Zoom",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPS083REJHWVZxelNrN0V0eTNyS2taMHp6cTA3UVFob3lGaHYwdVc3N1pmSEtxck8wV0xNanc3aEpMNFZuZTBBOVFnVVlsWFFsaGZSbnVld0ZTbng0WHk0bFA0QUxsWDRkT19vUWMyb2hBTUlSMFF0YUVfMWlXSmJ4WjdlUmlDRXo0NVowM3BjSE1TeERab0stYzhWdU1ERUt2aERSLU9nNDVMdVJjVkNoZmNZYjJZR3F3SEg1VG1VUlBYS2ZXaWkw?oc=5",
+      "summary": "Getting Help from Zoom Support | Contact Us Zoom",
+      "published_at": "2027-01-01T08:08:28Z",
+      "image_url": "https://zoom.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
+    },
+    {
+      "category": "Business Analysis",
+      "source": "Google News · iiba.org",
+      "title": "Olha Borshchenko's Credentials wallet • International Institute of Business Analysis™ | IIBA® - Emeritus",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9JRFJnR05kMElCbS1QSDFROGIzZU9vcGhHNUxuV0M1ZlhySGgyRm5lTkYyT1QxVFdjem5ZQTJFZmpOZWc0U1BfMXgySnlKLXlraFhvUm9fRmNxMmpVSGRoNVB0enVfWVkwOVAw?oc=5",
+      "summary": "Olha Borshchenko's Credentials wallet • International Institute of Business Analysis™ | IIBA® Emeritus",
+      "published_at": "2027-01-01T05:40:24Z",
+      "image_url": "https://iiba.org/favicon.ico",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
     },
     {
       "category": "AI",
@@ -156,30 +240,6 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
-    },
-    {
-      "category": "Zoom",
-      "source": "Google News · zoom.com",
-      "title": "Bienvenue dans la communauté Zoom ! - Zoom Community",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNkVJZ2xPRWtBSGxoUFcwMlU0Zzg1c3ZYV3dqSVg0WGl2Q2NqdTJnNndkRlFjMEQxUEdvdUZkMzYwUExHTEdvRjJIaDF1RG5NX1p6UFZ3OU13OVg2RlgzaEE3ZVpuVDFuYVE1cnNVa3J3ZklDV3FLYUVBUnFHNVAzQkltMllsOWlTbzJ4a1JDb3huck12dkpEN295dmo3Y2o3OHBnOFBRMTJMeWs?oc=5",
-      "summary": "Bienvenue dans la communauté Zoom ! Zoom Community",
-      "published_at": "2026-12-31T20:27:30Z",
-      "image_url": "https://zoom.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Using ChatGPT without an account - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcjJXRm1hMnY2V0JyTm5iRm5LczdXVVpjNWZVZHhSNGpUSEUtYnhickIwdzJTTFI5R0NiaWk3czQtWk1jM2JLZnNCaTNHbW9hNjEzLTU0WldrS3lzQWd0SzlnQkx5TmREVHFuMmpKcV9mdlhxeVdfNVYzZ0hlUFQ2bVJR?oc=5",
-      "summary": "Using ChatGPT without an account OpenAI Help Center",
-      "published_at": "2026-12-31T20:10:20Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
       "category": "Microsoft",
@@ -266,16 +326,28 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
     },
     {
-      "category": "Zoom",
-      "source": "Google News · zoom.com",
-      "title": "Getting Help from Zoom Support | Contact Us - Zoom",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQOXBXT3pGWUpReXdIc09OVkU5TXpWVTQyU215cHEzRzNlZ0ZlYVJhZWxMWWZ4NVJOcDJEdzBHWFNTa1R6UmRWUWFja1Z6QW44UkpsOUxFeFVpSE91LXhsYU1WYnhfeEVUdFV6akx0U2lvZDd1YnFwa3l2cEhUTHkzQ01DMXZUZThPQW5WbE9BT0NGVHV5eThoeWlIM0RaZG9kanJ6N3dKaDFoMjBCU3lNWVNtYUktSzNRS0dSQWFLNHRFYzJ6OFp3?oc=5",
-      "summary": "Getting Help from Zoom Support | Contact Us Zoom",
-      "published_at": "2026-12-31T04:57:45Z",
-      "image_url": "https://zoom.com/apple-touch-icon.png",
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Getting started with your dot | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE13di0yRW0tMF9iS1NfZlFCUmVSNEZ6WEVka2U2TkVrMUI5Q0ROdUlrS0tER3NVa0d2eFBUTGdPVERXMXRlMmJET3FVaUxHWFhYOVZJamtBV1JqMGx0MzFKSUdrZmdZNmZPTF8weUdmNmFHdFNVTGNCdTY4QTVjOVE?oc=5",
+      "summary": "Getting started with your dot | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-12-31T07:15:33Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Skydive holiday promo | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE05d25JTHNjbUtoLXllQ0ZON0lJQjMwdGsxbE1CeXJ6TnpKTVRKWlc5aE54QW5ybXlzWGpKcnFzWUdUeVhGakl3ZzY2bGFwTlYwTVpQVkVJT2dReFlXSFR3YlFXTHRkVzdTQ1VGQTNxM2kwei03?oc=5",
+      "summary": "Skydive holiday promo | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-12-31T05:31:14Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
       "category": "Zoom",
@@ -288,18 +360,6 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Skydive holiday promo | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE05d25JTHNjbUtoLXllQ0ZON0lJQjMwdGsxbE1CeXJ6TnpKTVRKWlc5aE54QW5ybXlzWGpKcnFzWUdUeVhGakl3ZzY2bGFwTlYwTVpQVkVJT2dReFlXSFR3YlFXTHRkVzdTQ1VGQTNxM2kwei03?oc=5",
-      "summary": "Skydive holiday promo | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-30T23:29:59Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
       "category": "Salesforce",
@@ -356,18 +416,6 @@
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRlRzWDRYOTNiUmxzSjhHTndGQlNzaVE0TU1wVjJlZ2s3S0ZGYWg5d2liVHNHUnctQ0M0azlsRWxRWGg2UE5sUDlCX3ZnbEU4RnRXQmJnUGFueWdnSldfbkxhbms1eG9peldtUkM0RnQ2T3NSY1I5UEF4ZjVTdnpSeGVFbmVQNUlzZVhRNloyX1RmTnZFaW1KNGJSTjltZ0pRaXJsd0xYOXhqenlmRG9QdTI5UEItU3lhdXpkMWtfcnMxUk1oNV9n?oc=5",
       "summary": "Official Zoom Support | Help Center Zoom",
       "published_at": "2026-12-30T18:34:41Z",
-      "image_url": "https://zoom.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
-    },
-    {
-      "category": "Zoom",
-      "source": "Google News · zoom.com",
-      "title": "Webinar data after cancellation — can it still be recovered - Zoom Community",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbkw4RmsyWUhqZ0hWMHQwMGVpVXFKMjJpUDdXbG01bXJHRE1TLV9xbTNyWnRRQVRwc3RPdlhQRWxnd1ZTVWQ5b054ZUZYY09OZVdGdFR1ZmI0c1hBRTVMRHV6LWx2bGNSckpXX0N4LVNSQkhoWGJ0TllXMlJoU0dVbnRNZmF1a1RfaUNzcm9acllSZk45STRuaUJRWTgtN2dSYXllYg?oc=5",
-      "summary": "Webinar data after cancellation — can it still be recovered Zoom Community",
-      "published_at": "2026-12-30T14:50:21Z",
       "image_url": "https://zoom.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -532,10 +580,10 @@
     {
       "category": "Zoom",
       "source": "Zoom Blog",
-      "title": "Is Your Meetings Platform Meeting Expectations? - Zoom",
+      "title": "Is your meetings platform meeting expectations?",
       "url": "https://www.zoom.com/en/blog/is-your-meetings-platform-meeting-expectations/",
-      "summary": "Is Your Meetings Platform Meeting Expectations? Zoom",
-      "published_at": "2026-12-30T08:37:56Z",
+      "summary": "What happens when the network struggles? See how Zoom, Teams, Google Meet, and Webex performed under congestion and low bandwidth in a third-party test.",
+      "published_at": "2026-12-30T06:36:07Z",
       "image_url": "https://media.zoom.com/images/assets/Is+your+meetings+platform+meeting+expectations%3F/Zz01MTY4ODhiNDdkMGY0MmFmOWQ4YzJhN2ViZjczMGMzZg==",
       "video_url": "",
       "image_kind": "article",
@@ -564,18 +612,6 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
-    },
-    {
-      "category": "Zoom",
-      "source": "Google News · zoom.com",
-      "title": "Need help to recover my account - Zoom Community",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbHVDeEpVbnJweHFKQ1BfRWROWk92T3dBNEc3VXl5SWw2dzk5cVBhVWR1NmVyenlnMXNOMEZqQWlUU2wyOUYxX0lycUl1Y2V4OTZid0JwYTRvUVBPMGhiTmJoSWFralVnYnRSd1RXdmR1cUhNRG5Qa0xVN0pxQ3JlZGxyYklHRkpBbVFvYkZfem5KWS1pV19wRnd3?oc=5",
-      "summary": "Need help to recover my account Zoom Community",
-      "published_at": "2026-12-29T20:59:19Z",
-      "image_url": "https://zoom.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
     },
     {
       "category": "Microsoft",
@@ -614,24 +650,24 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
     },
     {
-      "category": "Zoom",
-      "source": "Google News · zoom.com",
-      "title": "Zoom Link required permission after password - Zoom Community",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVy1ETjI1MG9ZSkE3YndidlV4WVlVcVNtSGFTeTY0UzNjNkk4SlZkOUxoT2tNRzd1YzJDWHFmdk85QzRIMERTczBCdFBleFduZ2c0ME1scXhSX1hIZm9tNGcyUndVcHM5Wm1wRndkMzFMQjQyTW1DRnR5QXJYa2FsNWRqYjE2MDItcVB3SlNzeTV1ZGZwYmR0dXczQS1IZw?oc=5",
-      "summary": "Zoom Link required permission after password Zoom Community",
-      "published_at": "2026-12-29T06:42:18Z",
-      "image_url": "https://zoom.com/apple-touch-icon.png",
+      "category": "Business Analysis",
+      "source": "Google News · iiba.org",
+      "title": "3rd Annual Recruiter Panel - Tampa IIBA",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE40SDNZOC1PcElMbjk1STF2ZEl6RGFvN1BNVUtteUszV2d3aGplLUVhNEF4VC1XdVdObTM5Q2dUS3BHdGw1Tm1SZ0ljWGNzVHNJSW5wLWVNTHQzX3dScTEwd2Z0Rm9CR1BfaV8zMg?oc=5",
+      "summary": "3rd Annual Recruiter Panel Tampa IIBA",
+      "published_at": "2026-12-29T14:24:14Z",
+      "image_url": "https://iiba.org/favicon.ico",
       "video_url": "",
       "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
     },
     {
       "category": "AI",
       "source": "Google News · openai.com",
-      "title": "ChatGPT Pro ($200/mo) multi-month subscriber: GPT-6.3 Astra silently downgraded to June 2024 on both Web & Codex CLI — Support refuses…",
-      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPdHRfVmh4a3V2bmFxbF9raUhNZ1NFOHVfMVNMRUstRDZNaHlHem5kclBhV1gzb2YxcGNwclctMUdMY1lDSzBoTGNON2drNlFiUHN1WFA5YVV6U2xTQTF6bEItb1p3TG9uYVVVQ1FOM3hTdUpBRHFCSmxmZWY0Y2Fjc2dLcDBGOVAxWXhPa0NCSXllVHhta3N2SmphSTZCZmZ2QV9tWGlUckFwTm52N08xN0xwRHNBV1VBQTZoVHZpUUF2SVg4LW9BdzBHU2JNR1JzbjR0OXIyUGE5REhlelVNNjRWVTdoYV9ndVhyekZIblYzbV9rNXRNMl8teFNPU2dDWVM4YlVsSk9uSXJmZ18tRDBSRVpNVUw1VHpoMWhn?oc=5",
-      "summary": "ChatGPT Pro ($200/mo) multi-month subscriber: GPT-6.3 Astra silently downgraded to June 2024 on both Web & Codex CLI — Support refuses backend check (Case #24428495) OpenAI Developer Community",
-      "published_at": "2026-12-29T03:37:39Z",
+      "title": "Generating sound in ChatGPT and Codex | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbFl5UmhNWWNSWWZveXFwN1BfVVBqbkFmSTJTQm1FTnB1Z0ZkeGxjSkNlaktEYm5kNTRXYmlpd2QxU1hpUmEzVE5BWlc4YlEyM3U3NENXd3U3b3NZb0RobTJZYWlteFY3ejJsbXM3aGJYT3pLWmNmbHVzZXRPQ0MwYlJOM1dHQ212YXc?oc=5",
+      "summary": "Generating sound in ChatGPT and Codex | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-12-29T06:57:45Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -640,10 +676,10 @@
     {
       "category": "AI",
       "source": "Google News · openai.com",
-      "title": "Generating sound in ChatGPT and Codex | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbFl5UmhNWWNSWWZveXFwN1BfVVBqbkFmSTJTQm1FTnB1Z0ZkeGxjSkNlaktEYm5kNTRXYmlpd2QxU1hpUmEzVE5BWlc4YlEyM3U3NENXd3U3b3NZb0RobTJZYWlteFY3ejJsbXM3aGJYT3pLWmNmbHVzZXRPQ0MwYlJOM1dHQ212YXc?oc=5",
-      "summary": "Generating sound in ChatGPT and Codex | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-29T00:24:43Z",
+      "title": "ChatGPT Pro ($200/mo) multi-month subscriber: GPT-6.3 Astra silently downgraded to June 2024 on both Web & Codex CLI — Support refuses…",
+      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPdHRfVmh4a3V2bmFxbF9raUhNZ1NFOHVfMVNMRUstRDZNaHlHem5kclBhV1gzb2YxcGNwclctMUdMY1lDSzBoTGNON2drNlFiUHN1WFA5YVV6U2xTQTF6bEItb1p3TG9uYVVVQ1FOM3hTdUpBRHFCSmxmZWY0Y2Fjc2dLcDBGOVAxWXhPa0NCSXllVHhta3N2SmphSTZCZmZ2QV9tWGlUckFwTm52N08xN0xwRHNBV1VBQTZoVHZpUUF2SVg4LW9BdzBHU2JNR1JzbjR0OXIyUGE5REhlelVNNjRWVTdoYV9ndVhyekZIblYzbV9rNXRNMl8teFNPU2dDWVM4YlVsSk9uSXJmZ18tRDBSRVpNVUw1VHpoMWhn?oc=5",
+      "summary": "ChatGPT Pro ($200/mo) multi-month subscriber: GPT-6.3 Astra silently downgraded to June 2024 on both Web & Codex CLI — Support refuses backend check (Case #24428495) OpenAI Developer Community",
+      "published_at": "2026-12-29T03:37:39Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -720,18 +756,6 @@
       "video_url": "",
       "image_kind": "article",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/1cc6b365e0df248f.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Sound System Card - OpenAI",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1nNGZNeVBzTThidVRENG9WTndYQlV5eUZHVlJjbHdOQlZnS1dsUkk5MUpRTzk5WUc0dlJFdWJJMURpY2o4QzluX200NFYtM1dLUGY4?oc=5",
-      "summary": "Sound System Card OpenAI",
-      "published_at": "2026-12-23T08:00:00Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
       "category": "Microsoft",
@@ -830,18 +854,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
     },
     {
-      "category": "Business Analysis",
-      "source": "Google News · iiba.org",
-      "title": "2026 in Review: Enabling Confidence - IIBA",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYzFXRTBkSVFXNE5ScGRDZUpQOHNIWEpkaUdoaVJKWWRNWFZwTXIwX2g0WnUxenJOeE5LMzE3c2hrSXc5ZE1Jb0N4enR3Wlp0Y1hXTF91WENoWHpVdFpsQ1pCZVBGX0hrT0xOMnNMOE1rVFdKNkdDTVFaaWpQZWZ4dEtUTkNOTEU?oc=5",
-      "summary": "2026 in Review: Enabling Confidence IIBA",
-      "published_at": "2026-12-17T08:00:00Z",
-      "image_url": "https://iiba.org/favicon.ico",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
-    },
-    {
       "category": "Microsoft",
       "source": "Google News · techcommunity.microsoft.com",
       "title": "Agentic ITOps in Practice: Morning CVE Checks with Azure SRE Agent - Microsoft Community Hub",
@@ -852,18 +864,6 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
-    },
-    {
-      "category": "Business Analysis",
-      "source": "Adaptive US",
-      "title": "CBAP Corporate Training USA: 2027 Guide and Top 5 Providers",
-      "url": "https://www.adaptiveus.com/blog/cbap-corporate-training-usa/",
-      "summary": "Corporate CBAP training in the US is group exam preparation that helps a company's senior business analysts earn IIBA's Certified Business Analysis Professional credential. A good program supplies the 35 profes…",
-      "published_at": "2026-12-15T09:23:23Z",
-      "image_url": "https://7768311.fs1.hubspotusercontent-na1.net/hubfs/7768311/chub_backup/Blog%20Hero%20Header.webp",
-      "video_url": "",
-      "image_kind": "",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/31b07726c4c74d72.jpg"
     }
   ],
   "sources_ok": [
