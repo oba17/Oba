@@ -1,12 +1,36 @@
 {
-  "updated_at": "2027-01-01T19:58:22Z",
+  "updated_at": "2027-01-02T01:15:23Z",
   "articles": [
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Bringing Chat and Work together in ChatGPT | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYzBXNXM5OXgycHIwQ3oxeTZJckZmOWRkYjlrb1ZZbDZ3QXJHUkdBbnNyZnVMZXB1WWQwSmdBZEZoMi1IR2lVaHI2TG1oQVFuOV9JTFpJZFlZN2dTcTlFbDJjcnFhU1RBQ3g3LVJIMTM4cjlCRHI1Z1BmX1BnckFiSGV4T0tFNElFaU96T0xLZkE?oc=5",
+      "summary": "Bringing Chat and Work together in ChatGPT | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2027-01-01T19:55:07Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Using Skydive on Mac and Windows | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUUVQMGZXQWFfbnRvalV3NFdudG5wcnd5S0xqcUFRcmZ4OWd6Z2ZSUHVoV3RuZnlHOTJNOXFjYW9BN3dabHJsRldQQzRXd1JKS3dzeGhhLXB4Tm5LZjZRaUI2bnl3bk9qR0U0Y1FaY1hfMlN3dTJkdVQ0LUdPc0ZjbzlaZw?oc=5",
+      "summary": "Using Skydive on Mac and Windows | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2027-01-01T19:16:14Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
     {
       "category": "Tech",
       "source": "Ars Technica",
-      "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+      "title": "Exotic quantum vortexes can be modeled with soap bubbles - Ars Technica",
       "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
-      "summary": "Math describing a soap solution flowing past an obstacle matches quantum behavior.",
+      "summary": "Exotic quantum vortexes can be modeled with soap bubbles Ars Technica",
       "published_at": "2027-01-01T19:01:50Z",
       "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1287697251-1152x648.jpg",
       "video_url": "",
@@ -16,9 +40,9 @@
     {
       "category": "Tech",
       "source": "Ars Technica",
-      "title": "Bacterial debris can reset cells' internal clocks - Ars Technica",
+      "title": "Bacterial debris can reset cells’ internal clocks - Ars Technica",
       "url": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
-      "summary": "Bacterial debris can reset cells' internal clocks Ars Technica",
+      "summary": "Bacterial debris can reset cells’ internal clocks Ars Technica",
       "published_at": "2027-01-01T17:01:02Z",
       "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2189065780-1152x648.jpg",
       "video_url": "",
@@ -28,9 +52,9 @@
     {
       "category": "Tech",
       "source": "Ars Technica",
-      "title": "Meet the NSA's top secret hidden figures: the Queens of Code",
+      "title": "Meet the NSA’s top secret hidden figures: the Queens of Code - Ars Technica",
       "url": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/",
-      "summary": "Eileen Buckholtz's new book tells the stories of NSA's computing women from the '60s, '70s, and '80s",
+      "summary": "Meet the NSA’s top secret hidden figures: the Queens of Code Ars Technica",
       "published_at": "2027-01-01T16:21:15Z",
       "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/codequeensTOP-1152x648.jpg",
       "video_url": "",
@@ -62,6 +86,18 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/abe732a696efa71b.jpg"
     },
     {
+      "category": "Business Analysis",
+      "source": "Google News · iiba.org",
+      "title": "Entry Certificate in Business Analysis™ - Emeritus",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jNGExSDV6d2R6X2ZNQkQ0QjNVVzZuXzY1bGhnTDk0aXROYjQ5S2dyYzN0NkVuZXJKVDJKcGRwS1B0Q3VaWUNZcXV1ZWZLV0k3bHBwYURGNUt6YU1pZTN2Q2dGRWNaQUZWSWJWYQ?oc=5",
+      "summary": "Entry Certificate in Business Analysis™ Emeritus",
+      "published_at": "2027-01-01T12:28:55Z",
+      "image_url": "https://iiba.org/favicon.ico",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
+    },
+    {
       "category": "Tech",
       "source": "Ars Technica",
       "title": "Physical AI’s big year came with warning signs of a possible slowdown - Ars Technica",
@@ -79,7 +115,7 @@
       "title": "Understanding ChatGPT and Codex shared usage limits | OpenAI Help Center - OpenAI Help Center",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSHdwbU1oc3pOYzR6ZGFfTEg3R2FUNW1ENnBVa1M4bGxiS2dUNk1RRTZyenUydlRnU2laRktXT0N3am5BalkxeVh6OWdTSlh0VFdlMURZRm1LbkhaT01TUFByMUk5MUdxUkFNU2ZxS25teFdwMVB0TUFtTXB0S3Y4akFuV3RqRFoyREdMcHlBT3hONzVQb000eVVCdGU?oc=5",
       "summary": "Understanding ChatGPT and Codex shared usage limits | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2027-01-01T11:09:15Z",
+      "published_at": "2027-01-01T11:09:36Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -88,10 +124,10 @@
     {
       "category": "Zoom",
       "source": "Google News · zoom.com",
-      "title": "Getting Help from Zoom Support | Contact Us - Zoom",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPS083REJHWVZxelNrN0V0eTNyS2taMHp6cTA3UVFob3lGaHYwdVc3N1pmSEtxck8wV0xNanc3aEpMNFZuZTBBOVFnVVlsWFFsaGZSbnVld0ZTbng0WHk0bFA0QUxsWDRkT19vUWMyb2hBTUlSMFF0YUVfMWlXSmJ4WjdlUmlDRXo0NVowM3BjSE1TeERab0stYzhWdU1ERUt2aERSLU9nNDVMdVJjVkNoZmNZYjJZR3F3SEg1VG1VUlBYS2ZXaWkw?oc=5",
-      "summary": "Getting Help from Zoom Support | Contact Us Zoom",
-      "published_at": "2027-01-01T08:08:28Z",
+      "title": "More on \"Meeting & Chat\" - Zoom",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQXVENmJqRVhNa01ZMTEzNlVCcXFVbmNmQmxzX0VDcjN4cXk2WDVmcTRpRnRDN2cydzhfS2FUR0x0YmtQQnZhanpYV0F4cllXcHhVV2NOZ0pWcTVRSEhNS2RBaDJmcmJLT0NzS2ZSYzZ5SUhCSTZZN0pQRWNaQnZ1QXl5M3drSmh2b3c?oc=5",
+      "summary": "More on \"Meeting & Chat\" Zoom",
+      "published_at": "2027-01-01T04:29:38Z",
       "image_url": "https://zoom.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -134,6 +170,30 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
     },
     {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Using ChatGPT without an account - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcjJXRm1hMnY2V0JyTm5iRm5LczdXVVpjNWZVZHhSNGpUSEUtYnhickIwdzJTTFI5R0NiaWk3czQtWk1jM2JLZnNCaTNHbW9hNjEzLTU0WldrS3lzQWd0SzlnQkx5TmREVHFuMmpKcV9mdlhxeVdfNVYzZ0hlUFQ2bVJR?oc=5",
+      "summary": "Using ChatGPT without an account OpenAI Help Center",
+      "published_at": "2026-12-31T20:10:20Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
+    },
+    {
+      "category": "Microsoft",
+      "source": "Google News · techcommunity.microsoft.com",
+      "title": "Windows Server 2028 Is Here in Preview, and 2027 Is Going to Be Big - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSG9XNGJmSHlPbVNBOTM2aTF5VkFwbld4M2VJMWJzSVdVN1owUi1rQTlTU2h5TzhIeWFuVGFGVUhHTlZ4RVFFZU1SbFRWOEtnaWV2N2UtRkY2eExUMG1td1pTdFBUZGdUNmU5ZDB6dW1mN3RXZTVuZTdTZS1JRF9BZUJ3ZmhhRkRscVVUWkdvZmQzR2Y1LWtfeUcwQzZUUzhsRHlOMmhEM1UtQnZRelQwMEJvZ241d3lJdndWcDlqS1dfV3RXNjhxV2IwbkJndjVPZEM3WXJVTUFodlNhWFZ1elBoWQ?oc=5",
+      "summary": "Windows Server 2028 Is Here in Preview, and 2027 Is Going to Be Big Microsoft Community Hub",
+      "published_at": "2026-12-31T19:21:15Z",
+      "image_url": "https://www.google.com/s2/favicons?domain=techcommunity.microsoft.com&sz=256",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
+    },
+    {
       "category": "Business Analysis",
       "source": "Google News · iiba.org",
       "title": "BAs on the Street with Denise Sandford - IIBA Bluegrass",
@@ -144,18 +204,6 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Bringing Chat and Work together in ChatGPT | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYzBXNXM5OXgycHIwQ3oxeTZJckZmOWRkYjlrb1ZZbDZ3QXJHUkdBbnNyZnVMZXB1WWQwSmdBZEZoMi1IR2lVaHI2TG1oQVFuOV9JTFpJZFlZN2dTcTlFbDJjcnFhU1RBQ3g3LVJIMTM4cjlCRHI1Z1BmX1BnckFiSGV4T0tFNElFaU96T0xLZkE?oc=5",
-      "summary": "Bringing Chat and Work together in ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-31T18:51:54Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
       "category": "Business Analysis",
@@ -220,6 +268,18 @@
     {
       "category": "Zoom",
       "source": "Google News · zoom.com",
+      "title": "Getting Help from Zoom Support | Contact Us - Zoom",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQOXBXT3pGWUpReXdIc09OVkU5TXpWVTQyU215cHEzRzNlZ0ZlYVJhZWxMWWZ4NVJOcDJEdzBHWFNTa1R6UmRWUWFja1Z6QW44UkpsOUxFeFVpSE91LXhsYU1WYnhfeEVUdFV6akx0U2lvZDd1YnFwa3l2cEhUTHkzQ01DMXZUZThPQW5WbE9BT0NGVHV5eThoeWlIM0RaZG9kanJ6N3dKaDFoMjBCU3lNWVNtYUktSzNRS0dSQWFLNHRFYzJ6OFp3?oc=5",
+      "summary": "Getting Help from Zoom Support | Contact Us Zoom",
+      "published_at": "2026-12-31T04:57:45Z",
+      "image_url": "https://zoom.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
+    },
+    {
+      "category": "Zoom",
+      "source": "Google News · zoom.com",
       "title": "How can I remove this section from the home screen? - Zoom Community",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWlBHREV3Z1NYRlNPS3lrQm9kOC1LTGY4MzVrOE9hSmVVbFljMXJxOV96ZWE4QS1QX2tYdkp3MkFxSEdLaTlxX1AtVTB6Q3UyLVl6QXkxcGN0WEJCZVVuazlrdEVPc1YxS21HR08yMjFrZHltQTIwTVd1SWhBTXhJd3E0VXNpYlhkYnBra0NGYW9NVlhvV3dOWkdR?oc=5",
       "summary": "How can I remove this section from the home screen? Zoom Community",
@@ -228,6 +288,18 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
+    },
+    {
+      "category": "AI",
+      "source": "Google News · openai.com",
+      "title": "Skydive holiday promo | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE05d25JTHNjbUtoLXllQ0ZON0lJQjMwdGsxbE1CeXJ6TnpKTVRKWlc5aE54QW5ybXlzWGpKcnFzWUdUeVhGakl3ZzY2bGFwTlYwTVpQVkVJT2dReFlXSFR3YlFXTHRkVzdTQ1VGQTNxM2kwei03?oc=5",
+      "summary": "Skydive holiday promo | OpenAI Help Center OpenAI Help Center",
+      "published_at": "2026-12-30T23:29:59Z",
+      "image_url": "https://openai.com/apple-touch-icon.png",
+      "video_url": "",
+      "image_kind": "publisher_logo",
+      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
       "category": "Salesforce",
@@ -278,18 +350,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/66b548320565ed74.jpg"
     },
     {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Using Skydive on Mac and Windows | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUUVQMGZXQWFfbnRvalV3NFdudG5wcnd5S0xqcUFRcmZ4OWd6Z2ZSUHVoV3RuZnlHOTJNOXFjYW9BN3dabHJsRldQQzRXd1JKS3dzeGhhLXB4Tm5LZjZRaUI2bnl3bk9qR0U0Y1FaY1hfMlN3dTJkdVQ0LUdPc0ZjbzlaZw?oc=5",
-      "summary": "Using Skydive on Mac and Windows | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-30T19:14:07Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
-    },
-    {
       "category": "Zoom",
       "source": "Google News · zoom.com",
       "title": "Official Zoom Support | Help Center - Zoom",
@@ -300,30 +360,6 @@
       "video_url": "",
       "image_kind": "publisher_logo",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "Skydive holiday promo | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE05d25JTHNjbUtoLXllQ0ZON0lJQjMwdGsxbE1CeXJ6TnpKTVRKWlc5aE54QW5ybXlzWGpKcnFzWUdUeVhGakl3ZzY2bGFwTlYwTVpQVkVJT2dReFlXSFR3YlFXTHRkVzdTQ1VGQTNxM2kwei03?oc=5",
-      "summary": "Skydive holiday promo | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-30T17:26:08Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
-    },
-    {
-      "category": "AI",
-      "source": "Google News · openai.com",
-      "title": "ChatGPT Plus and Pro plugin credit promotions - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZ2ZCRU5Ob2twWFZJcFRaeVJqQ3RaR3NUSFZkV2pMLUJ6UkZmci1kbE1OYmpLZWxUOXZHRFdjRHY2ZHBRYnJLMEtranVwQWZxQXo2YkljVF8xSDh4RHcxbE5JdDR0RWFJMzhSWGVTdElWSUg3YS1md1p0VXVfLTZrSVNKZXYycVZaSnRhbXZIMGFOVE1m?oc=5",
-      "summary": "ChatGPT Plus and Pro plugin credit promotions OpenAI Help Center",
-      "published_at": "2026-12-30T16:44:29Z",
-      "image_url": "https://openai.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/e91ae0b317572bd4.jpg"
     },
     {
       "category": "Zoom",
@@ -496,10 +532,10 @@
     {
       "category": "Zoom",
       "source": "Zoom Blog",
-      "title": "Is your meetings platform meeting expectations?",
+      "title": "Is Your Meetings Platform Meeting Expectations? - Zoom",
       "url": "https://www.zoom.com/en/blog/is-your-meetings-platform-meeting-expectations/",
-      "summary": "What happens when the network struggles? See how Zoom, Teams, Google Meet, and Webex performed under congestion and low bandwidth in a third-party test.",
-      "published_at": "2026-12-30T06:36:07Z",
+      "summary": "Is Your Meetings Platform Meeting Expectations? Zoom",
+      "published_at": "2026-12-30T08:37:56Z",
       "image_url": "https://media.zoom.com/images/assets/Is+your+meetings+platform+meeting+expectations%3F/Zz01MTY4ODhiNDdkMGY0MmFmOWQ4YzJhN2ViZjczMGMzZg==",
       "video_url": "",
       "image_kind": "article",
@@ -607,7 +643,7 @@
       "title": "Generating sound in ChatGPT and Codex | OpenAI Help Center - OpenAI Help Center",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbFl5UmhNWWNSWWZveXFwN1BfVVBqbkFmSTJTQm1FTnB1Z0ZkeGxjSkNlaktEYm5kNTRXYmlpd2QxU1hpUmEzVE5BWlc4YlEyM3U3NENXd3U3b3NZb0RobTJZYWlteFY3ejJsbXM3aGJYT3pLWmNmbHVzZXRPQ0MwYlJOM1dHQ212YXc?oc=5",
       "summary": "Generating sound in ChatGPT and Codex | OpenAI Help Center OpenAI Help Center",
-      "published_at": "2026-12-28T18:23:34Z",
+      "published_at": "2026-12-29T00:24:43Z",
       "image_url": "https://openai.com/apple-touch-icon.png",
       "video_url": "",
       "image_kind": "publisher_logo",
@@ -648,18 +684,6 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/1639fc664321309e.jpg"
-    },
-    {
-      "category": "Zoom",
-      "source": "Google News · zoom.com",
-      "title": "Virtual Agent How-To Guide ZVA-ZCX - Zoom",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaVc5SW5XX0pyOGRKU2Z2Y0x2dlp3SktRU0ZjdTZTSEhzU2lWQkFVYkdrMWZoWG5wZEQ0R29TTmd6SnVKQXJQenNkN0lmaV9oclNZSXRuVUVzM1BPUTlsODJKSUVqdjdlUXduWUVoTjV4cU5JMHhlbHE0MzlJU1ZLZkl2WjNvUEFMdVcxVkpWbm01a2lYeEhBbnM2RkJwajdfcWhVNGU5eTQ3Q05EVHlReE9pSUh4YlNJdmtPN3lrdk1nOS0wWDRENg?oc=5",
-      "summary": "Virtual Agent How-To Guide ZVA-ZCX Zoom",
-      "published_at": "2026-12-26T00:54:54Z",
-      "image_url": "https://zoom.com/apple-touch-icon.png",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c225f7da2c5cc128.jpg"
     },
     {
       "category": "Business Analysis",
@@ -830,18 +854,6 @@
       "local_image_url": "/Oba/previews/canadian/assets/news-images/b044c0a7c0a4ae9e.jpg"
     },
     {
-      "category": "Microsoft",
-      "source": "Microsoft Tech Community",
-      "title": "How to Build the Enterprise Learning Loop",
-      "url": "https://techcommunity.microsoft.com/t5/microsoft-365-blog/how-to-build-the-enterprise-learning-loop/ba-p/4582543",
-      "summary": "Executive summary: the learning loop is the advantage Most enterprises still build agents as isolated applications. They choose a model, write instructions, connect data and tools, launch, and then patch the vi…",
-      "published_at": "2026-12-16T18:16:28Z",
-      "image_url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS00NTgyNTQzLWFMNDNoVw?revision=4",
-      "video_url": "",
-      "image_kind": "article",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/0dcd5cf9aaceba85.jpg"
-    },
-    {
       "category": "Business Analysis",
       "source": "Adaptive US",
       "title": "CBAP Corporate Training USA: 2027 Guide and Top 5 Providers",
@@ -852,18 +864,6 @@
       "video_url": "",
       "image_kind": "",
       "local_image_url": "/Oba/previews/canadian/assets/news-images/31b07726c4c74d72.jpg"
-    },
-    {
-      "category": "Business Analysis",
-      "source": "Google News · iiba.org",
-      "title": "Using AI to Turn Meetings into Living BA Knowledge | Analyst Catalyst Blog - IIBA",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNU2ZmQlpFSHJxcERlTjR0ZGVrZTRrUi03TlpyWUZULWt0Tmoya3YwYW9peXplbWFURW05Q2JWNjJjY0RUZ0RiVlB0ejBPNjF4VWlBMllkOTJuaUZNOUlnSUNsTXQxSFRZQktsMGxkSE5HUUtzaGwwbk1ad2VHY254N0lwSmJYYXZRbll3VUM5YTY1a2dJS05rbzlYZHFZT3lUTDc4d0psQklKakRaSzhySg?oc=5",
-      "summary": "Using AI to Turn Meetings into Living BA Knowledge | Analyst Catalyst Blog IIBA",
-      "published_at": "2026-12-15T08:00:00Z",
-      "image_url": "https://iiba.org/favicon.ico",
-      "video_url": "",
-      "image_kind": "publisher_logo",
-      "local_image_url": "/Oba/previews/canadian/assets/news-images/c2d898183103744f.jpg"
     }
   ],
   "sources_ok": [
